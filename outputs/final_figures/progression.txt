@@ -1,0 +1,8 @@
+L2 exact values on Jaymarks val (/190), direction cues; first file = selected or only run; 95 % bootstrap interval over the 19 resistors:
+  M0: HSV bands and colours                  26 (8.4-19.5 %)
+  M0b: HSV bands, Lab colours                39 (13.2-28.4 %)
+  H1: YOLO boxes, HSV colours               103 (41.6-67.4 %)
+  M1: YOLO boxes and colours                181 (90.5-98.9 %) seeds 1-2: 182, 183
+  M1 + band repair (chosen)                 186 (95.8-99.5 %) seeds 1-2: 189, 187
+  true boxes, HSV colours                    99 (40.0-64.7 %)
+  true boxes, Lab colours                   129 (55.8-79.5 %)

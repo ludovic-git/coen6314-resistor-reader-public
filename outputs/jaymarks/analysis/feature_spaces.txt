@@ -1,0 +1,33 @@
+3935 training bands (reference), 850 validation bands (scored)
+
+Nearest-neighbour accuracy per colour (% of its validation bands)
+colour   bands                 HSV    Lab, band + body     M1 at the start                  M1  YOLO26s fine-tuned
+black      160               66.88               80.00               58.75               99.38               96.25
+brown      210               60.95               83.33               51.43               94.76               97.14
+red        120               78.33               90.00               43.33               99.17              100.00
+orange      70               80.00               95.71               24.29              100.00               98.57
+yellow      60               56.67               71.67               36.67               98.33               98.33
+green       50               98.00               98.00               14.00              100.00               92.00
+blue        10               20.00               70.00               10.00               90.00              100.00
+violet      20               65.00               95.00               15.00               90.00              100.00
+grey        10                0.00               70.00               30.00               80.00               90.00
+white       20               40.00               75.00               20.00               60.00               60.00
+gold       100               93.00               90.00               63.00              100.00              100.00
+silver      20               35.00               95.00               30.00               45.00               35.00
+all        850               69.53               85.53               44.71               95.53               95.29
+
+Silhouette per colour (1 = well apart, < 0 = closer to another colour)
+colour   bands                 HSV    Lab, band + body     M1 at the start                  M1  YOLO26s fine-tuned
+black      160               -0.06               -0.11               -0.09                0.04                0.08
+brown      210                0.00               -0.03               -0.04                0.09                0.08
+red        120               -0.17               -0.20               -0.10                0.11                0.09
+orange      70                0.10                0.01               -0.10                0.10                0.08
+yellow      60               -0.13               -0.20               -0.10                0.08                0.05
+green       50                0.14                0.07               -0.09                0.10                0.06
+blue        10               -0.10               -0.04               -0.00                0.22                0.16
+violet      20                0.14                0.17               -0.06               -0.01                0.04
+grey        10                0.04                0.33                0.06                0.22                0.17
+white       20               -0.11                0.18               -0.09               -0.02                0.03
+gold       100                0.13                0.11               -0.05                0.11                0.08
+silver      20                0.10                0.42               -0.08                0.06                0.03
+all        850               -0.01               -0.03               -0.07                0.08                0.08

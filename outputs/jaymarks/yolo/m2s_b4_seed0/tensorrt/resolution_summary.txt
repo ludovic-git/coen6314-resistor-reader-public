@@ -1,0 +1,15 @@
+m2s_b4_seed0 (trained at 640) at other input sizes and in INT8, TensorRT 10.16.2.10 on the Jetson (NV Power Mode: 25W); 190 val photos, 24 val_own photos. INT8 calibrated on 200 training photos (Jaymarks and own).
+Exact value: main reading (cues + repair) / old decoder. Network: trtexec, batch 1. Whole reading: per photo, after 20 warm-up photos.
+
+   640 px FP16: exact value 187 / 181 of 190, right number of bands 190; network median  8.79 ms (p95  8.81), 15.05 W; whole reading median  21.0 ms (p95  24.9)
+   640 px FP16 own val: exact value  12 /  14 of 24, right number of bands  18
+   480 px FP16: exact value 180 / 176 of 190, right number of bands 184; network median  5.98 ms (p95  5.99), 13.79 W; whole reading median  27.2 ms (p95  30.5)
+   480 px FP16 own val: exact value  11 /  10 of 24, right number of bands  13
+   320 px FP16: exact value 166 / 162 of 190, right number of bands 181; network median  3.90 ms (p95  3.91), 10.07 W; whole reading median  23.4 ms (p95  27.8)
+   320 px FP16 own val: exact value   3 /   3 of 24, right number of bands  10
+   640 px INT8: exact value 157 / 153 of 190, right number of bands 189; network median  5.59 ms (p95  5.60), 12.45 W; whole reading median  21.4 ms (p95  24.5)
+   640 px INT8 own val: exact value   6 /   7 of 24, right number of bands  15
+   320 px INT8: exact value 116 / 112 of 190, right number of bands 179; network median  2.78 ms (p95  2.79), 8.44 W; whole reading median  21.9 ms (p95  25.2)
+   320 px INT8 own val: exact value   2 /   2 of 24, right number of bands   8
+   640 px FP32: exact value 187 / 181 of 190, right number of bands 190; network median 25.92 ms (p95 26.03), 15.45 W; whole reading median  52.0 ms (p95  57.1)
+   640 px FP32 own val: exact value  12 /  14 of 24, right number of bands  18

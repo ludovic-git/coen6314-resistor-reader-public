@@ -1,0 +1,41 @@
+# Python
+.venv/
+.venv-iphone/
+__pycache__/
+*.pyc
+
+# LaTeX build files (latexmk writes them to latex/temp/)
+latex/temp/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+!outputs/**/*.log
+*.out
+*.run.xml
+*.synctex.gz
+latex/content/preamble/private.tex
+
+# Full-size own photos (only the manifest and the list of 640 copies are kept)
+data/raw/own_photos/*/*
+!data/raw/own_photos/*/manifest.csv
+!data/raw/own_photos/*/640/
+data/raw/own_photos/*/640/*
+!data/raw/own_photos/*/640/copies.csv
+
+# Rebuilt by the scripts
+data/processed/jaymarks/images/
+data/processed/jaymarks/labels/
+data/processed/own_augmented/
+data/backgrounds/*
+!data/backgrounds/sources.csv
+data/reglages/
+data/iphone_inbox/
+runs/
+weights/
+
+# NVIDIA figures of the Jetson note (fetched by latex/jetson_figures/fetch_figures.sh)
+latex/jetson_figures/nvidia-*

@@ -1,0 +1,26 @@
+Post-processing on validation: same model outputs, other decodings.
+
+M0, HSV (no labels)
+   old decoder                      exact value  25 / 190, right number of bands  80
+   + direction cues                 exact value  26 / 190, right number of bands  80; vs old: +2 / -1, 95 % interval -1.1 to +2.1 points
+   + cues + band repair             exact value  25 / 190, right number of bands  86; vs old: +3 / -3, 95 % interval -2.1 to +2.1 points
+   band repair only                       exact value  23 / 190, right number of bands  86; vs old: +1 / -3, 95 % interval -2.6 to +0.0 points
+
+M1, YOLO26n
+   old decoder                      exact value 177 / 190, right number of bands 184
+   + direction cues                 exact value 181 / 190, right number of bands 184; vs old: +4 / -0, 95 % interval +0.0 to +6.3 points
+   + cues + band repair                   exact value 186 / 190, right number of bands 189; vs old: +9 / -0, 95 % interval +0.0 to +10.5 points
+   + cues + mirrored image                exact value 182 / 190, right number of bands 184; vs old: +5 / -0, 95 % interval +0.0 to +7.4 points
+   + cues + repair + mirrored             exact value 187 / 190, right number of bands 189; vs old: +10 / -0, 95 % interval +0.5 to +11.1 points
+   band repair only                       exact value 182 / 190, right number of bands 189; vs old: +5 / -0, 95 % interval +0.0 to +6.8 points
+   + cues + repair + 3 seeds              exact value 186 / 190, right number of bands 189; vs old: +9 / -0, 95 % interval +0.0 to +10.5 points
+   + cues + repair + mirrored + 3 seeds   exact value 187 / 190, right number of bands 189; vs old: +10 / -0, 95 % interval +0.5 to +11.1 points
+
+M1, each seed alone (m1_b8_seed0, m1_b8_seed1, m1_b8_seed2)
+   old decoder                      177 / 178 / 179; mean 178.0, standard deviation 1.0
+   + direction cues                       181 / 182 / 183; mean 182.0, standard deviation 1.0
+   + cues + repair                        186 / 189 / 187; mean 187.3, standard deviation 1.5
+   + cues + repair + mirrored             187 / 189 / 187; mean 187.7, standard deviation 1.2
+
+The options were designed after looking at validation errors; their thresholds come from
+the training photos. Validation is therefore optimistic; the test split, read once, decides.

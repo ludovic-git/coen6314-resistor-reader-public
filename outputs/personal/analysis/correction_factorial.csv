@@ -1,0 +1,841 @@
+model,version,id,camera,reference,lighting,zoom,true_bands,boxes,bands_found,colours_right,band_count_right,exact_value,exact_sequence,first_failure,true_colours,read_colours
+none,O3,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,orange orange blue red
+none,O5,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,orange black gold gold
+none,O3,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,0,True,False,False,colours,brown black orange gold,orange black grey brown
+none,O5,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,0,True,False,False,colours,brown black orange gold,red violet brown brown
+none,O3,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,0,True,False,False,colours,brown black orange gold,blue red blue red
+none,O5,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,2,True,True,False,exact,brown black orange gold,brown black orange brown
+none,O3,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,0,True,False,False,colours,brown black orange gold,red violet red silver
+none,O5,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,red violet orange red
+none,O3,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,orange orange blue red
+none,O5,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black gold silver
+none,O3,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,3,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O5,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown brown red gold
+none,O3,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+none,O5,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black gold brown
+none,O3,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,red yellow yellow silver
+none,O5,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black brown brown
+none,O3,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,orange orange brown brown
+none,O5,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black brown brown
+none,O3,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,yellow violet silver silver
+none,O5,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,orange black brown brown
+none,O3,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,grey red brown gold
+none,O5,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,white brown black gold
+none,O3,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,yellow yellow yellow silver
+none,O5,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black gold gold
+none,O3,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,orange black orange gold
+none,O5,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,orange orange black gold
+none,O3,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown brown orange gold
+none,O5,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown brown gold gold
+none,O3,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,orange black gold gold
+none,O5,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,white brown black brown
+none,O3,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,yellow orange gold gold
+none,O5,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black red brown
+none,O3,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown brown orange gold
+none,O5,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,2,True,True,False,exact,brown black orange gold,brown black orange silver
+none,O3,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+none,O4,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,yellow orange gold gold
+none,O5,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,orange black red brown
+none,O3,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,yellow orange yellow gold
+none,O5,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,white brown black brown
+none,O3,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,red yellow yellow red
+none,O5,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+none,O3,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,red yellow yellow gold
+none,O5,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+none,O3,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,red yellow yellow red
+none,O5,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown brown brown brown
+none,O3,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,red yellow violet gold
+none,O5,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,orange black black brown
+none,O3,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+none,O4,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,yellow violet yellow gold
+none,O5,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown brown gold gold
+M1 seed 0,E0,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown brown orange violet red
+M1 seed 0,E1,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown brown orange violet red
+M1 seed 0,E1g,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown brown orange violet red
+M1 seed 0,E2,R016_a_5000K_iphone,iphone,R016,5000K,1.77,4,4,4,1,True,False,False,colours,brown black orange gold,red violet orange brown
+M1 seed 0,E2o,R016_a_5000K_iphone,iphone,R016,5000K,1.87,4,5,4,3,False,False,False,band count,brown black orange gold,brown brown orange black red
+M1 seed 0,E3,R016_a_5000K_iphone,iphone,R016,5000K,1.77,4,4,4,1,True,False,False,colours,brown black orange gold,red violet orange brown
+M1 seed 0,O1,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,5,4,4,False,False,False,band count,brown black orange gold,brown brown orange gold brown
+M1 seed 0,O2,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,red violet orange gold
+M1 seed 0,E0,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1g,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2o,R016_a_5000K_jetson,jetson,R016,5000K,3.19,4,4,4,1,True,False,False,colours,brown black orange gold,blue grey violet gold
+M1 seed 0,E3,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O1,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O2,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black black brown
+M1 seed 0,E0,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,green brown black orange brown
+M1 seed 0,E1,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,green brown black orange brown
+M1 seed 0,E1g,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,green brown black orange brown
+M1 seed 0,E2,R016_b_5000K_iphone,iphone,R016,5000K,1.37,4,5,4,3,False,False,False,band count,brown black orange gold,grey brown black orange grey
+M1 seed 0,E2o,R016_b_5000K_iphone,iphone,R016,5000K,1.66,4,5,4,3,False,False,False,band count,brown black orange gold,grey brown black orange grey
+M1 seed 0,E3,R016_b_5000K_iphone,iphone,R016,5000K,1.37,4,5,4,3,False,False,False,band count,brown black orange gold,grey brown black orange grey
+M1 seed 0,O1,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,green brown black orange brown
+M1 seed 0,O2,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,grey red black brown
+M1 seed 0,E0,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1g,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2o,R016_b_5000K_jetson,jetson,R016,5000K,2.93,4,2,2,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E3,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O1,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O2,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black black brown
+M1 seed 0,E0,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,grey red black brown
+M1 seed 0,E1,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,grey red black brown
+M1 seed 0,E1g,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,grey red black brown
+M1 seed 0,E2,R016_c_5000K_iphone,iphone,R016,5000K,1.26,4,5,4,3,False,False,False,band count,brown black orange gold,grey brown black orange grey
+M1 seed 0,E2o,R016_c_5000K_iphone,iphone,R016,5000K,1.48,4,4,4,3,True,False,False,colours,brown black orange gold,grey red black brown
+M1 seed 0,E3,R016_c_5000K_iphone,iphone,R016,5000K,1.26,4,5,4,3,False,False,False,band count,brown black orange gold,grey brown black orange grey
+M1 seed 0,O1,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M1 seed 0,O2,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,grey red black brown
+M1 seed 0,E0,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1g,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2o,R016_c_5000K_jetson,jetson,R016,5000K,3.36,4,3,3,1,False,False,False,band count,brown black orange gold,brown violet grey
+M1 seed 0,E3,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O1,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O2,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black black brown
+M1 seed 0,E0,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,3,3,2,False,False,False,band count,brown black red gold,black brown gold
+M1 seed 0,E1,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,3,3,2,False,False,False,band count,brown black red gold,black brown gold
+M1 seed 0,E1g,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,3,3,2,False,False,False,band count,brown black red gold,black brown gold
+M1 seed 0,E2,R038_a_5000K_iphone,iphone,R038,5000K,2.07,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M1 seed 0,E2o,R038_a_5000K_iphone,iphone,R038,5000K,2.22,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M1 seed 0,E3,R038_a_5000K_iphone,iphone,R038,5000K,2.07,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M1 seed 0,O1,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,3,3,3,False,False,False,band count,brown black red gold,black red gold
+M1 seed 0,O2,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M1 seed 0,E0,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_a_5000K_jetson,jetson,R038,5000K,3.65,4,4,4,1,True,False,False,colours,brown black red gold,green blue brown gold
+M1 seed 0,E3,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black black brown
+M1 seed 0,E0,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,1,1,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,1,1,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,1,1,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_b_5000K_iphone,iphone,R038,5000K,1.52,4,1,1,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_b_5000K_iphone,iphone,R038,5000K,1.56,4,1,1,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_b_5000K_iphone,iphone,R038,5000K,1.52,4,1,1,1,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,1,1,1,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,True,exact,brown black red gold,brown black red gold
+M1 seed 0,E0,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_b_5000K_jetson,jetson,R038,5000K,2.74,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black black brown
+M1 seed 0,E0,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,3,3,2,False,False,False,band count,brown black red gold,grey red gold
+M1 seed 0,E1,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,3,3,2,False,False,False,band count,brown black red gold,grey red gold
+M1 seed 0,E1g,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,3,3,2,False,False,False,band count,brown black red gold,grey red gold
+M1 seed 0,E2,R038_c_5000K_iphone,iphone,R038,5000K,1.49,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_c_5000K_iphone,iphone,R038,5000K,1.63,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_c_5000K_iphone,iphone,R038,5000K,1.49,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,3,3,3,False,False,False,band count,brown black red gold,black red gold
+M1 seed 0,O2,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown red grey gold
+M1 seed 0,E0,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_c_5000K_jetson,jetson,R038,5000K,2.87,4,1,1,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black black brown
+M1 seed 0,E0,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black gold gold
+M1 seed 0,E1,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black gold gold
+M1 seed 0,E1g,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black gold gold
+M1 seed 0,E2,R016_a_2700K_iphone,iphone,R016,2700K,1.77,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M1 seed 0,E2o,R016_a_2700K_iphone,iphone,R016,2700K,1.95,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M1 seed 0,E3,R016_a_2700K_iphone,iphone,R016,2700K,1.77,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M1 seed 0,O1,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M1 seed 0,O2,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black gold gold
+M1 seed 0,E0,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1g,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2o,R016_a_2700K_jetson,jetson,R016,2700K,3.78,4,1,1,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E3,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O1,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O2,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black black brown
+M1 seed 0,E0,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,E1,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,E1g,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,E2,R016_b_2700K_iphone,iphone,R016,2700K,1.48,4,3,3,3,False,False,False,band count,brown black orange gold,brown black gold
+M1 seed 0,E2o,R016_b_2700K_iphone,iphone,R016,2700K,1.32,4,4,4,3,True,False,False,colours,brown black orange gold,brown black gold gold
+M1 seed 0,E3,R016_b_2700K_iphone,iphone,R016,2700K,1.48,4,3,3,3,False,False,False,band count,brown black orange gold,brown black gold
+M1 seed 0,O1,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,3,3,3,False,False,False,band count,brown black orange gold,orange black brown
+M1 seed 0,O2,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black gold brown
+M1 seed 0,E0,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1g,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2o,R016_b_2700K_jetson,jetson,R016,2700K,2.48,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E3,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O1,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O2,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black black brown
+M1 seed 0,E0,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,E1,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,E1g,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,E2,R016_c_2700K_iphone,iphone,R016,2700K,1.49,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,E2o,R016_c_2700K_iphone,iphone,R016,2700K,1.53,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,E3,R016_c_2700K_iphone,iphone,R016,2700K,1.49,4,3,3,2,False,False,False,band count,brown black orange gold,gold black brown
+M1 seed 0,O1,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,3,3,3,False,False,False,band count,brown black orange gold,orange black brown
+M1 seed 0,O2,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black gold gold
+M1 seed 0,E0,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E1g,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E2o,R016_c_2700K_jetson,jetson,R016,2700K,2.88,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,E3,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O1,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,0,0,0,False,False,False,band count,brown black orange gold,
+M1 seed 0,O2,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black black brown
+M1 seed 0,E0,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,3,3,1,False,False,False,band count,brown black red gold,grey orange gold
+M1 seed 0,E1,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,3,3,1,False,False,False,band count,brown black red gold,grey orange gold
+M1 seed 0,E1g,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,3,3,1,False,False,False,band count,brown black red gold,grey orange gold
+M1 seed 0,E2,R038_a_2700K_iphone,iphone,R038,2700K,1.49,4,4,4,1,True,False,False,colours,brown black red gold,brown grey orange gold
+M1 seed 0,E2o,R038_a_2700K_iphone,iphone,R038,2700K,1.56,4,4,4,1,True,False,False,colours,brown black red gold,brown grey orange gold
+M1 seed 0,E3,R038_a_2700K_iphone,iphone,R038,2700K,1.49,4,4,4,1,True,False,False,colours,brown black red gold,brown grey orange gold
+M1 seed 0,O1,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,3,3,3,False,False,False,band count,brown black red gold,black red gold
+M1 seed 0,O2,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown grey orange gold
+M1 seed 0,E0,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_a_2700K_jetson,jetson,R038,2700K,2.92,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black black brown
+M1 seed 0,E0,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,1,1,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,1,1,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,1,1,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_b_2700K_iphone,iphone,R038,2700K,1.88,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M1 seed 0,E2o,R038_b_2700K_iphone,iphone,R038,2700K,1.67,4,2,2,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_b_2700K_iphone,iphone,R038,2700K,1.88,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M1 seed 0,O1,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,1,1,1,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black gold brown
+M1 seed 0,E0,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_b_2700K_jetson,jetson,R038,2700K,3.11,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black black brown
+M1 seed 0,E0,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,2,2,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,2,2,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,2,2,1,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_c_2700K_iphone,iphone,R038,2700K,1.55,4,2,2,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_c_2700K_iphone,iphone,R038,2700K,1.65,4,2,2,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_c_2700K_iphone,iphone,R038,2700K,1.55,4,2,2,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,2,2,2,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown green orange gold
+M1 seed 0,E0,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E1g,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E2o,R038_c_2700K_jetson,jetson,R038,2700K,3.49,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,E3,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O1,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M1 seed 0,O2,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 0,E0,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1g,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2,R016_a_5000K_iphone,iphone,R016,5000K,1.77,4,4,4,3,True,False,False,colours,brown black orange gold,brown black red gold
+M2 seed 0,E2o,R016_a_5000K_iphone,iphone,R016,5000K,1.87,4,4,4,3,True,False,False,colours,brown black orange gold,brown black red gold
+M2 seed 0,E3,R016_a_5000K_iphone,iphone,R016,5000K,1.77,4,4,4,3,True,False,False,colours,brown black orange gold,brown black red gold
+M2 seed 0,O1,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O2,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E0,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,5,4,1,False,False,False,band count,brown black orange gold,brown brown black black brown
+M2 seed 0,E1,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,5,4,3,False,False,False,band count,brown black orange gold,brown brown black orange gold
+M2 seed 0,E1g,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black brown brown
+M2 seed 0,E2,R016_a_5000K_jetson,jetson,R016,5000K,3.06,4,3,3,1,False,False,False,band count,brown black orange gold,grey brown gold
+M2 seed 0,E2o,R016_a_5000K_jetson,jetson,R016,5000K,3.19,4,3,3,1,False,False,False,band count,brown black orange gold,blue brown gold
+M2 seed 0,E3,R016_a_5000K_jetson,jetson,R016,5000K,3.13,4,4,4,2,True,False,False,colours,brown black orange gold,brown blue red gold
+M2 seed 0,O1,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,5,4,4,False,False,False,band count,brown black orange gold,brown black black orange gold
+M2 seed 0,O2,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black brown brown
+M2 seed 0,E0,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1g,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2,R016_b_5000K_iphone,iphone,R016,5000K,1.26,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 0,E2o,R016_b_5000K_iphone,iphone,R016,5000K,1.66,4,3,3,3,False,False,False,band count,brown black orange gold,orange black brown
+M2 seed 0,E3,R016_b_5000K_iphone,iphone,R016,5000K,1.26,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 0,O1,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O2,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E0,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black white gold
+M2 seed 0,E1,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black black gold
+M2 seed 0,E1g,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2,R016_b_5000K_jetson,jetson,R016,5000K,2.7,4,2,2,1,False,False,False,band count,brown black orange gold,
+M2 seed 0,E2o,R016_b_5000K_jetson,jetson,R016,5000K,2.93,4,2,2,1,False,False,False,band count,brown black orange gold,
+M2 seed 0,E3,R016_b_5000K_jetson,jetson,R016,5000K,2.63,4,2,2,1,False,False,False,band count,brown black orange gold,
+M2 seed 0,O1,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O2,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black white gold
+M2 seed 0,E0,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1g,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2,R016_c_5000K_iphone,iphone,R016,5000K,1.32,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2o,R016_c_5000K_iphone,iphone,R016,5000K,1.48,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E3,R016_c_5000K_iphone,iphone,R016,5000K,1.32,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O1,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O2,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E0,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,2,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 0,E1,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,2,2,True,False,False,colours,brown black orange gold,brown black red brown
+M2 seed 0,E1g,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,2,2,True,False,False,colours,brown black orange gold,brown black red brown
+M2 seed 0,E2,R016_c_5000K_jetson,jetson,R016,5000K,2.49,4,5,4,2,False,False,False,band count,brown black orange gold,brown brown black red gold
+M2 seed 0,E2o,R016_c_5000K_jetson,jetson,R016,5000K,3.36,4,4,3,1,True,False,False,colours,brown black orange gold,red violet brown brown
+M2 seed 0,E3,R016_c_5000K_jetson,jetson,R016,5000K,2.43,4,5,4,1,False,False,False,band count,brown black orange gold,brown red violet brown brown
+M2 seed 0,O1,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,2,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 0,O2,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,orange black black brown
+M2 seed 0,E0,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 0,E1,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 0,E1g,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 0,E2,R038_a_5000K_iphone,iphone,R038,5000K,1.8,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E2o,R038_a_5000K_iphone,iphone,R038,5000K,2.22,4,5,4,2,False,False,False,band count,brown black red gold,brown white brown black brown
+M2 seed 0,E3,R038_a_5000K_iphone,iphone,R038,5000K,1.8,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,O1,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,O2,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 0,E0,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E1,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 0,E1g,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black brown
+M2 seed 0,E2,R038_a_5000K_jetson,jetson,R038,5000K,2.72,4,3,3,1,False,False,False,band count,brown black red gold,green brown gold
+M2 seed 0,E2o,R038_a_5000K_jetson,jetson,R038,5000K,3.65,4,0,0,0,False,False,False,band count,brown black red gold,
+M2 seed 0,E3,R038_a_5000K_jetson,jetson,R038,5000K,2.9,4,1,1,1,False,False,False,band count,brown black red gold,
+M2 seed 0,O1,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,O2,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E0,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E1,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E1g,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E2,R038_b_5000K_iphone,iphone,R038,5000K,1.45,4,3,3,2,False,False,False,band count,brown black red gold,black red brown
+M2 seed 0,E2o,R038_b_5000K_iphone,iphone,R038,5000K,1.56,4,4,4,1,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E3,R038_b_5000K_iphone,iphone,R038,5000K,1.45,4,3,3,2,False,False,False,band count,brown black red gold,black red brown
+M2 seed 0,O1,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,O2,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E0,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown brown brown brown
+M2 seed 0,E1,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,1,1,0,False,False,False,band count,brown black red gold,
+M2 seed 0,E1g,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,0,0,0,False,False,False,band count,brown black red gold,
+M2 seed 0,E2,R038_b_5000K_jetson,jetson,R038,5000K,2.39,4,4,4,2,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 0,E2o,R038_b_5000K_jetson,jetson,R038,5000K,2.74,4,2,2,1,False,False,False,band count,brown black red gold,
+M2 seed 0,E3,R038_b_5000K_jetson,jetson,R038,5000K,2.38,4,0,0,0,False,False,False,band count,brown black red gold,
+M2 seed 0,O1,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,O2,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown brown brown brown
+M2 seed 0,E0,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,E1,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,E1g,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,E2,R038_c_5000K_iphone,iphone,R038,5000K,1.4,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,E2o,R038_c_5000K_iphone,iphone,R038,5000K,1.63,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,E3,R038_c_5000K_iphone,iphone,R038,5000K,1.4,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,O1,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,O2,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,E0,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,yellow orange black brown
+M2 seed 0,E1,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black gold
+M2 seed 0,E1g,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,3,False,False,False,band count,brown black red gold,brown black black black gold
+M2 seed 0,E2,R038_c_5000K_jetson,jetson,R038,5000K,2.51,4,4,4,0,True,False,False,colours,brown black red gold,green green gold yellow
+M2 seed 0,E2o,R038_c_5000K_jetson,jetson,R038,5000K,2.87,4,3,3,0,False,False,False,band count,brown black red gold,green green gold
+M2 seed 0,E3,R038_c_5000K_jetson,jetson,R038,5000K,2.39,4,4,4,2,True,False,False,colours,brown black red gold,white brown black gold
+M2 seed 0,O1,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,O2,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black black gold
+M2 seed 0,E0,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1g,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2,R016_a_2700K_iphone,iphone,R016,2700K,1.79,4,4,4,3,True,False,False,colours,brown black orange gold,brown black violet gold
+M2 seed 0,E2o,R016_a_2700K_iphone,iphone,R016,2700K,1.95,4,4,4,3,True,False,False,colours,brown black orange gold,brown black violet gold
+M2 seed 0,E3,R016_a_2700K_iphone,iphone,R016,2700K,1.79,4,4,4,3,True,False,False,colours,brown black orange gold,brown black violet gold
+M2 seed 0,O1,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O2,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E0,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,3,3,True,False,False,colours,brown black orange gold,brown black black gold
+M2 seed 0,E1,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,2,False,False,False,band count,brown black orange gold,brown black black orange gold
+M2 seed 0,E1g,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2,R016_a_2700K_jetson,jetson,R016,2700K,3.47,4,1,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 0,E2o,R016_a_2700K_jetson,jetson,R016,2700K,3.78,4,0,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 0,E3,R016_a_2700K_jetson,jetson,R016,2700K,3.32,4,1,1,1,False,False,False,band count,brown black orange gold,
+M2 seed 0,O1,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,3,3,True,False,False,colours,brown black orange gold,brown black black gold
+M2 seed 0,O2,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E0,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1g,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2,R016_b_2700K_iphone,iphone,R016,2700K,1.43,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2o,R016_b_2700K_iphone,iphone,R016,2700K,1.32,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E3,R016_b_2700K_iphone,iphone,R016,2700K,1.43,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O1,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O2,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E0,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,orange orange orange brown
+M2 seed 0,E1,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,0,False,False,False,band count,brown black orange gold,orange orange black black brown
+M2 seed 0,E1g,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,1,False,False,False,band count,brown black orange gold,orange orange black orange gold
+M2 seed 0,E2,R016_b_2700K_jetson,jetson,R016,2700K,2.75,4,1,1,1,False,False,False,band count,brown black orange gold,
+M2 seed 0,E2o,R016_b_2700K_jetson,jetson,R016,2700K,2.48,4,2,2,2,False,False,False,band count,brown black orange gold,
+M2 seed 0,E3,R016_b_2700K_jetson,jetson,R016,2700K,2.75,4,1,1,1,False,False,False,band count,brown black orange gold,
+M2 seed 0,O1,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O2,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,orange orange orange brown
+M2 seed 0,E0,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E1g,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2,R016_c_2700K_iphone,iphone,R016,2700K,1.53,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E2o,R016_c_2700K_iphone,iphone,R016,2700K,1.53,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E3,R016_c_2700K_iphone,iphone,R016,2700K,1.53,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O1,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,O2,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 0,E0,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,1,False,False,False,band count,brown black orange gold,brown orange black black brown
+M2 seed 0,E1,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown black black black brown
+M2 seed 0,E1g,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,3,1,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 0,E2,R016_c_2700K_jetson,jetson,R016,2700K,2.92,4,1,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 0,E2o,R016_c_2700K_jetson,jetson,R016,2700K,2.88,4,1,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 0,E3,R016_c_2700K_jetson,jetson,R016,2700K,2.76,4,2,2,2,False,False,False,band count,brown black orange gold,
+M2 seed 0,O1,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,brown orange black orange gold
+M2 seed 0,O2,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 0,E0,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,E1,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,E1g,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,E2,R038_a_2700K_iphone,iphone,R038,2700K,1.68,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,E2o,R038_a_2700K_iphone,iphone,R038,2700K,1.56,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,E3,R038_a_2700K_iphone,iphone,R038,2700K,1.68,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 0,O1,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,O2,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,E0,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,yellow orange black black brown
+M2 seed 0,E1,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,1,False,False,False,band count,brown black red gold,brown black black black gold
+M2 seed 0,E1g,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,2,2,1,False,False,False,band count,brown black red gold,
+M2 seed 0,E2,R038_a_2700K_jetson,jetson,R038,2700K,2.8,4,3,3,1,False,False,False,band count,brown black red gold,black brown brown
+M2 seed 0,E2o,R038_a_2700K_jetson,jetson,R038,2700K,2.92,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E3,R038_a_2700K_jetson,jetson,R038,2700K,2.81,4,4,4,1,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,O1,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black red yellow gold
+M2 seed 0,O2,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black black gold
+M2 seed 0,E0,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,E1,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,E1g,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,E2,R038_b_2700K_iphone,iphone,R038,2700K,1.65,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E2o,R038_b_2700K_iphone,iphone,R038,2700K,1.67,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E3,R038_b_2700K_iphone,iphone,R038,2700K,1.65,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,O1,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,O2,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 0,E0,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,2,1,0,False,False,False,band count,brown black red gold,
+M2 seed 0,E1,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,3,3,1,False,False,False,band count,brown black red gold,brown black brown
+M2 seed 0,E1g,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,2,2,0,False,False,False,band count,brown black red gold,
+M2 seed 0,E2,R038_b_2700K_jetson,jetson,R038,2700K,3.07,4,0,0,0,False,False,False,band count,brown black red gold,
+M2 seed 0,E2o,R038_b_2700K_jetson,jetson,R038,2700K,3.11,4,0,0,0,False,False,False,band count,brown black red gold,
+M2 seed 0,E3,R038_b_2700K_jetson,jetson,R038,2700K,3.14,4,0,0,0,False,False,False,band count,brown black red gold,
+M2 seed 0,O1,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,2,1,1,False,False,False,band count,brown black red gold,
+M2 seed 0,O2,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,brown orange gold gold
+M2 seed 0,E0,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 0,E1,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 0,E1g,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 0,E2,R038_c_2700K_iphone,iphone,R038,2700K,1.65,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 0,E2o,R038_c_2700K_iphone,iphone,R038,2700K,1.65,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 0,E3,R038_c_2700K_iphone,iphone,R038,2700K,1.65,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 0,O1,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black red black gold
+M2 seed 0,O2,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 0,E0,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,2,1,False,False,False,band count,brown black red gold,brown red brown brown brown
+M2 seed 0,E1,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,2,1,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 0,E1g,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,2,1,False,False,False,band count,brown black red gold,brown black red brown brown
+M2 seed 0,E2,R038_c_2700K_jetson,jetson,R038,2700K,2.87,4,5,4,2,False,False,False,band count,brown black red gold,brown brown black white brown
+M2 seed 0,E2o,R038_c_2700K_jetson,jetson,R038,2700K,3.49,4,3,1,1,False,False,False,band count,brown black red gold,yellow black brown
+M2 seed 0,E3,R038_c_2700K_jetson,jetson,R038,2700K,2.88,4,4,3,1,True,False,False,colours,brown black red gold,brown brown brown brown
+M2 seed 0,O1,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,2,2,False,False,False,band count,brown black red gold,brown brown black red gold
+M2 seed 0,O2,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown brown brown brown
+M2 seed 1,E0,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E1,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E1g,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E2,R016_a_5000K_iphone,iphone,R016,5000K,1.78,4,5,4,4,False,False,False,band count,brown black orange gold,brown brown orange black brown
+M2 seed 1,E2o,R016_a_5000K_iphone,iphone,R016,5000K,1.87,4,5,4,4,False,False,False,band count,brown black orange gold,brown brown orange black brown
+M2 seed 1,E3,R016_a_5000K_iphone,iphone,R016,5000K,1.78,4,5,4,4,False,False,False,band count,brown black orange gold,brown brown orange black brown
+M2 seed 1,O1,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O2,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E0,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 1,E1,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,2,0,True,False,False,colours,brown black orange gold,white brown violet black
+M2 seed 1,E1g,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,3,3,0,False,False,False,band count,brown black orange gold,violet violet brown
+M2 seed 1,E2,R016_a_5000K_jetson,jetson,R016,5000K,2.88,4,3,3,1,False,False,False,band count,brown black orange gold,violet red gold
+M2 seed 1,E2o,R016_a_5000K_jetson,jetson,R016,5000K,3.19,4,2,2,1,False,False,False,band count,brown black orange gold,
+M2 seed 1,E3,R016_a_5000K_jetson,jetson,R016,5000K,3.24,4,1,1,0,False,False,False,band count,brown black orange gold,
+M2 seed 1,O1,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O2,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 1,E0,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E1,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E1g,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E2,R016_b_5000K_iphone,iphone,R016,5000K,1.19,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E2o,R016_b_5000K_iphone,iphone,R016,5000K,1.66,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E3,R016_b_5000K_iphone,iphone,R016,5000K,1.19,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,O1,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,O2,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E0,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 1,E1,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 1,E1g,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E2,R016_b_5000K_jetson,jetson,R016,5000K,2.63,4,3,3,1,False,False,False,band count,brown black orange gold,white brown brown
+M2 seed 1,E2o,R016_b_5000K_jetson,jetson,R016,5000K,2.93,4,2,2,1,False,False,False,band count,brown black orange gold,
+M2 seed 1,E3,R016_b_5000K_jetson,jetson,R016,5000K,2.43,4,4,4,1,True,False,False,colours,brown black orange gold,white brown brown brown
+M2 seed 1,O1,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O2,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 1,E0,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E1,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E1g,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E2,R016_c_5000K_iphone,iphone,R016,5000K,1.31,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E2o,R016_c_5000K_iphone,iphone,R016,5000K,1.48,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,E3,R016_c_5000K_iphone,iphone,R016,5000K,1.31,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 1,O1,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O2,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E0,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,2,2,1,False,False,False,band count,brown black orange gold,
+M2 seed 1,E1,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,3,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 1,E1g,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,2,1,True,False,False,colours,brown black orange gold,brown black violet brown
+M2 seed 1,E2,R016_c_5000K_jetson,jetson,R016,5000K,2.46,4,4,4,2,True,False,False,colours,brown black orange gold,brown black violet silver
+M2 seed 1,E2o,R016_c_5000K_jetson,jetson,R016,5000K,3.36,4,3,3,2,False,False,False,band count,brown black orange gold,violet black brown
+M2 seed 1,E3,R016_c_5000K_jetson,jetson,R016,5000K,2.43,4,5,4,4,False,False,False,band count,brown black orange gold,brown brown black orange gold
+M2 seed 1,O1,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,2,2,2,False,False,False,band count,brown black orange gold,
+M2 seed 1,O2,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black violet brown
+M2 seed 1,E0,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E1,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E1g,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E2,R038_a_5000K_iphone,iphone,R038,5000K,1.78,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E2o,R038_a_5000K_iphone,iphone,R038,5000K,2.22,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E3,R038_a_5000K_iphone,iphone,R038,5000K,1.78,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,O1,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 1,O2,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E0,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black brown
+M2 seed 1,E1,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,1,False,False,False,band count,brown black red gold,brown black black black gold
+M2 seed 1,E1g,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black brown
+M2 seed 1,E2,R038_a_5000K_jetson,jetson,R038,5000K,3.29,4,4,3,2,True,False,False,colours,brown black red gold,grey red silver gold
+M2 seed 1,E2o,R038_a_5000K_jetson,jetson,R038,5000K,3.65,4,4,3,2,True,False,False,colours,brown black red gold,grey red silver brown
+M2 seed 1,E3,R038_a_5000K_jetson,jetson,R038,5000K,3.26,4,3,3,2,False,False,False,band count,brown black red gold,black brown gold
+M2 seed 1,O1,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black black red gold
+M2 seed 1,O2,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 1,E0,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E1,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E1g,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E2,R038_b_5000K_iphone,iphone,R038,5000K,1.33,4,3,3,1,False,False,False,band count,brown black red gold,black brown brown
+M2 seed 1,E2o,R038_b_5000K_iphone,iphone,R038,5000K,1.56,4,4,4,1,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E3,R038_b_5000K_iphone,iphone,R038,5000K,1.33,4,3,3,1,False,False,False,band count,brown black red gold,black brown brown
+M2 seed 1,O1,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 1,O2,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E0,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,3,3,1,False,False,False,band count,brown black red gold,brown brown brown
+M2 seed 1,E1,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,3,1,True,False,False,colours,brown black red gold,brown black yellow brown
+M2 seed 1,E1g,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,3,1,True,False,False,colours,brown black red gold,brown black yellow brown
+M2 seed 1,E2,R038_b_5000K_jetson,jetson,R038,5000K,2.34,4,2,2,1,False,False,False,band count,brown black red gold,
+M2 seed 1,E2o,R038_b_5000K_jetson,jetson,R038,5000K,2.74,4,4,4,2,True,False,False,colours,brown black red gold,brown black violet brown
+M2 seed 1,E3,R038_b_5000K_jetson,jetson,R038,5000K,2.41,4,2,2,1,False,False,False,band count,brown black red gold,
+M2 seed 1,O1,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,3,3,3,False,False,False,band count,brown black red gold,brown red gold
+M2 seed 1,O2,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown brown brown brown
+M2 seed 1,E0,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E1,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E1g,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E2,R038_c_5000K_iphone,iphone,R038,5000K,1.45,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E2o,R038_c_5000K_iphone,iphone,R038,5000K,1.63,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E3,R038_c_5000K_iphone,iphone,R038,5000K,1.45,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,O1,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 1,O2,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E0,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 1,E1,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,3,1,True,False,False,colours,brown black red gold,brown black black gold
+M2 seed 1,E1g,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,5,3,0,False,False,False,band count,brown black red gold,brown black black black brown
+M2 seed 1,E2,R038_c_5000K_jetson,jetson,R038,5000K,2.48,4,5,4,2,False,False,False,band count,brown black red gold,brown black black white gold
+M2 seed 1,E2o,R038_c_5000K_jetson,jetson,R038,5000K,2.87,4,5,4,1,False,False,False,band count,brown black red gold,brown green black white gold
+M2 seed 1,E3,R038_c_5000K_jetson,jetson,R038,5000K,2.32,4,5,4,2,False,False,False,band count,brown black red gold,brown black black white gold
+M2 seed 1,O1,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 1,O2,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 1,E0,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E1,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E1g,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E2,R016_a_2700K_iphone,iphone,R016,2700K,1.88,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E2o,R016_a_2700K_iphone,iphone,R016,2700K,1.95,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E3,R016_a_2700K_iphone,iphone,R016,2700K,1.88,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O1,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O2,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E0,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,brown brown black gold gold
+M2 seed 1,E1,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,brown black black gold gold
+M2 seed 1,E1g,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,3,3,True,False,False,colours,brown black orange gold,brown black black gold
+M2 seed 1,E2,R016_a_2700K_jetson,jetson,R016,2700K,3.13,4,2,2,1,False,False,False,band count,brown black orange gold,
+M2 seed 1,E2o,R016_a_2700K_jetson,jetson,R016,2700K,3.78,4,2,2,0,False,False,False,band count,brown black orange gold,
+M2 seed 1,E3,R016_a_2700K_jetson,jetson,R016,2700K,3.38,4,3,2,2,False,False,False,band count,brown black orange gold,orange black brown
+M2 seed 1,O1,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,brown brown black gold gold
+M2 seed 1,O2,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black black gold
+M2 seed 1,E0,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E1,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E1g,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E2,R016_b_2700K_iphone,iphone,R016,2700K,1.44,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E2o,R016_b_2700K_iphone,iphone,R016,2700K,1.32,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E3,R016_b_2700K_iphone,iphone,R016,2700K,1.44,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O1,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O2,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E0,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown orange black black gold
+M2 seed 1,E1,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown black black black gold
+M2 seed 1,E1g,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown black black black gold
+M2 seed 1,E2,R016_b_2700K_jetson,jetson,R016,2700K,2.81,4,2,2,2,False,False,False,band count,brown black orange gold,
+M2 seed 1,E2o,R016_b_2700K_jetson,jetson,R016,2700K,2.48,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E3,R016_b_2700K_jetson,jetson,R016,2700K,2.58,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O1,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,4,False,False,False,band count,brown black orange gold,brown orange black orange gold
+M2 seed 1,O2,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black gold
+M2 seed 1,E0,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E1,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E1g,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E2,R016_c_2700K_iphone,iphone,R016,2700K,1.54,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E2o,R016_c_2700K_iphone,iphone,R016,2700K,1.53,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,E3,R016_c_2700K_iphone,iphone,R016,2700K,1.54,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O1,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 1,O2,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,orange orange black brown
+M2 seed 1,E0,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,3,False,False,False,band count,brown black orange gold,brown black black black gold
+M2 seed 1,E1,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,3,False,False,False,band count,brown black orange gold,brown black black black gold
+M2 seed 1,E1g,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,3,False,False,False,band count,brown black orange gold,brown black black black gold
+M2 seed 1,E2,R016_c_2700K_jetson,jetson,R016,2700K,3.21,4,5,3,2,False,False,False,band count,brown black orange gold,brown brown black red gold
+M2 seed 1,E2o,R016_c_2700K_jetson,jetson,R016,2700K,2.88,4,5,4,3,False,False,False,band count,brown black orange gold,brown brown black red gold
+M2 seed 1,E3,R016_c_2700K_jetson,jetson,R016,2700K,3.01,4,5,4,3,False,False,False,band count,brown black orange gold,brown brown black orange brown
+M2 seed 1,O1,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,4,False,False,False,band count,brown black orange gold,brown black black orange gold
+M2 seed 1,O2,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,3,True,False,False,colours,brown black orange gold,brown black black gold
+M2 seed 1,E0,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black orange brown
+M2 seed 1,E1,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black orange brown
+M2 seed 1,E1g,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black orange brown
+M2 seed 1,E2,R038_a_2700K_iphone,iphone,R038,2700K,1.72,4,4,4,3,True,False,False,colours,brown black red gold,brown black orange gold
+M2 seed 1,E2o,R038_a_2700K_iphone,iphone,R038,2700K,1.56,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E3,R038_a_2700K_iphone,iphone,R038,2700K,1.72,4,4,4,3,True,False,False,colours,brown black red gold,brown black orange gold
+M2 seed 1,O1,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 1,O2,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black orange brown
+M2 seed 1,E0,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,3,False,False,False,band count,brown black red gold,brown black black orange gold
+M2 seed 1,E1,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown orange black black brown
+M2 seed 1,E1g,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black gold
+M2 seed 1,E2,R038_a_2700K_jetson,jetson,R038,2700K,2.91,4,3,3,1,False,False,False,band count,brown black red gold,black brown brown
+M2 seed 1,E2o,R038_a_2700K_jetson,jetson,R038,2700K,2.92,4,3,3,1,False,False,False,band count,brown black red gold,black orange brown
+M2 seed 1,E3,R038_a_2700K_jetson,jetson,R038,2700K,2.76,4,4,4,1,True,False,False,colours,brown black red gold,brown brown black gold
+M2 seed 1,O1,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black red orange gold
+M2 seed 1,O2,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black black gold
+M2 seed 1,E0,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E1,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E1g,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E2,R038_b_2700K_iphone,iphone,R038,2700K,1.75,4,3,3,2,False,False,False,band count,brown black red gold,brown black brown
+M2 seed 1,E2o,R038_b_2700K_iphone,iphone,R038,2700K,1.67,4,3,3,2,False,False,False,band count,brown black red gold,brown black brown
+M2 seed 1,E3,R038_b_2700K_iphone,iphone,R038,2700K,1.75,4,3,3,2,False,False,False,band count,brown black red gold,brown black brown
+M2 seed 1,O1,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 1,O2,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 1,E0,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,3,3,0,False,False,False,band count,brown black red gold,gold gold brown
+M2 seed 1,E1,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,brown brown gold gold
+M2 seed 1,E1g,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,brown brown gold gold
+M2 seed 1,E2,R038_b_2700K_jetson,jetson,R038,2700K,2.87,4,1,1,1,False,False,False,band count,brown black red gold,
+M2 seed 1,E2o,R038_b_2700K_jetson,jetson,R038,2700K,3.11,4,0,0,0,False,False,False,band count,brown black red gold,
+M2 seed 1,E3,R038_b_2700K_jetson,jetson,R038,2700K,2.98,4,1,1,1,False,False,False,band count,brown black red gold,
+M2 seed 1,O1,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,3,3,3,False,False,False,band count,brown black red gold,brown red gold
+M2 seed 1,O2,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,0,True,False,False,colours,brown black red gold,brown brown gold gold
+M2 seed 1,E0,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 1,E1,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 1,E1g,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 1,E2,R038_c_2700K_iphone,iphone,R038,2700K,1.67,4,5,4,2,False,False,False,band count,brown black red gold,orange black brown black brown
+M2 seed 1,E2o,R038_c_2700K_iphone,iphone,R038,2700K,1.65,4,5,4,2,False,False,False,band count,brown black red gold,orange black brown black brown
+M2 seed 1,E3,R038_c_2700K_iphone,iphone,R038,2700K,1.67,4,5,4,2,False,False,False,band count,brown black red gold,orange black brown black brown
+M2 seed 1,O1,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black red black gold
+M2 seed 1,O2,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 1,E0,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,3,1,False,False,False,band count,brown black red gold,brown red brown brown brown
+M2 seed 1,E1,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,4,3,1,True,False,False,colours,brown black red gold,brown brown brown brown
+M2 seed 1,E1g,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,2,1,False,False,False,band count,brown black red gold,brown black red brown brown
+M2 seed 1,E2,R038_c_2700K_jetson,jetson,R038,2700K,2.81,4,4,3,1,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 1,E2o,R038_c_2700K_jetson,jetson,R038,2700K,3.49,4,5,3,2,False,False,False,band count,brown black red gold,yellow black brown green gold
+M2 seed 1,E3,R038_c_2700K_jetson,jetson,R038,2700K,2.58,4,4,2,2,True,False,False,colours,brown black red gold,white black brown gold
+M2 seed 1,O1,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,3,3,False,False,False,band count,brown black red gold,brown brown black red gold
+M2 seed 1,O2,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown brown brown brown
+M2 seed 2,E0,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E1,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E1g,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E2,R016_a_5000K_iphone,iphone,R016,5000K,1.76,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E2o,R016_a_5000K_iphone,iphone,R016,5000K,1.87,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E3,R016_a_5000K_iphone,iphone,R016,5000K,1.76,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O1,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O2,R016_a_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E0,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown black black brown brown
+M2 seed 2,E1,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E1g,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown black black brown brown
+M2 seed 2,E2,R016_a_5000K_jetson,jetson,R016,5000K,3.01,4,4,4,2,True,False,False,colours,brown black orange gold,brown brown brown gold
+M2 seed 2,E2o,R016_a_5000K_jetson,jetson,R016,5000K,3.19,4,3,3,1,False,False,False,band count,brown black orange gold,brown brown gold
+M2 seed 2,E3,R016_a_5000K_jetson,jetson,R016,5000K,2.84,4,4,4,3,True,False,False,colours,brown black orange gold,brown black red gold
+M2 seed 2,O1,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,5,4,4,False,False,False,band count,brown black orange gold,brown black black gold brown
+M2 seed 2,O2,R016_a_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E0,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E1,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E1g,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E2,R016_b_5000K_iphone,iphone,R016,5000K,1.17,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E2o,R016_b_5000K_iphone,iphone,R016,5000K,1.66,4,4,4,3,True,False,False,colours,brown black orange gold,grey red black brown
+M2 seed 2,E3,R016_b_5000K_iphone,iphone,R016,5000K,1.17,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,O1,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,3,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,O2,R016_b_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E0,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E1,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown black black black brown
+M2 seed 2,E1g,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E2,R016_b_5000K_jetson,jetson,R016,5000K,2.71,4,1,1,1,False,False,False,band count,brown black orange gold,
+M2 seed 2,E2o,R016_b_5000K_jetson,jetson,R016,5000K,2.93,4,0,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 2,E3,R016_b_5000K_jetson,jetson,R016,5000K,2.81,4,1,1,1,False,False,False,band count,brown black orange gold,
+M2 seed 2,O1,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O2,R016_b_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E0,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E1,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E1g,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E2,R016_c_5000K_iphone,iphone,R016,5000K,1.29,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E2o,R016_c_5000K_iphone,iphone,R016,5000K,1.48,4,4,4,3,True,False,False,colours,brown black orange gold,yellow orange black brown
+M2 seed 2,E3,R016_c_5000K_iphone,iphone,R016,5000K,1.29,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O1,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O2,R016_c_5000K_iphone,iphone,R016,5000K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E0,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,3,2,True,False,False,colours,brown black orange gold,brown black red brown
+M2 seed 2,E1,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,1,1,True,False,False,colours,brown black orange gold,brown black violet brown
+M2 seed 2,E1g,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,3,2,True,False,False,colours,brown black orange gold,brown black violet brown
+M2 seed 2,E2,R016_c_5000K_jetson,jetson,R016,5000K,2.45,4,4,4,2,True,False,False,colours,brown black orange gold,brown black red gold
+M2 seed 2,E2o,R016_c_5000K_jetson,jetson,R016,5000K,3.36,4,3,3,1,False,False,False,band count,brown black orange gold,red violet brown
+M2 seed 2,E3,R016_c_5000K_jetson,jetson,R016,5000K,2.42,4,4,4,1,True,False,False,colours,brown black orange gold,brown red violet brown
+M2 seed 2,O1,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,3,3,True,False,False,colours,brown black orange gold,brown black red gold
+M2 seed 2,O2,R016_c_5000K_jetson,jetson,R016,5000K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E0,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 2,E1,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 2,E1g,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 2,E2,R038_a_5000K_iphone,iphone,R038,5000K,1.82,4,5,4,2,False,True,False,exact,brown black red gold,brown black black brown brown
+M2 seed 2,E2o,R038_a_5000K_iphone,iphone,R038,5000K,2.22,4,5,4,3,False,False,False,band count,brown black red gold,brown black red white brown
+M2 seed 2,E3,R038_a_5000K_iphone,iphone,R038,5000K,1.82,4,5,4,2,False,True,False,exact,brown black red gold,brown black black brown brown
+M2 seed 2,O1,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,O2,R038_a_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 2,E0,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,True,False,exact,brown black red gold,brown black black brown brown
+M2 seed 2,E1,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black brown
+M2 seed 2,E1g,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,True,False,exact,brown black red gold,brown black black brown brown
+M2 seed 2,E2,R038_a_5000K_jetson,jetson,R038,5000K,3.0,4,4,3,2,True,False,False,colours,brown black red gold,green brown silver gold
+M2 seed 2,E2o,R038_a_5000K_jetson,jetson,R038,5000K,3.65,4,3,3,0,False,False,False,band count,brown black red gold,brown brown brown
+M2 seed 2,E3,R038_a_5000K_jetson,jetson,R038,5000K,3.03,4,4,3,1,True,False,False,colours,brown black red gold,brown brown silver brown
+M2 seed 2,O1,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black black red gold
+M2 seed 2,O2,R038_a_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E0,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 2,E1,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 2,E1g,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 2,E2,R038_b_5000K_iphone,iphone,R038,5000K,1.36,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E2o,R038_b_5000K_iphone,iphone,R038,5000K,1.56,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E3,R038_b_5000K_iphone,iphone,R038,5000K,1.36,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,O1,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,O2,R038_b_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 2,E0,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,3,False,False,False,band count,brown black red gold,brown black black red brown
+M2 seed 2,E1,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,orange black black black brown
+M2 seed 2,E1g,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,3,False,False,False,band count,brown black red gold,brown black red red brown
+M2 seed 2,E2,R038_b_5000K_jetson,jetson,R038,5000K,2.71,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E2o,R038_b_5000K_jetson,jetson,R038,5000K,2.74,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E3,R038_b_5000K_jetson,jetson,R038,5000K,2.47,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,O1,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black black red gold
+M2 seed 2,O2,R038_b_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 2,E0,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E1,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E1g,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E2,R038_c_5000K_iphone,iphone,R038,5000K,1.46,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E2o,R038_c_5000K_iphone,iphone,R038,5000K,1.63,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 2,E3,R038_c_5000K_iphone,iphone,R038,5000K,1.46,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,O1,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,O2,R038_c_5000K_iphone,iphone,R038,5000K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E0,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black brown
+M2 seed 2,E1,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black brown
+M2 seed 2,E1g,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black black brown
+M2 seed 2,E2,R038_c_5000K_jetson,jetson,R038,5000K,2.65,4,2,2,1,False,False,False,band count,brown black red gold,
+M2 seed 2,E2o,R038_c_5000K_jetson,jetson,R038,5000K,2.87,4,2,2,0,False,False,False,band count,brown black red gold,
+M2 seed 2,E3,R038_c_5000K_jetson,jetson,R038,5000K,2.44,4,3,3,1,False,False,False,band count,brown black red gold,black black black
+M2 seed 2,O1,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black black red gold
+M2 seed 2,O2,R038_c_5000K_jetson,jetson,R038,5000K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 2,E0,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E1,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E1g,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E2,R016_a_2700K_iphone,iphone,R016,2700K,1.84,4,4,4,2,True,False,False,colours,brown black orange gold,brown black red brown
+M2 seed 2,E2o,R016_a_2700K_iphone,iphone,R016,2700K,1.95,4,4,4,3,True,False,False,colours,brown black orange gold,brown black brown gold
+M2 seed 2,E3,R016_a_2700K_iphone,iphone,R016,2700K,1.84,4,4,4,2,True,False,False,colours,brown black orange gold,brown black red brown
+M2 seed 2,O1,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O2,R016_a_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E0,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,3,2,True,False,False,colours,brown black orange gold,brown brown brown gold
+M2 seed 2,E1,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,3,2,True,False,False,colours,brown black orange gold,brown black brown brown
+M2 seed 2,E1g,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,3,1,True,False,False,colours,brown black orange gold,brown brown brown brown
+M2 seed 2,E2,R016_a_2700K_jetson,jetson,R016,2700K,2.98,4,1,1,1,False,False,False,band count,brown black orange gold,
+M2 seed 2,E2o,R016_a_2700K_jetson,jetson,R016,2700K,3.78,4,0,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 2,E3,R016_a_2700K_jetson,jetson,R016,2700K,2.71,4,4,2,0,True,False,False,colours,brown black orange gold,brown brown brown brown
+M2 seed 2,O1,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,3,3,True,False,False,colours,brown black orange gold,brown brown black gold
+M2 seed 2,O2,R016_a_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown brown black gold
+M2 seed 2,E0,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange silver
+M2 seed 2,E1,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange silver
+M2 seed 2,E1g,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange silver
+M2 seed 2,E2,R016_b_2700K_iphone,iphone,R016,2700K,1.42,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E2o,R016_b_2700K_iphone,iphone,R016,2700K,1.32,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E3,R016_b_2700K_iphone,iphone,R016,2700K,1.42,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O1,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O2,R016_b_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange silver
+M2 seed 2,E0,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,0,False,True,False,exact,brown black orange gold,brown black black red brown
+M2 seed 2,E1,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,0,False,False,False,band count,brown black orange gold,red black black red brown
+M2 seed 2,E1g,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,1,False,False,False,band count,brown black orange gold,brown black black black brown
+M2 seed 2,E2,R016_b_2700K_jetson,jetson,R016,2700K,2.77,4,2,2,2,False,False,False,band count,brown black orange gold,
+M2 seed 2,E2o,R016_b_2700K_jetson,jetson,R016,2700K,2.48,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E3,R016_b_2700K_jetson,jetson,R016,2700K,2.67,4,0,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 2,O1,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,5,3,3,False,False,False,band count,brown black orange gold,brown black black orange gold
+M2 seed 2,O2,R016_b_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,1,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E0,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E1,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E1g,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E2,R016_c_2700K_iphone,iphone,R016,2700K,1.48,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E2o,R016_c_2700K_iphone,iphone,R016,2700K,1.53,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,E3,R016_c_2700K_iphone,iphone,R016,2700K,1.48,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O1,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,4,True,True,True,exact,brown black orange gold,brown black orange gold
+M2 seed 2,O2,R016_c_2700K_iphone,iphone,R016,2700K,1.0,4,4,4,3,True,True,False,exact,brown black orange gold,brown black orange brown
+M2 seed 2,E0,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown black black black brown
+M2 seed 2,E1,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,2,False,False,False,band count,brown black orange gold,brown black black black brown
+M2 seed 2,E1g,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E2,R016_c_2700K_jetson,jetson,R016,2700K,3.1,4,0,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 2,E2o,R016_c_2700K_jetson,jetson,R016,2700K,2.88,4,2,2,1,False,False,False,band count,brown black orange gold,
+M2 seed 2,E3,R016_c_2700K_jetson,jetson,R016,2700K,2.95,4,0,0,0,False,False,False,band count,brown black orange gold,
+M2 seed 2,O1,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,5,4,4,False,False,False,band count,brown black orange gold,brown black black orange gold
+M2 seed 2,O2,R016_c_2700K_jetson,jetson,R016,2700K,1.0,4,4,4,2,True,False,False,colours,brown black orange gold,brown black black brown
+M2 seed 2,E0,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E1,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E1g,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E2,R038_a_2700K_iphone,iphone,R038,2700K,1.55,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E2o,R038_a_2700K_iphone,iphone,R038,2700K,1.56,4,4,4,3,True,False,False,colours,brown black red gold,brown black brown gold
+M2 seed 2,E3,R038_a_2700K_iphone,iphone,R038,2700K,1.55,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,O1,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,O2,R038_a_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,4,True,True,True,exact,brown black red gold,brown black red gold
+M2 seed 2,E0,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black red brown
+M2 seed 2,E1,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black orange brown
+M2 seed 2,E1g,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black black red brown
+M2 seed 2,E2,R038_a_2700K_jetson,jetson,R038,2700K,2.78,4,4,4,1,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E2o,R038_a_2700K_jetson,jetson,R038,2700K,2.92,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E3,R038_a_2700K_jetson,jetson,R038,2700K,2.77,4,4,4,1,True,False,False,colours,brown black red gold,brown brown black gold
+M2 seed 2,O1,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black red red gold
+M2 seed 2,O2,R038_a_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black black brown
+M2 seed 2,E0,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,3,False,False,False,band count,brown black red gold,brown black red red brown
+M2 seed 2,E1,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,3,False,False,False,band count,brown black red gold,brown black red red brown
+M2 seed 2,E1g,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,3,False,False,False,band count,brown black red gold,brown black red red brown
+M2 seed 2,E2,R038_b_2700K_iphone,iphone,R038,2700K,1.75,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E2o,R038_b_2700K_iphone,iphone,R038,2700K,1.67,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E3,R038_b_2700K_iphone,iphone,R038,2700K,1.75,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,O1,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black red red gold
+M2 seed 2,O2,R038_b_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,3,True,True,False,exact,brown black red gold,brown black red brown
+M2 seed 2,E0,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown brown orange black brown
+M2 seed 2,E1,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown brown orange black brown
+M2 seed 2,E1g,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown brown orange black brown
+M2 seed 2,E2,R038_b_2700K_jetson,jetson,R038,2700K,3.17,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E2o,R038_b_2700K_jetson,jetson,R038,2700K,3.11,4,3,3,2,False,False,False,band count,brown black red gold,brown black brown
+M2 seed 2,E3,R038_b_2700K_jetson,jetson,R038,2700K,3.15,4,3,3,2,False,False,False,band count,brown black red gold,brown black brown
+M2 seed 2,O1,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black red red gold
+M2 seed 2,O2,R038_b_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black orange brown
+M2 seed 2,E0,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 2,E1,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 2,E1g,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 2,E2,R038_c_2700K_iphone,iphone,R038,2700K,1.59,4,5,4,2,False,False,False,band count,brown black red gold,orange black brown black brown
+M2 seed 2,E2o,R038_c_2700K_iphone,iphone,R038,2700K,1.65,4,5,4,2,False,False,False,band count,brown black red gold,orange black brown black brown
+M2 seed 2,E3,R038_c_2700K_iphone,iphone,R038,2700K,1.59,4,5,4,2,False,False,False,band count,brown black red gold,orange black brown black brown
+M2 seed 2,O1,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,5,4,4,False,False,False,band count,brown black red gold,brown black red black gold
+M2 seed 2,O2,R038_c_2700K_iphone,iphone,R038,2700K,1.0,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E0,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,1,1,False,False,False,band count,brown black red gold,brown black red brown brown
+M2 seed 2,E1,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,3,2,False,False,False,band count,brown black red gold,brown black red black brown
+M2 seed 2,E1g,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,2,1,False,False,False,band count,brown black red gold,brown black red brown brown
+M2 seed 2,E2,R038_c_2700K_jetson,jetson,R038,2700K,2.6,4,4,4,2,True,False,False,colours,brown black red gold,brown black brown brown
+M2 seed 2,E2o,R038_c_2700K_jetson,jetson,R038,2700K,3.49,4,3,2,1,False,False,False,band count,brown black red gold,yellow black brown
+M2 seed 2,E3,R038_c_2700K_jetson,jetson,R038,2700K,2.84,4,5,4,3,False,False,False,band count,brown black red gold,brown black red black gold
+M2 seed 2,O1,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,5,1,1,False,False,False,band count,brown black red gold,brown black red brown brown
+M2 seed 2,O2,R038_c_2700K_jetson,jetson,R038,2700K,1.0,4,4,4,1,True,False,False,colours,brown black red gold,brown brown brown brown

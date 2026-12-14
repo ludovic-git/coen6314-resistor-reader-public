@@ -1,0 +1,22 @@
+HSV baseline, colour step (band outlines from the labels), 12 Gaussian colours, decoder with cues: both
+Colour models from 3935 training bands. Scored on: val.
+
+Bands, cheapest colour: 591 / 850 correct (69.5 %)
+Per colour (bands correct / bands, then the most frequent wrong answers):
+  black    126 / 160  ( 78.8 %)   grey 20, brown 5, blue 5
+  brown     97 / 210  ( 46.2 %)   black 87, red 7, orange 7
+  red       91 / 120  ( 75.8 %)   brown 14, violet 10, orange 3
+  orange    61 / 70   ( 87.1 %)   brown 9
+  yellow    32 / 60   ( 53.3 %)   gold 23, green 5
+  green     48 / 50   ( 96.0 %)   yellow 1, silver 1
+  blue       4 / 10   ( 40.0 %)   silver 4, black 1, grey 1
+  violet    12 / 20   ( 60.0 %)   brown 4, red 4
+  grey       2 / 10   ( 20.0 %)   black 8
+  white     12 / 20   ( 60.0 %)   silver 7, grey 1
+  gold      90 / 100  ( 90.0 %)   yellow 6, white 3, brown 1
+  silver    16 / 20   ( 80.0 %)   white 4
+Images, exact value, free reading: 64 / 190 (33.7 %)
+Images, exact colour sequence, code-constrained reading: 95 / 190 (50.0 %)
+Images, exact value, code-constrained reading: 99 / 190 (52.1 %)
+Images, reading direction right, with the true colours: 185 / 190 (97.4 %)
+Resistors whose value is exact on most of their photos: 9 / 19

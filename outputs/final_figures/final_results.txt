@@ -1,0 +1,28 @@
+S5 validation results per run (exact values), main reading; selected runs: M1 m1_b8_seed0, M2 None, M3 None, M2s m2s_b4_seed0
+  Jaymarks val     m1_b8_seed0    186/190 (selected)
+  Jaymarks val     m1_b8_seed1    189/190
+  Jaymarks val     m1_b8_seed2    187/190
+  Jaymarks val     m2_seed0       181/190
+  Jaymarks val     m2_seed1       186/190
+  Jaymarks val     m2_seed2       185/190
+  Jaymarks val     m3_finetune    181/190
+  Jaymarks val     m3_p2          174/190
+  Jaymarks val     m2s_b4_seed0   187/190 (selected)
+  Jaymarks val     m2s_long       185/190
+  iPhone           m1_b8_seed0    0/12 (selected)
+  iPhone           m2_seed0       9/12
+  iPhone           m2_seed1       5/12
+  iPhone           m2_seed2       9/12
+  iPhone           m3_finetune    9/12
+  iPhone           m3_p2          6/12
+  iPhone           m2s_b4_seed0   9/12 (selected)
+  iPhone           m2s_long       9/12
+  IMX219           m1_b8_seed0    0/12 (selected)
+  IMX219           m2_seed0       0/12
+  IMX219           m2_seed1       0/12
+  IMX219           m2_seed2       2/12
+  IMX219           m3_finetune    0/12
+  IMX219           m3_p2          0/12
+  IMX219           m2s_b4_seed0   3/12 (selected)
+  IMX219           m2s_long       2/12
+  validation only; the test is read once after every choice is frozen

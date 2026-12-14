@@ -1,0 +1,7 @@
+# Capture tools (capture_app.py, capture_session.py, iphone_shot.py), on top of requirements.txt and
+# requirements-yolo.txt, in the same PC venv (.venv): the PC then runs every script with one environment.
+#   uv pip install --python .venv/bin/python -r requirements-capture.txt
+# Installed on 2026-12-13 into .venv without changing any other package (checked with --dry-run).
+# Not in a venv: ble_shutter.py uses the system's dbus and gi bindings (python3-dbus, python3-gi), so it runs
+# with /usr/bin/python3 (capture_app.py starts it that way). TensorRT scripts (jetson_*.py) run on the Jetson only.
+pymobiledevice3==11.70.0

@@ -1,0 +1,191 @@
+id,resistor,true_colours,read_colours,exact_value,band_count_right
+j0001,5B-1K5-T1,brown green black brown brown,violet orange red black brown,False,True
+j0010,4B-1K2-T5,brown red red gold,red red brown,False,False
+j0022,5B-5K1-T1,green brown black brown brown,blue grey silver silver,False,False
+j0025,4B-12R-T5,brown red black gold,,False,False
+j0029,5B-15K-T1,brown green black red brown,,False,False
+j0043,5B-300R-T1,orange black black black brown,orange black black black brown,True,True
+j0060,4B-390K-T5,orange white yellow gold,brown orange white gold,False,True
+j0065,5B-120R-T1,brown red black black brown,,False,False
+j0069,4B-470K-T5,yellow violet yellow gold,,False,False
+j0073,4B-390K-T5,orange white yellow gold,gold gold yellow,False,False
+j0078,4B-68R-T5,blue grey black gold,black black grey,False,False
+j0082,4B-68R-T5,blue grey black gold,brown blue gold gold,False,True
+j0084,5B-5R1-T1,green brown black silver brown,brown black black green silver,False,True
+j0091,5B-1K5-T1,brown green black brown brown,brown brown black brown silver,False,True
+j0095,5B-5K1-T1,green brown black brown brown,brown brown black brown silver,False,True
+j0107,5B-15K-T1,brown green black red brown,yellow white white white brown,False,True
+j0117,4B-120K-T5,brown red yellow gold,gold yellow red,False,False
+j0134,5B-300R-T1,orange black black black brown,,False,False
+j0135,4B-390K-T5,orange white yellow gold,brown orange orange white gold,False,False
+j0136,4B-12R-T5,brown red black gold,black red brown,False,False
+j0141,4B-15K-T5,brown green orange gold,brown green orange,False,False
+j0144,5B-2M2-T1,red red black yellow brown,red red black yellow brown,True,True
+j0147,5B-120R-T1,brown red black black brown,brown brown black black brown,False,True
+j0151,4B-390K-T5,orange white yellow gold,brown red yellow brown silver,False,False
+j0163,5B-5K1-T1,green brown black brown brown,green brown black black brown,False,True
+j0167,5B-2M2-T1,red red black yellow brown,gold gold orange gold white,False,True
+j0171,4B-68R-T5,blue grey black gold,,False,False
+j0179,5B-3R3-T1,orange orange black silver brown,,False,False
+j0189,5B-2K4-T1,red yellow black brown brown,violet green black black silver,False,True
+j0198,4B-39R-T5,orange white black gold,,False,False
+j0203,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,True,True
+j0204,4B-39R-T5,orange white black gold,orange white black gold,True,True
+j0221,4B-22K-T5,red red orange gold,yellow orange red red brown,False,False
+j0232,5B-3R3-T1,orange orange black silver brown,orange orange black grey brown,False,True
+j0234,4B-390K-T5,orange white yellow gold,brown orange silver gold,False,True
+j0240,4B-390K-T5,orange white yellow gold,,False,False
+j0241,4B-27R-T5,red violet black gold,grey black blue silver silver,False,False
+j0251,5B-5R1-T1,green brown black silver brown,green brown black white brown,False,True
+j0258,4B-39R-T5,orange white black gold,blue blue violet silver silver,False,False
+j0265,4B-15K-T5,brown green orange gold,brown green orange,False,False
+j0268,4B-15K-T5,brown green orange gold,brown brown green orange gold,False,False
+j0270,4B-15K-T5,brown green orange gold,white brown white brown,False,True
+j0278,5B-1K5-T1,brown green black brown brown,blue grey black brown silver,False,True
+j0280,5B-1K5-T1,brown green black brown brown,brown black black brown silver,False,True
+j0298,5B-1K5-T1,brown green black brown brown,red violet black brown red,False,True
+j0303,4B-1K2-T5,brown red red gold,,False,False
+j0305,4B-120K-T5,brown red yellow gold,orange orange red yellow gold,False,False
+j0306,4B-390K-T5,orange white yellow gold,yellow gold gold,False,False
+j0313,4B-68R-T5,blue grey black gold,blue brown white violet red,False,False
+j0315,5B-15K-T1,brown green black red brown,violet violet violet red violet,False,True
+j0316,5B-2K4-T1,red yellow black brown brown,brown brown black red silver,False,True
+j0322,5B-2M2-T1,red red black yellow brown,red red black yellow brown,True,True
+j0333,5B-15K-T1,brown green black red brown,,False,False
+j0341,5B-15K-T1,brown green black red brown,brown green black red brown,True,True
+j0343,4B-470K-T5,yellow violet yellow gold,yellow violet yellow white brown,False,False
+j0352,4B-1K2-T5,brown red red gold,red red brown brown brown,False,False
+j0353,4B-12R-T5,brown red black gold,gold gold gold,False,False
+j0357,4B-39R-T5,orange white black gold,brown brown grey orange brown,False,False
+j0359,4B-22K-T5,red red orange gold,,False,False
+j0372,5B-5R1-T1,green brown black silver brown,,False,False
+j0375,4B-12R-T5,brown red black gold,red red black gold gold,False,False
+j0383,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,True,True
+j0421,5B-2K4-T1,red yellow black brown brown,yellow white white grey silver,False,True
+j0427,5B-120R-T1,brown red black black brown,,False,False
+j0431,4B-27R-T5,red violet black gold,red red green,False,False
+j0445,5B-120R-T1,brown red black black brown,brown brown grey,False,False
+j0449,4B-27R-T5,red violet black gold,,False,False
+j0461,5B-5K1-T1,green brown black brown brown,green brown black brown brown,True,True
+j0477,5B-1K5-T1,brown green black brown brown,,False,False
+j0490,4B-22K-T5,red red orange gold,red red orange gold,True,True
+j0492,5B-1K5-T1,brown green black brown brown,brown brown black brown silver,False,True
+j0498,4B-1K2-T5,brown red red gold,red red brown,False,False
+j0500,5B-5R1-T1,green brown black silver brown,,False,False
+j0509,5B-5K1-T1,green brown black brown brown,brown black black brown silver,False,True
+j0513,4B-1K2-T5,brown red red gold,brown red red brown,True,True
+j0517,5B-120R-T1,brown red black black brown,brown red black black brown,True,True
+j0519,5B-5R1-T1,green brown black silver brown,green brown black silver brown,True,True
+j0520,4B-12R-T5,brown red black gold,,False,False
+j0525,5B-2M2-T1,red red black yellow brown,red red black green brown,False,True
+j0526,5B-15K-T1,brown green black red brown,,False,False
+j0546,4B-470K-T5,yellow violet yellow gold,gold red gold,False,False
+j0547,4B-68R-T5,blue grey black gold,,False,False
+j0571,5B-2K4-T1,red yellow black brown brown,red yellow black brown red,True,True
+j0579,4B-120K-T5,brown red yellow gold,gold gold red,False,False
+j0580,4B-68R-T5,blue grey black gold,,False,False
+j0587,5B-2K4-T1,red yellow black brown brown,brown brown green red silver,False,True
+j0589,5B-3R3-T1,orange orange black silver brown,,False,False
+j0599,4B-470K-T5,yellow violet yellow gold,yellow violet gold gold,False,True
+j0608,5B-5K1-T1,green brown black brown brown,brown black black brown,False,False
+j0609,4B-12R-T5,brown red black gold,,False,False
+j0616,5B-300R-T1,orange black black black brown,orange blue black blue red,False,True
+j0622,4B-22K-T5,red red orange gold,,False,False
+j0638,5B-15K-T1,brown green black red brown,,False,False
+j0640,4B-39R-T5,orange white black gold,,False,False
+j0642,4B-39R-T5,orange white black gold,orange grey black,False,False
+j0644,4B-22K-T5,red red orange gold,,False,False
+j0650,4B-120K-T5,brown red yellow gold,orange orange red yellow gold,False,False
+j0652,5B-120R-T1,brown red black black brown,black brown brown,False,False
+j0655,5B-3R3-T1,orange orange black silver brown,red violet orange silver,False,False
+j0660,4B-12R-T5,brown red black gold,,False,False
+j0664,4B-22K-T5,red red orange gold,brown orange red red,False,True
+j0665,4B-22K-T5,red red orange gold,red red orange,False,False
+j0669,4B-22K-T5,red red orange gold,,False,False
+j0670,4B-39R-T5,orange white black gold,orange white black gold brown,True,False
+j0680,5B-3R3-T1,orange orange black silver brown,orange orange black brown,False,False
+j0682,4B-1K2-T5,brown red red gold,brown red violet gold brown,False,False
+j0698,4B-22K-T5,red red orange gold,,False,False
+j0720,5B-2K4-T1,red yellow black brown brown,brown black black green red,False,True
+j0724,4B-12R-T5,brown red black gold,,False,False
+j0728,5B-5K1-T1,green brown black brown brown,brown brown black brown silver,False,True
+j0730,4B-68R-T5,blue grey black gold,,False,False
+j0733,5B-5R1-T1,green brown black silver brown,green brown black silver brown,True,True
+j0742,4B-15K-T5,brown green orange gold,brown green orange,False,False
+j0745,4B-390K-T5,orange white yellow gold,orange yellow grey orange silver,False,False
+j0748,5B-5R1-T1,green brown black silver brown,,False,False
+j0753,5B-3R3-T1,orange orange black silver brown,,False,False
+j0756,5B-2M2-T1,red red black yellow brown,violet brown green black silver,False,True
+j0772,5B-3R3-T1,orange orange black silver brown,,False,False
+j0773,5B-2K4-T1,red yellow black brown brown,,False,False
+j0777,4B-27R-T5,red violet black gold,,False,False
+j0780,4B-12R-T5,brown red black gold,gold gold gold,False,False
+j0784,5B-15K-T1,brown green black red brown,brown black red brown silver,False,True
+j0785,5B-300R-T1,orange black black black brown,,False,False
+j0787,5B-5K1-T1,green brown black brown brown,green brown black black brown,False,True
+j0788,4B-470K-T5,yellow violet yellow gold,,False,False
+j0789,4B-120K-T5,brown red yellow gold,gold gold red,False,False
+j0792,4B-120K-T5,brown red yellow gold,gold gold gold,False,False
+j0793,4B-15K-T5,brown green orange gold,brown green orange gold,True,True
+j0810,5B-15K-T1,brown green black red brown,brown red black green red,False,True
+j0813,4B-120K-T5,brown red yellow gold,,False,False
+j0815,5B-120R-T1,brown red black black brown,red black black red silver,False,True
+j0819,4B-27R-T5,red violet black gold,,False,False
+j0823,5B-1K5-T1,brown green black brown brown,,False,False
+j0833,5B-300R-T1,orange black black black brown,orange black black black brown,True,True
+j0840,5B-3R3-T1,orange orange black silver brown,orange orange black grey brown,False,True
+j0843,4B-470K-T5,yellow violet yellow gold,,False,False
+j0844,5B-2M2-T1,red red black yellow brown,red brown black green brown,False,True
+j0906,4B-22K-T5,red red orange gold,orange gold gold,False,False
+j0908,5B-3R3-T1,orange orange black silver brown,,False,False
+j0922,5B-300R-T1,orange black black black brown,orange black black black brown,True,True
+j0927,5B-120R-T1,brown red black black brown,,False,False
+j0932,4B-68R-T5,blue grey black gold,black black blue,False,False
+j0937,4B-470K-T5,yellow violet yellow gold,yellow violet gold brown,False,True
+j0945,5B-300R-T1,orange black black black brown,brown black black orange silver,False,True
+j0949,5B-2M2-T1,red red black yellow brown,red black green brown silver,False,True
+j0973,5B-2M2-T1,red red black yellow brown,yellow white white gold gold,False,True
+j0978,5B-5R1-T1,green brown black silver brown,yellow violet black silver,False,False
+j0981,4B-15K-T5,brown green orange gold,orange black brown brown,False,True
+j0987,5B-120R-T1,brown red black black brown,red red black red silver,False,True
+j0989,4B-12R-T5,brown red black gold,,False,False
+j0990,4B-390K-T5,orange white yellow gold,brown orange white gold,False,True
+j1019,4B-120K-T5,brown red yellow gold,yellow white white brown brown,False,False
+j1022,4B-27R-T5,red violet black gold,brown red violet black gold,False,False
+j1028,4B-15K-T5,brown green orange gold,grey yellow green brown gold,False,False
+j1032,4B-15K-T5,brown green orange gold,orange orange red black brown,False,False
+j1034,4B-1K2-T5,brown red red gold,,False,False
+j1042,4B-27R-T5,red violet black gold,,False,False
+j1047,4B-27R-T5,red violet black gold,red red brown brown brown,False,False
+j1050,4B-120K-T5,brown red yellow gold,,False,False
+j1055,4B-27R-T5,red violet black gold,red violet black gold,True,True
+j1058,4B-390K-T5,orange white yellow gold,,False,False
+j1064,5B-300R-T1,orange black black black brown,red blue violet blue red,False,True
+j1081,4B-1K2-T5,brown red red gold,red red red gold,False,True
+j1084,4B-68R-T5,blue grey black gold,white brown gold gold,False,True
+j1090,5B-15K-T1,brown green black red brown,brown green black red brown,True,True
+j1096,4B-68R-T5,blue grey black gold,black black blue,False,False
+j1102,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,True,True
+j1107,5B-2M2-T1,red red black yellow brown,red yellow black blue silver,False,True
+j1110,5B-5R1-T1,green brown black silver brown,brown black black green silver,False,True
+j1113,4B-39R-T5,orange white black gold,orange white black,False,False
+j1123,4B-1K2-T5,brown red red gold,red red brown,False,False
+j1127,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,True,True
+j1131,4B-27R-T5,red violet black gold,,False,False
+j1134,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,True,True
+j1136,4B-15K-T5,brown green orange gold,brown green orange brown,True,True
+j1174,5B-5K1-T1,green brown black brown brown,yellow orange black silver silver,False,True
+j1183,4B-1K2-T5,brown red red gold,brown red red gold,True,True
+j1188,5B-300R-T1,orange black black black brown,orange black black brown silver,False,True
+j1193,4B-39R-T5,orange white black gold,,False,False
+j1199,5B-1K5-T1,brown green black brown brown,violet green black violet silver,False,True
+j1200,5B-2M2-T1,red red black yellow brown,violet green black violet silver,False,True
+j1205,5B-5R1-T1,green brown black silver brown,green brown black brown silver,False,True
+j1210,5B-300R-T1,orange black black black brown,orange black black black brown,True,True
+j1214,5B-3R3-T1,orange orange black silver brown,orange orange black grey brown,False,True
+j1215,5B-1K5-T1,brown green black brown brown,gold gold gold grey,False,False
+j1227,5B-120R-T1,brown red black black brown,,False,False
+j1228,4B-120K-T5,brown red yellow gold,,False,False
+j1245,4B-470K-T5,yellow violet yellow gold,gold brown gold gold white,False,False
+j1254,4B-39R-T5,orange white black gold,orange grey black,False,False
+j1257,5B-5K1-T1,green brown black brown brown,,False,False

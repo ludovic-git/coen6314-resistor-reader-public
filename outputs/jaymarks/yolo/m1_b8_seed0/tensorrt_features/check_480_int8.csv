@@ -1,0 +1,191 @@
+id,read_colours,measured_colours,exact_value
+j0001,brown brown grey grey brown,brown brown grey grey brown,False
+j0010,brown red red gold,brown red red gold,True
+j0022,green brown black gold gold,green brown black gold gold,False
+j0025,brown red grey gold,brown red grey gold,False
+j0029,brown grey black red brown,brown grey black red brown,False
+j0043,orange black black grey brown,orange black black grey brown,False
+j0060,orange white yellow gold,orange white yellow gold,True
+j0065,brown red black gold brown,brown red black gold brown,False
+j0069,yellow violet gold gold,yellow violet gold gold,False
+j0073,orange white yellow gold,orange white yellow gold,True
+j0078,blue grey grey gold,blue grey grey gold,False
+j0082,blue grey brown gold,blue grey brown gold,False
+j0084,green brown black silver brown,green brown black silver brown,True
+j0091,brown grey black brown brown,brown grey black brown brown,False
+j0095,green brown black gold gold,green brown black gold gold,False
+j0107,brown green black red brown,brown green black red brown,True
+j0117,brown red gold gold,brown red gold gold,False
+j0134,orange black black gold brown,orange black black gold brown,False
+j0135,orange white yellow gold,orange white yellow gold,True
+j0136,brown red grey gold,brown red grey gold,False
+j0141,brown grey orange gold,brown grey orange gold,False
+j0144,red red black gold brown,red red black gold brown,False
+j0147,brown red black black brown,brown red black black brown,True
+j0151,orange white yellow gold,orange white yellow gold,True
+j0163,green brown black gold brown,green brown black gold brown,False
+j0167,red red black gold brown,red red black gold brown,False
+j0171,blue grey grey gold,blue grey gold gold,False
+j0179,orange orange black silver brown,orange orange black silver brown,True
+j0189,brown brown grey yellow red,brown brown grey yellow red,False
+j0198,white grey gold,white grey gold,False
+j0203,red yellow black brown brown,red yellow black brown brown,True
+j0204,gold gold orange,gold gold orange,False
+j0221,red red orange gold,red red orange gold,True
+j0232,orange orange black silver brown,orange orange black silver brown,True
+j0234,orange white yellow gold,orange white yellow gold,True
+j0240,orange white yellow gold,orange white yellow gold,True
+j0241,red violet grey gold,red violet grey gold,False
+j0251,green brown black silver brown,green brown black silver brown,True
+j0258,orange white gold gold,orange white gold gold,False
+j0265,brown green orange gold,brown green orange gold,True
+j0268,brown grey orange gold,brown grey orange gold,False
+j0270,brown green orange gold,brown green orange gold,True
+j0278,brown grey black brown brown,brown grey black brown brown,False
+j0280,brown green black orange brown,brown green black orange brown,False
+j0298,brown green grey brown brown,brown green grey brown brown,False
+j0303,brown red red gold,brown red red gold,True
+j0305,brown red gold gold,brown red gold gold,False
+j0306,orange white yellow gold,orange white yellow gold,True
+j0313,blue grey grey gold,blue grey grey gold,False
+j0315,brown green grey red brown,brown green grey red brown,False
+j0316,red yellow black brown brown,red yellow black brown brown,True
+j0322,red red black gold brown,red red black gold brown,False
+j0333,brown green grey red brown,brown green grey red brown,False
+j0341,brown green grey red brown,brown green grey red brown,False
+j0343,yellow violet gold gold,yellow violet gold gold,False
+j0352,brown red red gold,brown red red gold,True
+j0353,brown red grey gold,brown red grey gold,False
+j0357,orange white white gold,orange white white gold,False
+j0359,red red orange gold,red red orange gold,True
+j0372,green brown black silver brown,green brown black silver brown,True
+j0375,brown blue grey gold,brown blue grey gold,False
+j0383,yellow violet yellow gold,yellow violet yellow gold,True
+j0421,red yellow black brown brown,red yellow black brown brown,True
+j0427,brown red black black brown,brown red black black brown,True
+j0431,red violet black gold,red violet black gold,True
+j0445,brown orange black black brown,brown orange black black brown,False
+j0449,red violet black gold,red violet black gold,True
+j0461,green brown black brown brown,green brown black brown brown,True
+j0477,brown grey black orange brown,brown grey black orange brown,False
+j0490,red red orange gold,red red orange gold,True
+j0492,brown green black brown brown,brown green black brown brown,True
+j0498,brown red red gold,brown red red gold,True
+j0500,green brown black silver brown,green brown black silver brown,True
+j0509,green brown black orange brown,green brown black orange brown,False
+j0513,brown red red gold,brown red red gold,True
+j0517,brown orange black gold brown,brown orange black gold brown,False
+j0519,green brown black silver brown,green brown black silver brown,True
+j0520,brown red gold gold,brown red gold gold,False
+j0525,red red black gold brown,red red black gold brown,False
+j0526,brown green grey red brown,brown green grey red brown,False
+j0546,yellow violet gold gold,yellow violet gold gold,False
+j0547,blue grey grey gold,blue grey grey gold,False
+j0571,brown brown black gold red,brown brown grey gold red,False
+j0579,brown red yellow gold,brown red yellow gold,True
+j0580,blue grey gold gold,blue grey gold gold,False
+j0587,red yellow black brown brown,red yellow black brown brown,True
+j0589,orange orange black silver brown,orange orange black silver brown,True
+j0599,yellow violet gold gold,yellow violet gold gold,False
+j0608,green brown black brown brown,green brown black brown brown,True
+j0609,brown red grey gold,brown red grey gold,False
+j0616,brown grey black grey brown,brown grey black grey brown,False
+j0622,red red orange gold,red red orange gold,True
+j0638,grey red black yellow brown,grey red black grey brown,False
+j0640,orange white gold gold,orange white gold gold,False
+j0642,gold gold orange,gold gold orange,False
+j0644,red red orange gold,red red orange gold,True
+j0650,brown red gold gold,brown red gold gold,False
+j0652,brown orange black gold brown,brown orange black gold brown,False
+j0655,orange orange black gold brown,orange orange black gold brown,False
+j0660,brown red grey gold,brown red grey gold,False
+j0664,red red orange gold,red red orange gold,True
+j0665,brown brown orange gold,brown brown orange gold,False
+j0669,red red orange gold,red red orange gold,True
+j0670,gold gold orange,gold gold orange,False
+j0680,orange orange black silver brown,orange orange black silver brown,True
+j0682,brown red red gold,brown red red gold,True
+j0698,brown orange orange gold,red red orange gold,False
+j0720,red yellow black brown brown,red yellow black brown brown,True
+j0724,brown red grey gold,brown red grey gold,False
+j0728,green brown black brown brown,green brown black brown brown,True
+j0730,blue grey grey gold,blue grey grey gold,False
+j0733,green brown black gold brown,green brown black gold brown,False
+j0742,brown green orange gold,brown green orange gold,True
+j0745,orange white yellow gold,orange white yellow gold,True
+j0748,green brown black silver brown,green brown black silver gold,True
+j0753,orange orange black silver brown,orange orange black silver gold,True
+j0756,red red black gold brown,red red black gold brown,False
+j0772,orange orange black silver brown,orange orange black silver gold,True
+j0773,brown brown grey yellow red,brown brown grey yellow red,False
+j0777,brown blue grey gold,brown blue grey gold,False
+j0780,brown brown grey gold,brown brown grey gold,False
+j0784,brown red black gold brown,brown red black gold brown,False
+j0785,orange black black black brown,orange black black black brown,True
+j0787,green brown black brown brown,green brown black brown brown,True
+j0788,yellow violet yellow gold,yellow violet yellow gold,True
+j0789,brown red yellow gold,brown red yellow gold,True
+j0792,brown red yellow gold,brown red yellow gold,True
+j0793,brown grey orange gold,brown grey orange gold,False
+j0810,brown grey black red brown,brown grey black red brown,False
+j0813,brown red yellow gold,brown red yellow gold,True
+j0815,brown red black gold brown,brown red black gold brown,False
+j0819,red violet gold gold,red violet gold gold,False
+j0823,brown grey black orange brown,brown grey black orange brown,False
+j0833,orange black black grey brown,orange black black grey brown,False
+j0840,orange orange black silver brown,orange orange black silver brown,True
+j0843,yellow violet yellow gold,yellow violet yellow gold,True
+j0844,red red black gold brown,red red black gold brown,False
+j0906,red red orange gold,red red orange gold,True
+j0908,orange orange black silver brown,orange orange black silver brown,True
+j0922,orange black black grey brown,orange black black grey brown,False
+j0927,brown red black grey brown,brown red black grey brown,False
+j0932,blue grey gold gold,blue grey gold gold,False
+j0937,yellow violet yellow gold,yellow violet yellow gold,True
+j0945,orange black black grey brown,orange black black grey brown,False
+j0949,red red black gold brown,red red black gold brown,False
+j0973,red red black yellow brown,red red black yellow brown,True
+j0978,grey gold grey silver brown,grey gold grey silver brown,False
+j0981,brown grey orange gold,brown grey orange gold,False
+j0987,brown red black gold brown,brown red black gold brown,False
+j0989,brown red grey gold,brown red grey gold,False
+j0990,orange white yellow gold,orange white yellow gold,True
+j1019,brown red yellow gold,brown red yellow gold,True
+j1022,red violet black gold,red violet black gold,True
+j1028,brown green orange gold,brown grey orange gold,True
+j1032,brown green orange gold,brown green orange gold,True
+j1034,brown red red gold,brown red red gold,True
+j1042,red violet black gold,red violet black gold,True
+j1047,red violet gold gold,red violet gold gold,False
+j1050,brown red yellow gold,brown red yellow gold,True
+j1055,red violet gold gold,red violet black gold,False
+j1058,orange white yellow gold,orange white yellow gold,True
+j1064,orange black black grey brown,orange black black grey brown,False
+j1081,brown red violet gold,brown blue violet gold,False
+j1084,blue grey brown gold,blue grey brown gold,False
+j1090,brown grey black red brown,brown grey black red brown,False
+j1096,blue grey grey gold,blue grey gold gold,False
+j1102,red yellow black brown brown,red yellow black brown brown,True
+j1107,brown green grey red,brown green grey red,False
+j1110,green brown black silver brown,green brown black silver brown,True
+j1113,gold gold orange,gold gold orange,False
+j1123,brown red red gold,brown red red gold,True
+j1127,yellow violet yellow gold,yellow violet yellow gold,True
+j1131,red violet black gold,red violet gold gold,True
+j1134,brown brown black gold red,brown brown black gold red,False
+j1136,brown grey orange gold,brown grey orange gold,False
+j1174,green brown black brown gold,brown brown grey brown gold,True
+j1183,brown red red gold,brown red red gold,True
+j1188,orange black black grey brown,orange black black grey brown,False
+j1193,orange white grey gold,orange white grey gold,False
+j1199,brown brown grey grey brown,brown brown grey grey brown,False
+j1200,red red black gold brown,red red black gold brown,False
+j1205,green brown black silver brown,green brown black silver brown,True
+j1210,orange black black grey brown,orange black black grey brown,False
+j1214,orange orange black silver brown,orange orange black silver brown,True
+j1215,brown green grey grey brown,brown green grey grey brown,False
+j1227,brown red black gold brown,brown red black gold brown,False
+j1228,brown red yellow gold,brown red yellow gold,True
+j1245,yellow violet yellow gold,yellow violet yellow gold,True
+j1254,gold gold orange,gold gold orange,False
+j1257,green brown black grey brown,green brown black grey brown,False

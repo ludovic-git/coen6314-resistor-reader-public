@@ -1,0 +1,5 @@
+python 3.12.3
+torch 2.14.1+cu130 (CUDA 13.0)
+ultralytics 8.4.224
+gpu Orin
+model yolo26n.pt

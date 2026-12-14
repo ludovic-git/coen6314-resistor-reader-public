@@ -1,0 +1,51 @@
+R016_a_5000K_jetson: remake vs current copy, max difference 0
+R016_b_5000K_jetson: remake vs current copy, max difference 0
+R016_c_5000K_jetson: remake vs current copy, max difference 0
+R038_a_5000K_jetson: remake vs current copy, max difference 0
+R038_b_5000K_jetson: remake vs current copy, max difference 0
+R038_c_5000K_jetson: remake vs current copy, max difference 0
+R016_a_2700K_jetson: remake vs current copy, max difference 0
+R016_b_2700K_jetson: remake vs current copy, max difference 0
+R016_c_2700K_jetson: remake vs current copy, max difference 0
+R038_a_2700K_jetson: remake vs current copy, max difference 0
+R038_b_2700K_jetson: remake vs current copy, max difference 0
+R038_c_2700K_jetson: remake vs current copy, max difference 0
+m2_seed0: iphone current 9/12, jetson current 0/12, jetson remake 0/12, jetson raw 0/12
+  R016_a_5000K_jetson    current: -- brown brown black black brown (5) | remake: -- brown brown black black brown (5) | raw: -- brown brown black black brown (5)
+  R016_b_5000K_jetson    current: -- brown black white gold (4) | remake: -- brown black white gold (4) | raw: -- brown black white gold (4)
+  R016_c_5000K_jetson    current: -- brown black black brown (4) | remake: -- brown black black brown (4) | raw: -- brown black black silver gold (5)
+  R038_a_5000K_jetson    current: -- brown black brown brown (4) | remake: -- brown black brown brown (4) | raw: -- brown brown brown brown (4)
+  R038_b_5000K_jetson    current: -- brown brown brown brown (4) | remake: -- brown brown brown brown (4) | raw: --  (2)
+  R038_c_5000K_jetson    current: -- yellow orange black brown (4) | remake: -- yellow orange black brown (4) | raw: -- yellow orange gold brown (4)
+  R016_a_2700K_jetson    current: -- brown black black gold (4) | remake: -- brown black black gold (4) | raw: -- brown brown black gold gold (5)
+  R016_b_2700K_jetson    current: -- orange orange orange brown (4) | remake: -- orange orange orange brown (4) | raw: -- yellow orange black orange gold (5)
+  R016_c_2700K_jetson    current: -- brown orange black black brown (5) | remake: -- brown orange black black brown (5) | raw: -- brown black black black brown (5)
+  R038_a_2700K_jetson    current: -- yellow orange black black brown (5) | remake: -- yellow orange black black brown (5) | raw: --  (2)
+  R038_b_2700K_jetson    current: --  (2) | remake: --  (2) | raw: --  (2)
+  R038_c_2700K_jetson    current: -- brown red brown brown brown (5) | remake: -- brown red brown brown brown (5) | raw: -- brown brown black brown brown (5)
+m2_seed1: iphone current 5/12, jetson current 0/12, jetson remake 0/12, jetson raw 1/12
+  R016_a_5000K_jetson    current: -- brown black black brown (4) | remake: -- brown black black brown (4) | raw: -- brown blue white brown brown (5)
+  R016_b_5000K_jetson    current: -- brown black black brown (4) | remake: -- brown black black brown (4) | raw: -- brown black black brown (4)
+  R016_c_5000K_jetson    current: --  (2) | remake: --  (2) | raw: -- yellow violet violet brown (4)
+  R038_a_5000K_jetson    current: -- brown black black black brown (5) | remake: -- brown black black black brown (5) | raw: -- brown black black black brown (5)
+  R038_b_5000K_jetson    current: -- brown brown brown (3) | remake: -- brown brown brown (3) | raw: -- brown brown brown (3)
+  R038_c_5000K_jetson    current: -- brown black black brown (4) | remake: -- brown black black brown (4) | raw: -- brown black black brown (4)
+  R016_a_2700K_jetson    current: -- brown brown black gold gold (5) | remake: -- brown brown black gold gold (5) | raw: -- brown black black gold gold (5)
+  R016_b_2700K_jetson    current: -- brown orange black black gold (5) | remake: -- brown orange black black gold (5) | raw: -- brown black black gold (4)
+  R016_c_2700K_jetson    current: -- brown black black black gold (5) | remake: -- brown black black black gold (5) | raw: OK brown black orange gold (4)
+  R038_a_2700K_jetson    current: -- brown black black orange gold (5) | remake: -- brown black black orange gold (5) | raw: -- brown black black orange gold (5)
+  R038_b_2700K_jetson    current: -- gold gold brown (3) | remake: -- gold gold brown (3) | raw: --  (2)
+  R038_c_2700K_jetson    current: -- brown red brown brown brown (5) | remake: -- brown red brown brown brown (5) | raw: -- brown brown black brown gold (5)
+m2_seed2: iphone current 9/12, jetson current 2/12, jetson remake 2/12, jetson raw 0/12
+  R016_a_5000K_jetson    current: -- brown black black brown brown (5) | remake: -- brown black black brown brown (5) | raw: -- brown black black brown brown (5)
+  R016_b_5000K_jetson    current: -- brown black black brown (4) | remake: -- brown black black brown (4) | raw: -- brown brown black gold gold (5)
+  R016_c_5000K_jetson    current: -- brown black red brown (4) | remake: -- brown black red brown (4) | raw: -- gold violet violet violet gold (5)
+  R038_a_5000K_jetson    current: OK brown black black brown brown (5) | remake: OK brown black black brown brown (5) | raw: -- brown black brown brown (4)
+  R038_b_5000K_jetson    current: -- brown black black red brown (5) | remake: -- brown black black red brown (5) | raw: -- yellow red red black brown (5)
+  R038_c_5000K_jetson    current: -- brown black black black brown (5) | remake: -- brown black black black brown (5) | raw: -- yellow violet yellow gold (4)
+  R016_a_2700K_jetson    current: -- brown brown brown gold (4) | remake: -- brown brown brown gold (4) | raw: -- brown brown brown brown (4)
+  R016_b_2700K_jetson    current: OK brown black black red brown (5) | remake: OK brown black black red brown (5) | raw: -- brown black black brown (4)
+  R016_c_2700K_jetson    current: -- brown black black black brown (5) | remake: -- brown black black black brown (5) | raw: -- brown black black brown (4)
+  R038_a_2700K_jetson    current: -- brown black black red brown (5) | remake: -- brown black black red brown (5) | raw: -- brown red red brown (4)
+  R038_b_2700K_jetson    current: -- brown brown orange black brown (5) | remake: -- brown brown orange black brown (5) | raw: --  (2)
+  R038_c_2700K_jetson    current: -- brown black red brown brown (5) | remake: -- brown black red brown brown (5) | raw: -- brown red brown brown (4)

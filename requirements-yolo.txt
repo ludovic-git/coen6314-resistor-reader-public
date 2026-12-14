@@ -1,0 +1,23 @@
+# YOLO part (models M1/M2), on top of requirements.txt. Versions used on 2026-12-02.
+#
+# PC (CPU only, for evaluation), from the project root:
+#   uv pip install --python .venv/bin/python torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cpu
+#   uv pip install --python .venv/bin/python -r requirements-yolo.txt
+# Jetson Orin Nano (JetPack 7.2.1, CUDA 13), in ~/coen6314/.venv:
+#   python -m pip install torch==2.14.1 torchvision==0.29.1 --index-url https://download.pytorch.org/whl/cu130
+#   python -m pip install -r requirements-yolo.txt
+#   (on the Jetson, the wheels are torch 2.14.1+cu130 and torchvision 0.29.1+cu130)
+#
+# Licences: Ultralytics is AGPL-3.0 (fine for this course project, cited in the report);
+# PyTorch and torchvision are BSD-style.
+ultralytics==8.4.224
+opencv-python==5.1.0.95
+polars==2.2.0
+PyYAML==6.0.3
+# ONNX export for TensorRT (Jetson): onnx (Apache-2.0), onnxslim (MIT); onnxruntime (MIT) was
+# installed automatically by Ultralytics during the export.
+onnx==1.23.2
+onnxslim==0.1.99
+onnxruntime==1.32.0
+# TensorRT 10.16.2.10 comes with JetPack 7.2.1 (system Python); it is linked into the venv:
+#   ln -sfn /usr/lib/python3.12/dist-packages/tensorrt* ~/coen6314/.venv/lib/python3.12/site-packages/

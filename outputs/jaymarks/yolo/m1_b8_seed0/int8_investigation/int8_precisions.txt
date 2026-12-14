@@ -1,0 +1,37 @@
+HD (block in FP16): 219 layers, output type: INT8 137, FP16 64, FP32 18
+   convolutions: 102, output type: INT8 85, FP16 9, FP32 8 (83 % in INT8)
+ID (block conv in INT8): 216 layers, output type: INT8 141, FP32 45, FP16 30
+   convolutions: 102, output type: INT8 87, FP32 11, FP16 4 (85 % in INT8)
+
+Layers present in both with a different output type:
+   /model.2/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.2/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/cv2/act/Mul)), PWN(/model.2/m.0/Add)): FP16 -> INT8
+   Reformatting CopyNode for Output Tensor 0 to /model.16/m.0/cv1/conv/Conv + PWN(PWN(/model.16/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/cv1/act/Mul)): FP16 -> FP32
+   /model.16/m.0/m/m.0/cv1/conv/Conv: FP16 -> FP32
+   Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.16/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv1/act/Mul)): FP16 -> FP32
+   PWN(PWN(/model.16/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv1/act/Mul)): FP16 -> FP32
+   Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/m/m.0/cv2/conv/Conv: FP16 -> FP32
+   /model.16/m.0/m/m.0/cv2/conv/Conv: FP16 -> FP32
+   Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add)): FP16 -> FP32
+   PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add)): FP16 -> FP32
+   Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/m/m.1/cv1/conv/Conv: FP16 -> FP32
+   /model.16/m.0/m/m.1/cv1/conv/Conv: FP16 -> FP32
+   Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.16/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv1/act/Mul)): FP16 -> FP32
+   PWN(PWN(/model.16/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv1/act/Mul)): FP16 -> FP32
+   Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/m/m.1/cv2/conv/Conv: FP16 -> FP32
+   /model.16/m.0/m/m.1/cv2/conv/Conv: FP16 -> FP32
+   Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.16/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv2/act/Mul)), PWN(/model.16/m.0/m/m.1/Add)): FP16 -> FP32
+   PWN(PWN(PWN(/model.16/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv2/act/Mul)), PWN(/model.16/m.0/m/m.1/Add)): FP16 -> FP32
+   /model.23/cv2.2/cv2.2.1/conv/Conv: FP32 -> INT8
+   PWN(PWN(/model.23/cv2.2/cv2.2.1/act/Sigmoid), PWN(/model.23/cv2.2/cv2.2.1/act/Mul)): FP32 -> INT8
+   /model.23/Reshape_2_copy_output: FP16 -> FP32
+   /model.23/Reshape_1_copy_output: FP16 -> FP32
+   /model.23/Reshape_copy_output: FP16 -> FP32
+   /model.23/Constant_15_output_0 + ONNXTRT_Broadcast_117: FP16 -> FP32
+   /model.23/Constant_13_output_0: FP16 -> FP32
+   PWN(/model.23/Add_1): FP16 -> FP32
+   /model.23/Constant_12_output_0: FP16 -> FP32
+   PWN(/model.23/Sub): FP16 -> FP32
+   PWN(/model.23/Sub_1): FP16 -> FP32
+   PWN(PWN(/model.23/Add_2), PWN(/model.23/Constant_14_output_0 + ONNXTRT_Broadcast_114, PWN(/model.23/Div_1))): FP16 -> FP32
+   /model.23/Div_1_output_0 copy: FP16 -> FP32
+   PWN(/model.23/Mul_2): FP16 -> FP32

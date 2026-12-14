@@ -1,0 +1,33 @@
+/home/jetson/coen6314/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+/home/jetson/coen6314/code/jetson_int8_check.py:77: DeprecationWarning: Use Deprecated in TensorRT 10.1. Superseded by explicit quantization. instead.
+  config.int8_calibrator = calibrator
+F  Dec. 2 sequence (3 FP16 builds and benchmarks first), new calibration [214 layers, 20 reformatting]: exact value 153 / 190; same colours as the measured engine 184 / 190, as the first rebuild with extra output 137 / 190
+[12/06/2026-05:31:28] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_46_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-05:31:28] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_117_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-05:31:28] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_114_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+G1  plain ONNX + saved calibration, another build [219 layers, 25 reformatting]: exact value 119 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 180 / 190
+[12/06/2026-05:45:30] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_46_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-05:45:30] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_117_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-05:45:30] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_114_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+G2  plain ONNX + saved calibration, another build [215 layers, 21 reformatting]: exact value 119 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 180 / 190
+[12/06/2026-05:59:18] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_46_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-05:59:18] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_117_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-05:59:18] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_114_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+G3  plain ONNX + saved calibration, another build [215 layers, 21 reformatting]: exact value 118 / 190; same colours as the measured engine 135 / 190, as the first rebuild with extra output 180 / 190
+[12/06/2026-06:13:13] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_46_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-06:13:13] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_117_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-06:13:13] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_114_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+G4  plain ONNX + saved calibration, another build [217 layers, 23 reformatting]: exact value 156 / 190; same colours as the measured engine 188 / 190, as the first rebuild with extra output 138 / 190
+[12/06/2026-06:27:08] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_46_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-06:27:08] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_114_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+[12/06/2026-06:27:08] [TRT] [W] Missing scale and zero-point for tensor ONNXTRT_Broadcast_117_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor
+G5  plain ONNX + saved calibration, another build [213 layers, 19 reformatting]: exact value 119 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 182 / 190
+2026-12-06 06:41:06 command finished, exit code 0 (137 = killed)

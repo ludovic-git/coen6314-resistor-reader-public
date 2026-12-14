@@ -1,0 +1,361 @@
+id,resistor,true_colours,read_colours,bands_found,band_count_right,exact_sequence,exact_value,exact_value_free_reading
+R001_a_2700K_iphone,AI-R001,brown black black silver brown,black brown brown,3,False,False,False,False
+R001_a_2700K_jetson,AI-R001,brown black black silver brown,,0,False,False,False,False
+R001_a_5000K_iphone,AI-R001,brown black black silver brown,brown black black grey brown,5,True,False,False,False
+R001_a_5000K_jetson,AI-R001,brown black black silver brown,,0,False,False,False,False
+R001_b_2700K_iphone,AI-R001,brown black black silver brown,brown grey black gold brown,5,True,False,False,False
+R001_b_2700K_jetson,AI-R001,brown black black silver brown,,0,False,False,False,False
+R001_b_5000K_iphone,AI-R001,brown black black silver brown,brown black black,3,False,False,False,False
+R001_b_5000K_jetson,AI-R001,brown black black silver brown,,0,False,False,False,False
+R001_c_2700K_iphone,AI-R001,brown black black silver brown,black black brown,3,False,False,False,False
+R001_c_2700K_jetson,AI-R001,brown black black silver brown,,0,False,False,False,False
+R001_c_5000K_iphone,AI-R001,brown black black silver brown,red black black brown,4,False,False,False,False
+R001_c_5000K_jetson,AI-R001,brown black black silver brown,,0,False,False,False,False
+R002_a_2700K_iphone,AI-R002,brown blue black gold brown,brown grey black gold brown,5,True,False,False,False
+R002_a_2700K_jetson,AI-R002,brown blue black gold brown,,0,False,False,False,False
+R002_a_5000K_iphone,AI-R002,brown blue black gold brown,brown grey black brown brown,5,True,False,False,False
+R002_a_5000K_jetson,AI-R002,brown blue black gold brown,,0,False,False,False,False
+R002_b_2700K_iphone,AI-R002,brown blue black gold brown,orange black gold red,4,False,False,False,False
+R002_b_2700K_jetson,AI-R002,brown blue black gold brown,,0,False,False,False,False
+R002_b_5000K_iphone,AI-R002,brown blue black gold brown,brown green grey grey brown,5,True,False,False,False
+R002_b_5000K_jetson,AI-R002,brown blue black gold brown,,0,False,False,False,False
+R002_c_2700K_iphone,AI-R002,brown blue black gold brown,,1,False,False,False,False
+R002_c_2700K_jetson,AI-R002,brown blue black gold brown,,0,False,False,False,False
+R002_c_5000K_iphone,AI-R002,brown blue black gold brown,blue grey blue red,4,False,False,False,False
+R002_c_5000K_jetson,AI-R002,brown blue black gold brown,,0,False,False,False,False
+R004_a_2700K_iphone,AI-R004,yellow blue yellow black brown,brown green grey gold,4,False,False,False,False
+R004_a_2700K_jetson,AI-R004,yellow blue yellow black brown,,0,False,False,False,False
+R004_a_5000K_iphone,AI-R004,yellow blue yellow black brown,brown grey grey silver,4,False,False,False,False
+R004_a_5000K_jetson,AI-R004,yellow blue yellow black brown,,0,False,False,False,False
+R004_b_2700K_iphone,AI-R004,yellow blue yellow black brown,grey gold black brown,4,False,False,False,False
+R004_b_2700K_jetson,AI-R004,yellow blue yellow black brown,,0,False,False,False,False
+R004_b_5000K_iphone,AI-R004,yellow blue yellow black brown,brown green grey grey brown,5,True,False,False,False
+R004_b_5000K_jetson,AI-R004,yellow blue yellow black brown,,0,False,False,False,False
+R004_c_2700K_iphone,AI-R004,yellow blue yellow black brown,,2,False,False,False,False
+R004_c_2700K_jetson,AI-R004,yellow blue yellow black brown,,0,False,False,False,False
+R004_c_5000K_iphone,AI-R004,yellow blue yellow black brown,blue grey blue,3,False,False,False,False
+R004_c_5000K_jetson,AI-R004,yellow blue yellow black brown,,0,False,False,False,False
+R005_a_2700K_iphone,AI-R005,green blue red black brown,grey grey orange brown brown,5,True,False,False,False
+R005_a_2700K_jetson,AI-R005,green blue red black brown,,0,False,False,False,False
+R005_a_5000K_iphone,AI-R005,green blue red black brown,green blue red grey brown,5,True,False,False,False
+R005_a_5000K_jetson,AI-R005,green blue red black brown,,0,False,False,False,False
+R005_b_2700K_iphone,AI-R005,green blue red black brown,,2,False,False,False,False
+R005_b_2700K_jetson,AI-R005,green blue red black brown,,0,False,False,False,False
+R005_b_5000K_iphone,AI-R005,green blue red black brown,green blue red black brown,5,True,True,True,False
+R005_b_5000K_jetson,AI-R005,green blue red black brown,,0,False,False,False,False
+R005_c_2700K_iphone,AI-R005,green blue red black brown,grey red black brown,4,False,False,False,False
+R005_c_2700K_jetson,AI-R005,green blue red black brown,,0,False,False,False,False
+R005_c_5000K_iphone,AI-R005,green blue red black brown,grey grey violet grey brown,5,True,False,False,False
+R005_c_5000K_jetson,AI-R005,green blue red black brown,,0,False,False,False,False
+R006_a_2700K_iphone,AI-R006,violet green black black brown,red grey black black brown,5,True,False,False,False
+R006_a_2700K_jetson,AI-R006,violet green black black brown,,0,False,False,False,False
+R006_a_5000K_iphone,AI-R006,violet green black black brown,blue grey black black brown,5,True,False,False,False
+R006_a_5000K_jetson,AI-R006,violet green black black brown,,0,False,False,False,False
+R006_b_2700K_iphone,AI-R006,violet green black black brown,,0,False,False,False,False
+R006_b_2700K_jetson,AI-R006,violet green black black brown,,0,False,False,False,False
+R006_b_5000K_iphone,AI-R006,violet green black black brown,blue grey black grey red,5,True,False,False,False
+R006_b_5000K_jetson,AI-R006,violet green black black brown,,0,False,False,False,False
+R006_c_2700K_iphone,AI-R006,violet green black black brown,green black orange,3,False,False,False,False
+R006_c_2700K_jetson,AI-R006,violet green black black brown,,0,False,False,False,False
+R006_c_5000K_iphone,AI-R006,violet green black black brown,blue grey black black brown,5,True,False,False,False
+R006_c_5000K_jetson,AI-R006,violet green black black brown,,0,False,False,False,False
+R007_a_2700K_iphone,AI-R007,grey red black black brown,orange black black red,4,False,False,False,False
+R007_a_2700K_jetson,AI-R007,grey red black black brown,green green green green,4,False,False,False,False
+R007_a_5000K_iphone,AI-R007,grey red black black brown,blue red black black brown,5,True,False,False,False
+R007_a_5000K_jetson,AI-R007,grey red black black brown,,0,False,False,False,False
+R007_b_2700K_iphone,AI-R007,grey red black black brown,orange black gold brown,4,False,False,False,False
+R007_b_2700K_jetson,AI-R007,grey red black black brown,,1,False,False,False,False
+R007_b_5000K_iphone,AI-R007,grey red black black brown,grey red black black brown,5,True,True,True,True
+R007_b_5000K_jetson,AI-R007,grey red black black brown,,0,False,False,False,False
+R007_c_2700K_iphone,AI-R007,grey red black black brown,orange black black orange gold,5,True,False,False,False
+R007_c_2700K_jetson,AI-R007,grey red black black brown,yellow yellow yellow yellow yellow,5,True,False,False,False
+R007_c_5000K_iphone,AI-R007,grey red black black brown,grey red black black brown,5,True,True,True,True
+R007_c_5000K_jetson,AI-R007,grey red black black brown,yellow yellow yellow,3,False,False,False,False
+R009_a_2700K_iphone,AI-R009,white green orange black brown,green gold grey orange,4,False,False,False,False
+R009_a_2700K_jetson,AI-R009,white green orange black brown,,0,False,False,False,False
+R009_a_5000K_iphone,AI-R009,white green orange black brown,blue red black brown,4,False,False,False,False
+R009_a_5000K_jetson,AI-R009,white green orange black brown,,0,False,False,False,False
+R009_b_2700K_iphone,AI-R009,white green orange black brown,,2,False,False,False,False
+R009_b_2700K_jetson,AI-R009,white green orange black brown,orange red yellow yellow brown,5,True,False,False,False
+R009_b_5000K_iphone,AI-R009,white green orange black brown,blue grey brown violet brown,5,True,False,False,False
+R009_b_5000K_jetson,AI-R009,white green orange black brown,,0,False,False,False,False
+R009_c_2700K_iphone,AI-R009,white green orange black brown,grey red black red,4,False,False,False,False
+R009_c_2700K_jetson,AI-R009,white green orange black brown,,0,False,False,False,False
+R009_c_5000K_iphone,AI-R009,white green orange black brown,blue grey grey red,4,False,False,False,False
+R009_c_5000K_jetson,AI-R009,white green orange black brown,,0,False,False,False,False
+R010_a_2700K_iphone,AI-R010,red yellow white orange brown,,2,False,False,False,False
+R010_a_2700K_jetson,AI-R010,red yellow white orange brown,,0,False,False,False,False
+R010_a_5000K_iphone,AI-R010,red yellow white orange brown,brown orange yellow red,4,False,False,False,False
+R010_a_5000K_jetson,AI-R010,red yellow white orange brown,,2,False,False,False,False
+R010_b_2700K_iphone,AI-R010,red yellow white orange brown,orange orange grey red,4,False,False,False,False
+R010_b_2700K_jetson,AI-R010,red yellow white orange brown,yellow green orange yellow brown,5,True,False,False,False
+R010_b_5000K_iphone,AI-R010,red yellow white orange brown,grey red grey grey grey,5,True,False,False,False
+R010_b_5000K_jetson,AI-R010,red yellow white orange brown,brown red brown brown brown,5,True,False,False,False
+R010_c_2700K_iphone,AI-R010,red yellow white orange brown,brown blue green grey red,5,True,False,False,False
+R010_c_2700K_jetson,AI-R010,red yellow white orange brown,,0,False,False,False,False
+R010_c_5000K_iphone,AI-R010,red yellow white orange brown,orange blue orange brown,4,False,False,False,False
+R010_c_5000K_jetson,AI-R010,red yellow white orange brown,,0,False,False,False,False
+R012_a_2700K_iphone,AI-R012,brown black black yellow brown,orange black brown yellow red,5,True,False,False,False
+R012_a_2700K_jetson,AI-R012,brown black black yellow brown,,1,False,False,False,False
+R012_a_5000K_iphone,AI-R012,brown black black yellow brown,grey red black brown brown,5,True,False,False,False
+R012_a_5000K_jetson,AI-R012,brown black black yellow brown,brown black red brown brown,5,True,False,False,False
+R012_b_2700K_iphone,AI-R012,brown black black yellow brown,orange black brown yellow red,5,True,False,False,False
+R012_b_2700K_jetson,AI-R012,brown black black yellow brown,brown green brown brown,4,False,False,False,False
+R012_b_5000K_iphone,AI-R012,brown black black yellow brown,brown black black brown,4,False,False,False,False
+R012_b_5000K_jetson,AI-R012,brown black black yellow brown,brown black black gold brown,5,True,False,False,False
+R012_c_2700K_iphone,AI-R012,brown black black yellow brown,orange yellow black black brown,5,True,False,False,False
+R012_c_2700K_jetson,AI-R012,brown black black yellow brown,yellow green orange yellow brown,5,True,False,False,False
+R012_c_5000K_iphone,AI-R012,brown black black yellow brown,red black black brown,4,False,False,False,False
+R012_c_5000K_jetson,AI-R012,brown black black yellow brown,red black black yellow red,5,True,False,False,False
+R014_a_2700K_iphone,AI-R014,brown black brown gold,brown brown gold,3,False,False,False,False
+R014_a_2700K_jetson,AI-R014,brown black brown gold,,0,False,False,False,False
+R014_a_5000K_iphone,AI-R014,brown black brown gold,brown black brown gold,4,True,True,True,True
+R014_a_5000K_jetson,AI-R014,brown black brown gold,,1,False,False,False,False
+R014_b_2700K_iphone,AI-R014,brown black brown gold,red yellow orange brown gold,5,False,False,False,False
+R014_b_2700K_jetson,AI-R014,brown black brown gold,brown red brown brown brown,5,False,False,False,False
+R014_b_5000K_iphone,AI-R014,brown black brown gold,grey grey gold,3,False,False,False,False
+R014_b_5000K_jetson,AI-R014,brown black brown gold,,0,False,False,False,False
+R014_c_2700K_iphone,AI-R014,brown black brown gold,,2,False,False,False,False
+R014_c_2700K_jetson,AI-R014,brown black brown gold,,0,False,False,False,False
+R014_c_5000K_iphone,AI-R014,brown black brown gold,orange black orange gold,4,True,False,False,False
+R014_c_5000K_jetson,AI-R014,brown black brown gold,,0,False,False,False,False
+R015_a_2700K_iphone,AI-R015,brown black red gold,black orange gold,3,False,False,False,False
+R015_a_2700K_jetson,AI-R015,brown black red gold,,0,False,False,False,False
+R015_a_5000K_iphone,AI-R015,brown black red gold,grey red grey red,4,True,False,False,False
+R015_a_5000K_jetson,AI-R015,brown black red gold,,0,False,False,False,False
+R015_b_2700K_iphone,AI-R015,brown black red gold,,1,False,False,False,False
+R015_b_2700K_jetson,AI-R015,brown black red gold,,0,False,False,False,False
+R015_b_5000K_iphone,AI-R015,brown black red gold,blue grey blue brown,4,True,False,False,False
+R015_b_5000K_jetson,AI-R015,brown black red gold,,0,False,False,False,False
+R015_c_2700K_iphone,AI-R015,brown black red gold,black gold gold,3,False,False,False,False
+R015_c_2700K_jetson,AI-R015,brown black red gold,,0,False,False,False,False
+R015_c_5000K_iphone,AI-R015,brown black red gold,grey red grey brown,4,True,False,False,False
+R015_c_5000K_jetson,AI-R015,brown black red gold,,0,False,False,False,False
+R017_a_2700K_iphone,AI-R017,brown black yellow gold,brown black yellow brown,4,True,False,True,True
+R017_a_2700K_jetson,AI-R017,brown black yellow gold,,0,False,False,False,False
+R017_a_5000K_iphone,AI-R017,brown black yellow gold,blue grey grey red,4,True,False,False,False
+R017_a_5000K_jetson,AI-R017,brown black yellow gold,,0,False,False,False,False
+R017_b_2700K_iphone,AI-R017,brown black yellow gold,orange black yellow gold,4,True,False,False,False
+R017_b_2700K_jetson,AI-R017,brown black yellow gold,,0,False,False,False,False
+R017_b_5000K_iphone,AI-R017,brown black yellow gold,brown black yellow gold,4,True,True,True,True
+R017_b_5000K_jetson,AI-R017,brown black yellow gold,,0,False,False,False,False
+R017_c_2700K_iphone,AI-R017,brown black yellow gold,brown black yellow gold,4,True,True,True,True
+R017_c_2700K_jetson,AI-R017,brown black yellow gold,,0,False,False,False,False
+R017_c_5000K_iphone,AI-R017,brown black yellow gold,blue orange yellow violet brown,5,False,False,False,False
+R017_c_5000K_jetson,AI-R017,brown black yellow gold,,0,False,False,False,False
+R018_a_2700K_iphone,AI-R018,brown green gold gold,,1,False,False,False,False
+R018_a_2700K_jetson,AI-R018,brown green gold gold,,0,False,False,False,False
+R018_a_5000K_iphone,AI-R018,brown green gold gold,brown green gold gold,4,True,True,True,True
+R018_a_5000K_jetson,AI-R018,brown green gold gold,,0,False,False,False,False
+R018_b_2700K_iphone,AI-R018,brown green gold gold,brown black gold gold,4,True,False,False,False
+R018_b_2700K_jetson,AI-R018,brown green gold gold,,0,False,False,False,False
+R018_b_5000K_iphone,AI-R018,brown green gold gold,gold green brown,3,False,False,False,False
+R018_b_5000K_jetson,AI-R018,brown green gold gold,,0,False,False,False,False
+R018_c_2700K_iphone,AI-R018,brown green gold gold,,0,False,False,False,False
+R018_c_2700K_jetson,AI-R018,brown green gold gold,,0,False,False,False,False
+R018_c_5000K_iphone,AI-R018,brown green gold gold,gold grey brown,3,False,False,False,False
+R018_c_5000K_jetson,AI-R018,brown green gold gold,,0,False,False,False,False
+R020_a_2700K_iphone,AI-R020,green brown red gold,red brown yellow,3,False,False,False,False
+R020_a_2700K_jetson,AI-R020,green brown red gold,,0,False,False,False,False
+R020_a_5000K_iphone,AI-R020,green brown red gold,green brown red gold,4,True,True,True,True
+R020_a_5000K_jetson,AI-R020,green brown red gold,,0,False,False,False,False
+R020_b_2700K_iphone,AI-R020,green brown red gold,gold brown gold,3,False,False,False,False
+R020_b_2700K_jetson,AI-R020,green brown red gold,,0,False,False,False,False
+R020_b_5000K_iphone,AI-R020,green brown red gold,green brown orange gold,4,True,False,False,False
+R020_b_5000K_jetson,AI-R020,green brown red gold,,0,False,False,False,False
+R020_c_2700K_iphone,AI-R020,green brown red gold,,0,False,False,False,False
+R020_c_2700K_jetson,AI-R020,green brown red gold,,0,False,False,False,False
+R020_c_5000K_iphone,AI-R020,green brown red gold,gold brown brown,3,False,False,False,False
+R020_c_5000K_jetson,AI-R020,green brown red gold,,0,False,False,False,False
+R021_a_2700K_iphone,AI-R021,red yellow orange gold,,0,False,False,False,False
+R021_a_2700K_jetson,AI-R021,red yellow orange gold,,0,False,False,False,False
+R021_a_5000K_iphone,AI-R021,red yellow orange gold,gold orange red,3,False,False,False,False
+R021_a_5000K_jetson,AI-R021,red yellow orange gold,yellow orange orange yellow yellow,5,False,False,False,False
+R021_b_2700K_iphone,AI-R021,red yellow orange gold,gold orange orange,3,False,False,False,False
+R021_b_2700K_jetson,AI-R021,red yellow orange gold,,0,False,False,False,False
+R021_b_5000K_iphone,AI-R021,red yellow orange gold,,2,False,False,False,False
+R021_b_5000K_jetson,AI-R021,red yellow orange gold,,0,False,False,False,False
+R021_c_2700K_iphone,AI-R021,red yellow orange gold,,0,False,False,False,False
+R021_c_2700K_jetson,AI-R021,red yellow orange gold,,0,False,False,False,False
+R021_c_5000K_iphone,AI-R021,red yellow orange gold,,0,False,False,False,False
+R021_c_5000K_jetson,AI-R021,red yellow orange gold,,0,False,False,False,False
+R023_a_2700K_iphone,AI-R023,yellow violet red gold,grey red gold,3,False,False,False,False
+R023_a_2700K_jetson,AI-R023,yellow violet red gold,,1,False,False,False,False
+R023_a_5000K_iphone,AI-R023,yellow violet red gold,violet red grey grey grey,5,False,False,False,False
+R023_a_5000K_jetson,AI-R023,yellow violet red gold,brown red brown brown brown,5,False,False,False,False
+R023_b_2700K_iphone,AI-R023,yellow violet red gold,black orange gold,3,False,False,False,False
+R023_b_2700K_jetson,AI-R023,yellow violet red gold,green green green green,4,True,False,False,False
+R023_b_5000K_iphone,AI-R023,yellow violet red gold,violet red gold,3,False,False,False,False
+R023_b_5000K_jetson,AI-R023,yellow violet red gold,,0,False,False,False,False
+R023_c_2700K_iphone,AI-R023,yellow violet red gold,,1,False,False,False,False
+R023_c_2700K_jetson,AI-R023,yellow violet red gold,,0,False,False,False,False
+R023_c_5000K_iphone,AI-R023,yellow violet red gold,,1,False,False,False,False
+R023_c_5000K_jetson,AI-R023,yellow violet red gold,,0,False,False,False,False
+R024_a_2700K_iphone,AI-R024,brown black red gold,,2,False,False,False,False
+R024_a_2700K_jetson,AI-R024,brown black red gold,,0,False,False,False,False
+R024_a_5000K_iphone,AI-R024,brown black red gold,brown brown red,3,False,False,False,False
+R024_a_5000K_jetson,AI-R024,brown black red gold,,0,False,False,False,False
+R024_b_2700K_iphone,AI-R024,brown black red gold,brown black brown gold,4,True,False,False,False
+R024_b_2700K_jetson,AI-R024,brown black red gold,,0,False,False,False,False
+R024_b_5000K_iphone,AI-R024,brown black red gold,brown gold brown,3,False,False,False,False
+R024_b_5000K_jetson,AI-R024,brown black red gold,,0,False,False,False,False
+R024_c_2700K_iphone,AI-R024,brown black red gold,brown brown orange gold,4,True,False,False,False
+R024_c_2700K_jetson,AI-R024,brown black red gold,,0,False,False,False,False
+R024_c_5000K_iphone,AI-R024,brown black red gold,,1,False,False,False,False
+R024_c_5000K_jetson,AI-R024,brown black red gold,,0,False,False,False,False
+R025_a_2700K_iphone,AI-R025,brown black black gold,,2,False,False,False,False
+R025_a_2700K_jetson,AI-R025,brown black black gold,,0,False,False,False,False
+R025_a_5000K_iphone,AI-R025,brown black black gold,brown black black brown,4,True,False,True,True
+R025_a_5000K_jetson,AI-R025,brown black black gold,,1,False,False,False,False
+R025_b_2700K_iphone,AI-R025,brown black black gold,black black brown,3,False,False,False,False
+R025_b_2700K_jetson,AI-R025,brown black black gold,,0,False,False,False,False
+R025_b_5000K_iphone,AI-R025,brown black black gold,brown black black gold,4,True,True,True,True
+R025_b_5000K_jetson,AI-R025,brown black black gold,,0,False,False,False,False
+R025_c_2700K_iphone,AI-R025,brown black black gold,brown black black brown,4,True,False,True,True
+R025_c_2700K_jetson,AI-R025,brown black black gold,,0,False,False,False,False
+R025_c_5000K_iphone,AI-R025,brown black black gold,grey grey brown,3,False,False,False,False
+R025_c_5000K_jetson,AI-R025,brown black black gold,,1,False,False,False,False
+R026_a_2700K_iphone,AI-R026,brown black red gold,,2,False,False,False,False
+R026_a_2700K_jetson,AI-R026,brown black red gold,,0,False,False,False,False
+R026_a_5000K_iphone,AI-R026,brown black red gold,brown black red gold,4,True,True,True,True
+R026_a_5000K_jetson,AI-R026,brown black red gold,brown brown brown red,4,True,False,False,False
+R026_b_2700K_iphone,AI-R026,brown black red gold,brown black orange gold,4,True,False,False,False
+R026_b_2700K_jetson,AI-R026,brown black red gold,,0,False,False,False,False
+R026_b_5000K_iphone,AI-R026,brown black red gold,brown black red gold,4,True,True,True,True
+R026_b_5000K_jetson,AI-R026,brown black red gold,,0,False,False,False,False
+R026_c_2700K_iphone,AI-R026,brown black red gold,yellow orange black brown,4,True,False,False,False
+R026_c_2700K_jetson,AI-R026,brown black red gold,,0,False,False,False,False
+R026_c_5000K_iphone,AI-R026,brown black red gold,brown black red gold,4,True,True,True,True
+R026_c_5000K_jetson,AI-R026,brown black red gold,,0,False,False,False,False
+R027_a_2700K_iphone,AI-R027,brown black orange gold,brown black orange gold,4,True,True,True,True
+R027_a_2700K_jetson,AI-R027,brown black orange gold,,0,False,False,False,False
+R027_a_5000K_iphone,AI-R027,brown black orange gold,brown black orange,3,False,False,False,False
+R027_a_5000K_jetson,AI-R027,brown black orange gold,,0,False,False,False,False
+R027_b_2700K_iphone,AI-R027,brown black orange gold,brown grey orange,3,False,False,False,False
+R027_b_2700K_jetson,AI-R027,brown black orange gold,,1,False,False,False,False
+R027_b_5000K_iphone,AI-R027,brown black orange gold,brown black orange,3,False,False,False,False
+R027_b_5000K_jetson,AI-R027,brown black orange gold,,0,False,False,False,False
+R027_c_2700K_iphone,AI-R027,brown black orange gold,brown black yellow,3,False,False,False,False
+R027_c_2700K_jetson,AI-R027,brown black orange gold,,1,False,False,False,False
+R027_c_5000K_iphone,AI-R027,brown black orange gold,brown black orange gold,4,True,True,True,True
+R027_c_5000K_jetson,AI-R027,brown black orange gold,,0,False,False,False,False
+R028_a_2700K_iphone,AI-R028,brown black yellow gold,,2,False,False,False,False
+R028_a_2700K_jetson,AI-R028,brown black yellow gold,,0,False,False,False,False
+R028_a_5000K_iphone,AI-R028,brown black yellow gold,brown black yellow,3,False,False,False,False
+R028_a_5000K_jetson,AI-R028,brown black yellow gold,,0,False,False,False,False
+R028_b_2700K_iphone,AI-R028,brown black yellow gold,,2,False,False,False,False
+R028_b_2700K_jetson,AI-R028,brown black yellow gold,,0,False,False,False,False
+R028_b_5000K_iphone,AI-R028,brown black yellow gold,brown black gold,3,False,False,False,False
+R028_b_5000K_jetson,AI-R028,brown black yellow gold,,0,False,False,False,False
+R028_c_2700K_iphone,AI-R028,brown black yellow gold,,2,False,False,False,False
+R028_c_2700K_jetson,AI-R028,brown black yellow gold,,0,False,False,False,False
+R028_c_5000K_iphone,AI-R028,brown black yellow gold,brown black gold,3,False,False,False,False
+R028_c_5000K_jetson,AI-R028,brown black yellow gold,,0,False,False,False,False
+R029_a_2700K_iphone,AI-R029,red yellow red gold,brown red gold,3,False,False,False,False
+R029_a_2700K_jetson,AI-R029,red yellow red gold,,0,False,False,False,False
+R029_a_5000K_iphone,AI-R029,red yellow red gold,red red gold,3,False,False,False,False
+R029_a_5000K_jetson,AI-R029,red yellow red gold,orange orange orange gold,4,True,False,False,False
+R029_b_2700K_iphone,AI-R029,red yellow red gold,orange yellow orange,3,False,False,False,False
+R029_b_2700K_jetson,AI-R029,red yellow red gold,,0,False,False,False,False
+R029_b_5000K_iphone,AI-R029,red yellow red gold,red red gold,3,False,False,False,False
+R029_b_5000K_jetson,AI-R029,red yellow red gold,,0,False,False,False,False
+R029_c_2700K_iphone,AI-R029,red yellow red gold,orange yellow brown,3,False,False,False,False
+R029_c_2700K_jetson,AI-R029,red yellow red gold,,0,False,False,False,False
+R029_c_5000K_iphone,AI-R029,red yellow red gold,red yellow red gold,4,True,True,True,True
+R029_c_5000K_jetson,AI-R029,red yellow red gold,,0,False,False,False,False
+R031_a_2700K_iphone,AI-R031,brown black red gold,,0,False,False,False,False
+R031_a_2700K_jetson,AI-R031,brown black red gold,,0,False,False,False,False
+R031_a_5000K_iphone,AI-R031,brown black red gold,,1,False,False,False,False
+R031_a_5000K_jetson,AI-R031,brown black red gold,,0,False,False,False,False
+R031_b_2700K_iphone,AI-R031,brown black red gold,,0,False,False,False,False
+R031_b_2700K_jetson,AI-R031,brown black red gold,,0,False,False,False,False
+R031_b_5000K_iphone,AI-R031,brown black red gold,,0,False,False,False,False
+R031_b_5000K_jetson,AI-R031,brown black red gold,,0,False,False,False,False
+R031_c_2700K_iphone,AI-R031,brown black red gold,,0,False,False,False,False
+R031_c_2700K_jetson,AI-R031,brown black red gold,,0,False,False,False,False
+R031_c_5000K_iphone,AI-R031,brown black red gold,,1,False,False,False,False
+R031_c_5000K_jetson,AI-R031,brown black red gold,,2,False,False,False,False
+R033_a_2700K_iphone,AI-R033,brown black green gold,,2,False,False,False,False
+R033_a_2700K_jetson,AI-R033,brown black green gold,orange orange green,3,False,False,False,False
+R033_a_5000K_iphone,AI-R033,brown black green gold,,0,False,False,False,False
+R033_a_5000K_jetson,AI-R033,brown black green gold,yellow orange yellow yellow yellow,5,False,False,False,False
+R033_b_2700K_iphone,AI-R033,brown black green gold,,1,False,False,False,False
+R033_b_2700K_jetson,AI-R033,brown black green gold,,1,False,False,False,False
+R033_b_5000K_iphone,AI-R033,brown black green gold,,2,False,False,False,False
+R033_b_5000K_jetson,AI-R033,brown black green gold,,0,False,False,False,False
+R033_c_2700K_iphone,AI-R033,brown black green gold,,0,False,False,False,False
+R033_c_2700K_jetson,AI-R033,brown black green gold,yellow yellow yellow yellow yellow,5,False,False,False,False
+R033_c_5000K_iphone,AI-R033,brown black green gold,yellow brown gold,3,False,False,False,False
+R033_c_5000K_jetson,AI-R033,brown black green gold,,0,False,False,False,False
+R034_a_2700K_iphone,AI-R034,brown black black black brown,,1,False,False,False,False
+R034_a_2700K_jetson,AI-R034,brown black black black brown,,0,False,False,False,False
+R034_a_5000K_iphone,AI-R034,brown black black black brown,grey black blue black brown,5,True,False,False,False
+R034_a_5000K_jetson,AI-R034,brown black black black brown,,0,False,False,False,False
+R034_b_2700K_iphone,AI-R034,brown black black black brown,brown brown black gold,4,False,False,False,False
+R034_b_2700K_jetson,AI-R034,brown black black black brown,yellow yellow yellow yellow green,5,True,False,False,False
+R034_b_5000K_iphone,AI-R034,brown black black black brown,brown grey black gold,4,False,False,False,False
+R034_b_5000K_jetson,AI-R034,brown black black black brown,,0,False,False,False,False
+R034_c_2700K_iphone,AI-R034,brown black black black brown,,1,False,False,False,False
+R034_c_2700K_jetson,AI-R034,brown black black black brown,,0,False,False,False,False
+R034_c_5000K_iphone,AI-R034,brown black black black brown,brown black black black brown,5,True,True,True,True
+R034_c_5000K_jetson,AI-R034,brown black black black brown,,0,False,False,False,False
+R036_a_2700K_iphone,AI-R036,brown black black red brown,brown black orange brown,4,False,False,True,False
+R036_a_2700K_jetson,AI-R036,brown black black red brown,,0,False,False,False,False
+R036_a_5000K_iphone,AI-R036,brown black black red brown,brown grey orange gold,4,False,False,False,False
+R036_a_5000K_jetson,AI-R036,brown black black red brown,,0,False,False,False,False
+R036_b_2700K_iphone,AI-R036,brown black black red brown,black gold brown,3,False,False,False,False
+R036_b_2700K_jetson,AI-R036,brown black black red brown,yellow yellow yellow yellow yellow,5,True,False,False,False
+R036_b_5000K_iphone,AI-R036,brown black black red brown,brown black black red brown,5,True,True,True,True
+R036_b_5000K_jetson,AI-R036,brown black black red brown,,0,False,False,False,False
+R036_c_2700K_iphone,AI-R036,brown black black red brown,,1,False,False,False,False
+R036_c_2700K_jetson,AI-R036,brown black black red brown,,0,False,False,False,False
+R036_c_5000K_iphone,AI-R036,brown black black red brown,grey grey brown,3,False,False,False,False
+R036_c_5000K_jetson,AI-R036,brown black black red brown,,0,False,False,False,False
+R037_a_2700K_iphone,AI-R037,red yellow white orange brown,brown yellow yellow,3,False,False,False,False
+R037_a_2700K_jetson,AI-R037,red yellow white orange brown,,0,False,False,False,False
+R037_a_5000K_iphone,AI-R037,red yellow white orange brown,red yellow orange red,4,False,False,False,False
+R037_a_5000K_jetson,AI-R037,red yellow white orange brown,,1,False,False,False,False
+R037_b_2700K_iphone,AI-R037,red yellow white orange brown,brown brown gold brown,4,False,False,False,False
+R037_b_2700K_jetson,AI-R037,red yellow white orange brown,,0,False,False,False,False
+R037_b_5000K_iphone,AI-R037,red yellow white orange brown,grey red yellow brown grey,5,True,False,False,False
+R037_b_5000K_jetson,AI-R037,red yellow white orange brown,brown brown orange red brown,5,True,False,False,False
+R037_c_2700K_iphone,AI-R037,red yellow white orange brown,red yellow yellow gold,4,False,False,False,False
+R037_c_2700K_jetson,AI-R037,red yellow white orange brown,yellow yellow yellow yellow yellow,5,True,False,False,False
+R037_c_5000K_iphone,AI-R037,red yellow white orange brown,brown orange yellow red,4,False,False,False,False
+R037_c_5000K_jetson,AI-R037,red yellow white orange brown,,0,False,False,False,False
+R039_a_2700K_iphone,AI-R039,brown black orange gold,,1,False,False,False,False
+R039_a_2700K_jetson,AI-R039,brown black orange gold,,0,False,False,False,False
+R039_a_5000K_iphone,AI-R039,brown black orange gold,brown brown black gold,4,True,False,False,False
+R039_a_5000K_jetson,AI-R039,brown black orange gold,,1,False,False,False,False
+R039_b_2700K_iphone,AI-R039,brown black orange gold,brown black orange gold,4,True,True,True,True
+R039_b_2700K_jetson,AI-R039,brown black orange gold,brown red brown brown brown,5,False,False,False,False
+R039_b_5000K_iphone,AI-R039,brown black orange gold,green brown brown brown,4,True,False,False,False
+R039_b_5000K_jetson,AI-R039,brown black orange gold,,1,False,False,False,False
+R039_c_2700K_iphone,AI-R039,brown black orange gold,,1,False,False,False,False
+R039_c_2700K_jetson,AI-R039,brown black orange gold,,0,False,False,False,False
+R039_c_5000K_iphone,AI-R039,brown black orange gold,black orange gold,3,False,False,False,False
+R039_c_5000K_jetson,AI-R039,brown black orange gold,,0,False,False,False,False
+R040_a_2700K_iphone,AI-R040,brown black black black brown,,2,False,False,False,False
+R040_a_2700K_jetson,AI-R040,brown black black black brown,,1,False,False,False,False
+R040_a_5000K_iphone,AI-R040,brown black black black brown,brown brown brown brown,4,False,False,False,False
+R040_a_5000K_jetson,AI-R040,brown black black black brown,,0,False,False,False,False
+R040_b_2700K_iphone,AI-R040,brown black black black brown,black black black,3,False,False,False,False
+R040_b_2700K_jetson,AI-R040,brown black black black brown,,0,False,False,False,False
+R040_b_5000K_iphone,AI-R040,brown black black black brown,gold black brown,3,False,False,False,False
+R040_b_5000K_jetson,AI-R040,brown black black black brown,,0,False,False,False,False
+R040_c_2700K_iphone,AI-R040,brown black black black brown,,0,False,False,False,False
+R040_c_2700K_jetson,AI-R040,brown black black black brown,,0,False,False,False,False
+R040_c_5000K_iphone,AI-R040,brown black black black brown,,2,False,False,False,False
+R040_c_5000K_jetson,AI-R040,brown black black black brown,,0,False,False,False,False
+R042_a_2700K_iphone,AI-R042,brown black red gold,,1,False,False,False,False
+R042_a_2700K_jetson,AI-R042,brown black red gold,,0,False,False,False,False
+R042_a_5000K_iphone,AI-R042,brown black red gold,,1,False,False,False,False
+R042_a_5000K_jetson,AI-R042,brown black red gold,,0,False,False,False,False
+R042_b_2700K_iphone,AI-R042,brown black red gold,,1,False,False,False,False
+R042_b_2700K_jetson,AI-R042,brown black red gold,,0,False,False,False,False
+R042_b_5000K_iphone,AI-R042,brown black red gold,,1,False,False,False,False
+R042_b_5000K_jetson,AI-R042,brown black red gold,,0,False,False,False,False
+R042_c_2700K_iphone,AI-R042,brown black red gold,,0,False,False,False,False
+R042_c_2700K_jetson,AI-R042,brown black red gold,,0,False,False,False,False
+R042_c_5000K_iphone,AI-R042,brown black red gold,,2,False,False,False,False
+R042_c_5000K_jetson,AI-R042,brown black red gold,,0,False,False,False,False

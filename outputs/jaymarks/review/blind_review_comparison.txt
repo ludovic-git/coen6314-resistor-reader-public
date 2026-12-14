@@ -1,0 +1,114 @@
+Reviewed images: 72
+  reading = file name     20   (of which on a reliable resistor: 20)
+  reading ~ file name      3   (of which on a reliable resistor: 3)
+  reading = label          5   (of which on a reliable resistor: 2)
+  reading ~ label          0   (of which on a reliable resistor: 0)
+  neither                 44   (of which on a reliable resistor: 16)
+  not readable             0   (of which on a reliable resistor: 0)
+
+Per resistor (review id: category):
+  4B-100R-T5   file name support  9/10   expected brown black brown gold
+      B01  neither               label: brown green brown gold             reading: gold brown black brown brown
+      B19  reading = file name   label: gold brown green red               reading: gold brown black brown
+      B62  reading = file name   label: brown green brown gold             reading: brown black brown gold
+  4B-15K-T5    file name support 10/10   expected brown green orange gold
+      B16  reading = file name   label: gold red green brown               reading: brown green orange gold
+  4B-180K-T5   file name support  9/10   expected brown grey yellow gold
+      B40  reading = label       label: brown blue yellow gold             reading: brown blue yellow gold
+  4B-18K-T5    file name support  0/10   expected brown grey orange gold
+      B05  neither               label: gold red grey brown                reading: gold red green? brown
+      B14  reading = label       label: brown blue red gold                reading: brown blue red gold
+      B18  neither               label: gold orange grey brown             reading: gold orange blue brown
+      B23  neither               label: gold orange grey brown             reading: gold orange blue brown
+      B32  neither               label: brown grey red gold                reading: brown blue orange gold
+      B55  neither               label: gold red grey brown                reading: gold orange green brown
+      B56  neither               label: gold red grey brown                reading: gold orange green brown
+      B59  neither               label: gold red grey brown                reading: gold orange green brown
+      B60  neither               label: gold red grey brown                reading: gold orange green brown
+      B68  neither               label: brown grey orange gold             reading: brown green orange gold
+  4B-22K-T5    file name support  8/10   expected red red orange gold
+      B21  neither               label: red red red gold                   reading: violet violet orange gold
+      B72  neither               label: red red red gold                   reading: violet violet orange gold
+  4B-23R-T5    file name support  6/10   expected red orange black gold
+      B09  reading = label       label: red red black gold                 reading: red red black gold
+      B13  neither               label: red red black gold                 reading: red violet black gold
+      B46  neither               label: gold black red red                 reading: gold black violet violet
+      B58  neither               label: gold black red red                 reading: gold black violet violet
+  4B-3K3-T5    file name support  8/10   expected orange orange red gold
+      B39  neither               label: gold red red orange                reading: gold violet orange orange
+      B49  neither               label: red red red gold                   reading: orange orange violet gold
+  4B-3R9-T5    file name support 10/10   expected orange white gold gold
+      B45  reading = file name   label: gold gold white red                reading: gold gold white orange
+  4B-47K-T5    file name support  8/10   expected yellow violet orange gold
+      B15  neither               label: yellow violet red gold             reading: yellow blue red gold
+      B22  neither               label: yellow violet red gold             reading: yellow blue orange gold
+      B43  reading = file name   label: yellow violet red gold             reading: yellow violet orange gold
+  4B-47R-T5    file name support  9/10   expected yellow violet black gold
+      B47  reading = label       label: yellow blue black gold             reading: yellow blue black gold
+  4B-4K7-T5    file name support  9/10   expected yellow violet red gold
+      B03  reading = file name   label: bronze red violet yellow           reading: gold red violet yellow
+      B24  neither               label: bronze red violet yellow           reading: gold violet blue yellow
+  4B-4R3-T5    file name support 10/10   expected yellow orange gold gold
+      B67  reading = file name   label: gold gold red yellow               reading: gold gold orange yellow
+  4B-560R-T5   file name support 10/10   expected green blue brown gold
+      B33  reading = file name   label: gold red blue green                reading: gold brown blue green
+  4B-5R1-T5    file name support 10/10   expected green brown gold gold
+      B28  reading = file name   label: gold gold red green                reading: gold gold brown green
+  4B-68K-T5    file name support  0/10   expected blue grey orange gold
+      B11  neither               label: gold orange grey blue              reading: gold red green blue
+      B25  neither               label: blue grey red gold                 reading: blue green orange gold
+      B27  neither               label: gold red grey blue                 reading: gold orange green blue
+      B35  neither               label: blue grey red gold                 reading: blue green orange gold
+      B36  neither               label: blue grey red gold                 reading: blue green orange gold
+      B37  neither               label: gold red grey blue                 reading: gold orange green blue
+      B42  neither               label: blue grey red gold                 reading: blue green orange gold
+      B48  neither               label: blue grey red gold                 reading: blue green orange gold
+      B51  neither               label: blue grey red gold                 reading: blue green orange gold
+      B64  neither               label: blue grey red gold                 reading: blue green orange gold
+  5B-1M-T1     file name support  9/10   expected brown black black yellow brown
+      B17  reading = file name   label: brown black black gold brown       reading: brown black black yellow brown
+      B38  reading ~ file name   label: brown black black gold brown       reading: violet black black yellow brown
+  5B-220R-T1   file name support  9/10   expected red red black black brown
+      B41  neither               label: brown black black red red red      reading: black black black violet violet
+  5B-22K-T1    file name support  9/10   expected red red black red brown
+      B34  neither               label: red red black red black            reading: violet violet black violet brown
+  5B-2M2-T1    file name support 10/10   expected red red black yellow brown
+      B08  reading = file name   label: red red black yellow black         reading: red red black yellow brown
+  5B-2R2-T1    file name support  9/10   expected red red black silver brown
+      B04  neither               label: black silver black red red         reading: black silver black violet violet
+  5B-300K-T1   file name support 10/10   expected orange black black orange brown
+      B07  reading = file name   label: orange black black brown brown     reading: orange black black orange brown
+  5B-33K-T1    file name support  8/10   expected orange orange black red brown
+      B61  neither               label: orange orange orange red brown     reading: orange orange black violet brown
+      B71  neither               label: orange orange black red black      reading: orange orange black violet brown
+  5B-33R-T1    file name support  8/10   expected orange orange black gold brown
+      B10  neither               label: black gold black orange orange     reading: brown silver black orange red
+      B54  reading ~ file name   label: brown brown black orange orange    reading: brown gold black orange red
+  5B-390K-T1   file name support 10/10   expected orange white black orange brown
+      B65  reading = file name   label: brown orange black silver orange   reading: brown orange black white orange
+  5B-3K3-T1    file name support  9/10   expected orange orange black brown brown
+      B02  reading = file name   label: orange orange black brown brown    reading: orange orange x black brown brown
+      B52  reading ~ file name   label: black brown black orange orange    reading: brown violet black orange red
+  5B-3R3-T1    file name support 10/10   expected orange orange black silver brown
+      B06  reading = file name   label: orange orange black silver black   reading: orange orange black silver brown
+      B44  reading = file name   label: black silver black orange orange   reading: brown silver black orange orange
+  5B-47K-T1    file name support  6/10   expected yellow violet black red brown
+      B12  neither               label: yellow violet black red black      reading: yellow blue black red brown
+      B20  neither               label: yellow violet violet brown brown   reading: yellow blue black violet brown
+      B53  neither               label: yellow violet black red black      reading: yellow blue black violet brown
+      B70  neither               label: yellow violet black red black      reading: yellow blue black violet brown
+  5B-4M7-T1    file name support  9/10   expected yellow violet black yellow brown
+      B30  neither               label: brown gold black violet gold       reading: brown yellow black blue yellow
+  5B-4R7-T1    file name support  7/10   expected yellow violet black silver brown
+      B26  neither               label: gold violet black silver brown     reading: yellow blue black silver brown
+      B29  neither               label: brown silver black violet gold     reading: brown silver black blue yellow
+      B63  reading = label       label: yellow blue black silver brown     reading: yellow blue black silver brown
+  5B-510R-T1   file name support 10/10   expected green brown black black brown
+      B69  reading = file name   label: green brown black black black      reading: green brown black black brown
+  5B-680R-T1   file name support 10/10   expected blue grey black black brown
+      B50  reading = file name   label: blue grey black black brown        reading: blue grey black x black brown
+      B57  reading = file name   label: brown brown black grey blue        reading: brown black black grey blue
+  5B-68K-T1    file name support  9/10   expected blue grey black red brown
+      B66  neither               label: brown red black green blue         reading: brown violet black grey blue
+  5B-9K1-T1    file name support 10/10   expected white brown black brown brown
+      B31  reading = file name   label: silver brown black brown brown     reading: white brown black brown brown

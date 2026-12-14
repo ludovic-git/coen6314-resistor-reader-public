@@ -1,0 +1,13 @@
+M1 in TensorRT 10.16.2.10 on the Jetson (NV Power Mode: 25W); thresholds CONFIDENCE=0.15, OVERLAP=0.5; 190 val images.
+Board power at rest (10 s, this script loaded): 3.11 W
+
+FP32:
+  exact value 177 / 190 (93.2 %), right number of bands 184 / 190
+  network alone (trtexec, batch 1): median 10.92 ms, p95 10.95 ms; board power while running 14.40 W
+  whole reading in Python, per image: median 24.8 ms, p95 29.1 ms (170 images after warm-up)
+FP16:
+  exact value 177 / 190 (93.2 %), right number of bands 184 / 190
+  network alone (trtexec, batch 1): median 5.55 ms, p95 5.56 ms; board power while running 13.23 W
+  whole reading in Python, per image: median 16.2 ms, p95 19.0 ms (170 images after warm-up)
+
+FP32 and FP16 give the same colour sequence on 190 / 190 images.

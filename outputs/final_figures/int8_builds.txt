@@ -1,0 +1,4 @@
+P3 INT8 engine builds at 640 px, exact values /190 (main reading):
+  as built by TensorRT           A 156, B 120, D 119, C 121, E 123, F 153, G1 119, G2 119, G3 118, G4 156, G5 119, F2 119
+  layer-2 block forced to FP16   H1 154, H2 156, H3 154, HD 153
+  layer-2 block forced to INT8   I1 117, I2 118, ID 117

@@ -1,0 +1,3 @@
+M0 (HSV, full pipeline) on the PC (x86_64), CPU, one process
+exact value 25 / 190 val images
+per image: median 165.0 ms, p95 170.8 ms (170 images after warm-up)

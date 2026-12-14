@@ -1,0 +1,16 @@
+YOLO (M1), weights outputs/jetson_runs/m3_p2/weights/best.pt, decoded with the HSV baseline's decoder, with cues: both, band repair
+Scored on: val_own, 24 images. CONFIDENCE=0.15, OVERLAP=0.5, MAX_BANDS=5.
+
+Bands: 96 true, 108 found, 92 matched (IoU > 0.5)
+Matched bands, colour right: 66 / 92 (71.7 %)
+Per colour (matched bands right / matched bands, then the most frequent wrong answers):
+  black     21 / 24   ( 87.5 %)   brown 1, green 1, white 1
+  brown     22 / 23   ( 95.7 %)   black 1
+  red        3 / 10   ( 30.0 %)   brown 5, black 2
+  orange     8 / 11   ( 72.7 %)   black 1, red 1, violet 1
+  gold      12 / 24   ( 50.0 %)   brown 11, black 1
+Images, right number of bands: 12 / 24 (50.0 %), 95 % interval over resistors 33.3-66.7 %
+Images, exact value, free reading: 4 / 24 (16.7 %), 95 % interval over resistors 8.3-25.0 %
+Images, exact colour sequence, code-constrained reading: 3 / 24 (12.5 %), 95 % interval over resistors 0.0-25.0 %
+Images, exact value, code-constrained reading: 6 / 24 (25.0 %), 95 % interval over resistors 8.3-41.7 %
+Resistors whose value is exact on most of their photos: 0 / 2

@@ -1,0 +1,38 @@
+M0 = HSV baseline (hsv_find_bands.py, no labels); M1 = YOLO (m1_b8_seed0). Validation: 190 images, 19 resistors.
+
+1. Colour of each band. M0: band outlines given (hsv_baseline.py); M1: bands it found and matched.
+   colour  bands      M0 P / R / F1      M1 P / R / F1
+   black     160   0.57  0.79  0.66   0.98  1.00  0.99
+   brown     210   0.75  0.46  0.57   1.00  0.99  0.99
+   red       120   0.89  0.76  0.82   1.00  1.00  1.00
+   orange     70   0.86  0.87  0.87   1.00  1.00  1.00
+   yellow     60   0.82  0.53  0.65   1.00  1.00  1.00
+   green      50   0.91  0.96  0.93   1.00  1.00  1.00
+   blue       10   0.44  0.40  0.42   1.00  0.90  0.95
+   violet     20   0.48  0.60  0.53   1.00  1.00  1.00
+   grey       10   0.07  0.20  0.11   0.91  1.00  0.95
+   white      20   0.52  0.60  0.56   1.00  1.00  1.00
+   gold      100   0.79  0.90  0.84   0.99  1.00  1.00
+   silver     20   0.47  0.80  0.59   1.00  0.95  0.97
+   macro F1 (each colour counts the same): M0 0.629, M1 0.988
+   micro F1 (each band counts the same):   M0 0.695, M1 0.994
+
+2. Exact value, paired on the same images:
+   both right 24, only M0 1, only M1 153, neither 12
+   M0 13.2 %, M1 93.2 %; difference M1 - M0: 95 % interval over resistors +72.1 to +87.4 points
+
+3. Exact value by subgroup (images; resistors in brackets):
+   4 bands                100 images (10):  M0  11.0 %   M1  94.0 %
+   5 bands                 90 images ( 9):  M0  15.6 %   M1  92.2 %
+   with a rare colour      70 images ( 7):  M0  10.0 %   M1  90.0 %
+   without a rare colour  120 images (12):  M0  15.0 %   M1  95.0 %
+
+4. Error types (images):
+   M0: wrong number of bands 110, right number, some colours wrong 58, exact sequence 21, right colours, reverse order 1
+       most frequent colour swaps (true -> read): brown->silver 18, brown->red 9, brown->black 6, brown->violet 5, green->silver 5
+   M1: exact sequence 177, wrong number of bands 6, right colours, reverse order 4, right number, some colours wrong 3
+       most frequent colour swaps (true -> read): brown->black 2, silver->gold 1
+
+5. Most common training value (1e+06 ohm, 5 %), always answered: 0 / 190 validation images (0.0 %)
+6. PC (PyTorch, CPU) against Jetson (TensorRT FP32): same colour sequence on 190 / 190 images; exact value 177 on the Jetson, 177 on the PC
+6. PC (PyTorch, CPU) against Jetson (TensorRT FP16): same colour sequence on 190 / 190 images; exact value 177 on the Jetson, 177 on the PC

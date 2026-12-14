@@ -1,0 +1,19 @@
+S3 corrections without retraining (M2 seeds 0-2, own val; E1/E1g leave the phone unchanged):
+  found       E0: photo as it is             phone 142/144, Jetson 123/144
+  found       E1: colour matrix              Jetson 121/144
+  found       E1g: red/blue gains            Jetson 119/144
+  found       E2: enlarged (found bands)     phone 140/144, Jetson 94/144
+  found       E2o: enlarged (true bands)     phone 142/144, Jetson 84/144
+  found       E3: colour matrix + enlarged   phone 140/144, Jetson 93/144
+  colour      E0: photo as it is             phone 114/142, Jetson 63/123
+  colour      E1: colour matrix              Jetson 57/121
+  colour      E1g: red/blue gains            Jetson 60/119
+  colour      E2: enlarged (found bands)     phone 107/140, Jetson 46/94
+  colour      E2o: enlarged (true bands)     phone 105/142, Jetson 42/84
+  colour      E3: colour matrix + enlarged   phone 107/140, Jetson 51/93
+  exact_value E0: photo as it is             phone 23/36, Jetson 2/36
+  exact_value E1: colour matrix              Jetson 0/36
+  exact_value E1g: red/blue gains            Jetson 5/36
+  exact_value E2: enlarged (found bands)     phone 20/36, Jetson 0/36
+  exact_value E2o: enlarged (true bands)     phone 16/36, Jetson 2/36
+  exact_value E3: colour matrix + enlarged   phone 20/36, Jetson 1/36

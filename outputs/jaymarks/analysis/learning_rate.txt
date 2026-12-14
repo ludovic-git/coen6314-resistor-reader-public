@@ -1,0 +1,17 @@
+Learning rate of M1 with optimizer=auto (Ultralytics 8.4.224). Training split only.
+
+1. Optimizer steps = ceil(879 images / max(batch 8, nbs 64)) * 150 epochs = 2100 (<= 10000) -> AdamW, beta1 0.9
+   lr0 = round(0.002 * 5 / (4 + 12 classes), 6) = 0.000625 (args.yaml: 0.000625; the lr0 0.01 asked for is ignored)
+2. Accumulation: round(64 / 8) = 8 batches per step (effective batch 64); weight decay 0.0005
+3. Warm-up: 3 epochs = 330 batches (110 per epoch), from 0 to lr0
+4. Linear decay to lrf * lr0 = 6.25e-06 (lrf 0.01); cosine schedule: False
+5. Mosaic off for the last 10 epochs
+
+Check: rebuilt learning rate at the last batch of each epoch against results.csv (lr/pg0)
+   m1_b8_seed0: largest relative difference 0.000 % over 150 epochs; best val mAP50-95 0.779 at epoch 150, last 0.779, epoch 125 0.772
+   m1_b8_seed1: largest relative difference 0.000 % over 150 epochs; best val mAP50-95 0.776 at epoch 141, last 0.770, epoch 125 0.769
+   m1_b8_seed2: largest relative difference 0.000 % over 150 epochs; best val mAP50-95 0.783 at epoch 150, last 0.783, epoch 125 0.767
+
+Grey band on the figure: last epochs, mosaic off. In the last epochs the step is tiny,
+so the model is only polished: a best epoch at or near the end comes with this schedule
+and does not show by itself that more epochs are needed.

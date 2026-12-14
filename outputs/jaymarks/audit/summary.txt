@@ -1,0 +1,42 @@
+Classes (13): black, blue, bronze, brown, gold, green, grey, orange, purple, red, silver, white, yellow
+
+Images and bands per split
+  train   974 images   4420 bands
+  valid   180 images    841 bands
+  test    131 images    589 bands
+  total  1285 images   5850 bands
+
+Bands per class (train / valid / test / total)
+  black          818   197   112   1127
+  blue           114    16    14    144
+  bronze           2     0     0      2
+  brown          948   190   123   1261
+  gold           705    88    90    883
+  green          186    28    20    234
+  grey           147    24    26    197
+  orange         391    95    51    537
+  purple         152    30    17    199
+  red            637   111    95    843
+  silver          51    13     7     71
+  white           48    12     8     68
+  yellow         221    37    26    284
+
+Image sizes: {(640, 640): 1285}
+Label format per image: {'box': 823, 'polygon': 460, 'none': 2}
+Bands per image: {0: 2, 4: 672, 5: 597, 6: 3, 9: 6, 13: 1, 23: 4}
+Gold or silver bands per image: {0: 480, 1: 661, 2: 139, 3: 5}
+Distinct source names: 1285 (repeated: none)
+Exact duplicate files (same bytes): 0
+
+Near-duplicate pairs (pHash distance <= 10): 1783
+  of which across two different splits: 751
+  images whose nearest neighbour is at distance <=  0: 0
+  images whose nearest neighbour is at distance <=  2: 4
+  images whose nearest neighbour is at distance <=  4: 30
+  images whose nearest neighbour is at distance <=  6: 186
+  images whose nearest neighbour is at distance <=  8: 388
+  images whose nearest neighbour is at distance <= 10: 674
+
+Images with label problems: 2
+  train/EmptyBreadboard1: empty label file
+  test/EmptyBreadboard2: empty label file

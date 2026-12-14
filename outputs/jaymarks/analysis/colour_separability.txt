@@ -1,0 +1,32 @@
+Training bands: 3935 (HSV-cone features: S*V*cos H, S*V*sin H, V)
+
+Silhouette per colour (mean over its training bands; 1 = well apart, < 0 = closer to another colour):
+  violet   -0.25   (140 bands)
+  grey     -0.22   (170 bands)
+  yellow   -0.18   (180 bands)
+  orange   -0.13   (310 bands)
+  red      -0.09   (588 bands)
+  silver   -0.04   (30 bands)
+  brown    -0.03   (859 bands)
+  gold      0.03   (590 bands)
+  green     0.06   (160 bands)
+  white     0.10   (30 bands)
+  blue      0.11   (110 bands)
+  black     0.17   (768 bands)
+  all      -0.02
+
+PCA explained variance: PC1 70.0 %, PC2 20.8 %, PC3 9.2 %
+
+Closest colour of each colour (Bhattacharyya distance; small = clouds overlap):
+  black   grey 0.17, brown 0.43
+  brown   black 0.43, grey 0.44
+  red     brown 0.78, violet 0.81
+  orange  brown 0.73, red 1.00
+  yellow  gold 0.74, green 1.25
+  green   yellow 1.25, black 1.30
+  blue    violet 0.88, black 1.26
+  violet  red 0.81, blue 0.88
+  grey    black 0.17, white 0.38
+  white   grey 0.38, silver 0.55
+  gold    yellow 0.74, white 1.52
+  silver  white 0.55, grey 0.63

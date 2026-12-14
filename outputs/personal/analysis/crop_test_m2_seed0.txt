@@ -1,0 +1,31 @@
+weights outputs/jetson_runs/m2_seed0/weights/best.pt
+full         iphone: value  9/12, band count 11/12   jetson: value  0/12, band count  7/12
+auto x1.5    iphone: value  7/12, band count  9/12   jetson: value  3/12, band count  7/12
+oracle x1.5  iphone: value  8/12, band count  9/12   jetson: value  3/12, band count  9/12
+auto x2      iphone: value  2/12, band count  7/12   jetson: value  1/12, band count  4/12
+oracle x2    iphone: value  1/12, band count  6/12   jetson: value  2/12, band count  8/12
+
+R016_a_5000K_iphone    full: OK brown black orange gold | auto x1.5: OK brown black orange gold | oracle x1.5: OK brown black orange gold | auto x2: -- brown black red brown | oracle x2: -- brown black red brown
+R016_a_5000K_jetson    full: -- brown brown black black brown | auto x1.5: -- brown black red gold | oracle x1.5: -- brown black brown gold | auto x2: -- brown black brown gold | oracle x2: -- brown black brown gold
+R016_b_5000K_iphone    full: OK brown black orange gold | auto x1.5: -- orange black brown | oracle x1.5: -- orange black brown | auto x2: -- orange black brown | oracle x2: -- orange black brown
+R016_b_5000K_jetson    full: -- brown black white gold | auto x1.5: OK brown black orange gold | oracle x1.5: OK brown black orange gold | auto x2: -- yellow orange brown brown | oracle x2: -- yellow orange brown brown
+R016_c_5000K_iphone    full: OK brown black orange gold | auto x1.5: OK brown black orange gold | oracle x1.5: OK brown black orange gold | auto x2: OK brown black orange gold | oracle x2: OK brown black orange silver
+R016_c_5000K_jetson    full: -- brown black black brown | auto x1.5: -- brown brown black red gold | oracle x1.5: -- brown brown black orange gold | auto x2: -- brown brown black red gold | oracle x2: -- brown black red brown
+R038_a_5000K_iphone    full: -- brown black brown gold | auto x1.5: -- brown black brown gold | oracle x1.5: -- brown white brown black brown | auto x2: -- brown brown black white brown | oracle x2: -- brown white brown black brown
+R038_a_5000K_jetson    full: -- brown black brown brown | auto x1.5: -- brown black black brown | oracle x1.5: -- brown black black brown | auto x2: -- brown black red white gold | oracle x2: -- brown black brown gold
+R038_b_5000K_iphone    full: -- brown black brown brown | auto x1.5: -- black red brown | oracle x1.5: OK brown black red brown | auto x2: OK brown black red brown | oracle x2: -- black brown brown
+R038_b_5000K_jetson    full: -- brown brown brown brown | auto x1.5: -- brown black brown brown | oracle x1.5: -- brown black black brown | auto x2: --  | oracle x2: -- black black brown
+R038_c_5000K_iphone    full: OK brown black red brown | auto x1.5: OK brown black red brown | oracle x1.5: OK brown black red brown | auto x2: -- black brown brown | oracle x2: -- black brown brown
+R038_c_5000K_jetson    full: -- yellow orange black brown | auto x1.5: -- brown black orange brown | oracle x1.5: -- brown black black brown | auto x2: -- brown brown black gold | oracle x2: -- brown black gold gold
+R016_a_2700K_iphone    full: OK brown black orange gold | auto x1.5: OK brown black orange gold | oracle x1.5: OK brown black orange gold | auto x2: -- brown black violet gold | oracle x2: -- brown black violet gold
+R016_a_2700K_jetson    full: -- brown black black gold | auto x1.5: OK brown black orange gold | oracle x1.5: OK brown black orange gold | auto x2: -- brown brown orange gold gold | oracle x2: -- brown brown orange gold gold
+R016_b_2700K_iphone    full: OK brown black orange gold | auto x1.5: OK brown black orange gold | oracle x1.5: OK brown black orange gold | auto x2: -- yellow black brown | oracle x2: -- orange black brown
+R016_b_2700K_jetson    full: -- orange orange orange brown | auto x1.5: OK brown black orange gold | oracle x1.5: -- orange black white brown | auto x2: -- orange black brown | oracle x2: OK brown black orange gold
+R016_c_2700K_iphone    full: OK brown black orange gold | auto x1.5: OK brown black orange gold | oracle x1.5: OK brown black orange gold | auto x2: -- brown black red gold | oracle x2: -- brown black red gold
+R016_c_2700K_jetson    full: -- brown orange black black brown | auto x1.5: -- brown orange orange black brown | oracle x1.5: OK brown black orange gold | auto x2: -- brown black red black gold | oracle x2: -- brown black red gold
+R038_a_2700K_iphone    full: OK brown black red gold | auto x1.5: OK brown black red brown | oracle x1.5: OK brown black red brown | auto x2: -- brown black brown brown | oracle x2: -- brown black brown brown
+R038_a_2700K_jetson    full: -- yellow orange black black brown | auto x1.5: -- brown black black red brown | oracle x1.5: -- yellow orange red black brown | auto x2: OK brown black red brown | oracle x2: OK brown black red brown
+R038_b_2700K_iphone    full: OK brown black red gold | auto x1.5: -- brown black brown brown | oracle x1.5: -- brown black brown brown | auto x2: -- brown black brown brown | oracle x2: -- brown black brown brown
+R038_b_2700K_jetson    full: --  | auto x1.5: -- brown violet yellow yellow brown | oracle x1.5: -- orange black black brown | auto x2: --  | oracle x2: -- 
+R038_c_2700K_iphone    full: -- brown black red black brown | auto x1.5: -- brown black red black brown | oracle x1.5: -- brown black red black brown | auto x2: -- brown black red black brown | oracle x2: -- brown black red black brown
+R038_c_2700K_jetson    full: -- brown red brown brown brown | auto x1.5: -- brown black red brown brown | oracle x1.5: -- brown brown black red brown | auto x2: -- brown black red brown brown | oracle x2: -- brown black red brown brown

@@ -1,0 +1,12 @@
+P1 deployment (Jaymarks val /190, main reading): size, precision, exact, network median, whole median / p95, board power with the network alone
+  Jetson FP16 640: 186, net 5.52, whole (19.1, 22.3), 13.34 W
+  Jetson FP16 480: 179, net 4.36, whole p95 unavailable, 9.94 W
+  Jetson FP16 320: 141, net 2.77, whole p95 unavailable, 8.34 W
+  Jetson INT8 640: 156, net 4.7, whole (19.2, 22.6), 9.49 W
+  Jetson INT8 320: 69, net 2.38, whole p95 unavailable, 7.21 W
+  Jetson FP32 640: 186, net 10.97, whole (26.0, 30.5), 14.32 W
+  Jetson INT8 480: 83, net 3.36, whole p95 unavailable, 8.64 W
+  M1 PC CPU: 186, net 51.3, whole 56.0 / 58.2
+  M0 Jetson CPU: 25, whole 483.7 / 490.7
+  M0 PC CPU: 25, whole 165.0 / 170.8
+  whole median-to-p95 intervals shown for the dedicated 640 px timing runs only

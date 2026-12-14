@@ -1,0 +1,15 @@
+M0b: M0 with other colour measures (12 Gaussians fitted on the training bands), decoder with cues.
+Scored on: val, 190 images, 850 bands. The measure is chosen on validation; the test split is never read.
+
+measure      bands right (outlines)   exact value, outlines   exact value, full
+cone                591 / 850 (69.5 %)            99 / 190            26 / 190
+lab                 575 / 850 (67.6 %)            94 / 190            22 / 190
+relative            551 / 850 (64.8 %)            76 / 190            22 / 190
+lab+body            706 / 850 (83.1 %)           129 / 190            39 / 190
+
+outlines lab       vs cone: +9 / -14 images, 95 % interval over resistors -8.4 to +3.2 points
+outlines relative  vs cone: +28 / -51 images, 95 % interval over resistors -27.4 to +3.7 points
+outlines lab+body  vs cone: +44 / -14 images, 95 % interval over resistors +2.1 to +27.4 points
+full     lab       vs cone: +0 / -4 images, 95 % interval over resistors -4.7 to +0.0 points
+full     relative  vs cone: +9 / -13 images, 95 % interval over resistors -6.3 to +2.6 points
+full     lab+body  vs cone: +14 / -1 images, 95 % interval over resistors +2.6 to +11.1 points

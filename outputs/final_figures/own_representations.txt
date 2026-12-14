@@ -1,0 +1,12 @@
+N2 nearest Jaymarks training band has the right colour (% of the bands): Jaymarks val / phone val / Jetson val
+  HSV (M0)       70 / 25 / 21
+  COCO (start)   45 / 31 / 19
+  M1             96 / 46 / 12
+  M2 seed0       97 / 48 / 27
+  M2 seed1       95 / 60 / 35
+  M2 seed2       95 / 44 / 27
+  M3 finetune    96 / 48 / 40
+  M3 p2          91 / 54 / 17
+  M2s b4_seed0   95 / 69 / 38
+  M2s long       96 / 73 / 29
+  reference: the Jaymarks TRAINING bands for every representation; own val bands only (M2 saw the own train photos, never the val ones)

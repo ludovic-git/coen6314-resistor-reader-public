@@ -1,0 +1,44 @@
+Reading direction. Validation only; the test split is never read.
+
+1. Standard codes between 1 Ohm and 10 MOhm that are also valid and standard when read backwards
+   4 bands: 89 / 676 codes (13.2 %) can be read both ways
+      tolerance brown     56 / 169  ( 33.1 %)
+      tolerance gold       0 / 169  (  0.0 %)
+      tolerance red       33 / 169  ( 19.5 %)
+      tolerance silver     0 / 169  (  0.0 %)
+      the value-range cue picks the code itself for 50 / 89 (about half: over all codes it is a bet on common values, not a physical cue)
+   5 bands: 235 / 3196 codes (7.4 %) can be read both ways
+      tolerance brown    143 / 799  ( 17.9 %)
+      tolerance gold       0 / 799  (  0.0 %)
+      tolerance red       92 / 799  ( 11.5 %)
+      tolerance silver     0 / 799  (  0.0 %)
+      the value-range cue picks the code itself for 135 / 235 (about half: over all codes it is a bet on common values, not a physical cue)
+   Jaymarks train: 19 / 88 resistors can be read both ways
+   Jaymarks val: 5 / 19 resistors can be read both ways: 1.5 kOhm <-> 11 MOhm, 15 kOhm <-> 12 MOhm, 120 Ohm <-> 10 kOhm, 2.2 MOhm <-> 14 kOhm, 2.4 kOhm <-> 1.1 MOhm
+
+2. Cues learned on the training split
+   Gap, x = log(gap before the tolerance band / gap at the other end), 5-band photos: mean 0.119, spread 0.078 (the tolerance gap is 13 % larger on average)
+   Log-likelihood ratio of a direction = 38.7 * x
+   train: x > 0 on 394 / 419 photos (94.0 %)
+   val: x > 0 on 84 / 90 photos (93.3 %)
+   val 5B-15K-T1: x from -0.08 to +0.08, median -0.00 (gap cue weak or wrong)
+   val 5B-5R1-T1: x from -0.04 to +0.19, median +0.08 (gap cue weak or wrong)
+   Value range, share of the 88 training resistors per decade (+1 per decade):
+      0.1 Ohm: 0.010, 1 Ohm: 0.127, 10 Ohm: 0.098, 100 Ohm: 0.216, 1 kOhm: 0.176, 10 kOhm: 0.108, 100 kOhm: 0.157, 1 MOhm: 0.049, 10 MOhm: 0.010, 100 MOhm: 0.010
+
+3. Exact value on validation, old decoder against the decoder with cues, same images
+   M0, bands given: old decoder 98 / 190
+      both cues    99 / 190   gained 1, lost 0; difference 95 % interval over resistors +0.0 to +1.6 points
+      gap only     98 / 190   gained 0, lost 0; difference 95 % interval over resistors +0.0 to +0.0 points
+      range only   94 / 190   gained 1, lost 5; difference 95 % interval over resistors -7.9 to +1.6 points
+   M0, full (no labels): old decoder 25 / 190
+      both cues    26 / 190   gained 2, lost 1; difference 95 % interval over resistors -1.1 to +2.1 points
+      gap only     25 / 190   gained 0, lost 0; difference 95 % interval over resistors +0.0 to +0.0 points
+      range only   24 / 190   gained 2, lost 3; difference 95 % interval over resistors -3.2 to +2.1 points
+   M1 (YOLO): old decoder 177 / 190
+      both cues   181 / 190   gained 4, lost 0; difference 95 % interval over resistors +0.0 to +6.3 points
+      gap only    177 / 190   gained 0, lost 0; difference 95 % interval over resistors +0.0 to +0.0 points
+      range only  171 / 190   gained 4, lost 10; difference 95 % interval over resistors -15.8 to +6.3 points
+   Not a clean measurement: a first version, where the value range could also change the colours,
+   was rejected after looking at these validation results. Only the test split, read once,
+   will say whether the gain holds.

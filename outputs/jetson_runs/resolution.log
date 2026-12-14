@@ -1,0 +1,78 @@
+WARNING ⚠️ 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+Ultralytics 8.4.224 🚀 Python-3.12.3 torch-2.14.1+cu130 CPU (aarch64)
+YOLO26n summary (fused): 121 layers, 2,392,408 parameters, 0 gradients, 5.4 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'runs/m1_b8_seed0/weights/best.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 16, 8400) (5.2 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.23.2 opset 18...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.99...
+[34m[1mONNX:[0m export success ✅ 3.9s, saved as 'runs/m1_b8_seed0/weights/best.onnx' (9.4 MB)
+
+Export complete (4.7s)
+Results saved to [1m/home/jetson/coen6314/runs/m1_b8_seed0/weights/best.onnx[0m
+Predict:         yolo predict task=detect model=runs/m1_b8_seed0/weights/best.onnx imgsz=640 
+Validate:        yolo val task=detect model=runs/m1_b8_seed0/weights/best.onnx imgsz=640 data=runs/data_train_val.yaml 
+Visualize:       https://netron.app
+/home/jetson/coen6314/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+   640 px FP16: exact value 186 / 177 of 190, right number of bands 189; network median  5.52 ms (p95  5.53), 13.34 W; whole reading median  21.4 ms
+WARNING ⚠️ 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+Ultralytics 8.4.224 🚀 Python-3.12.3 torch-2.14.1+cu130 CPU (aarch64)
+YOLO26n summary (fused): 121 layers, 2,392,408 parameters, 0 gradients, 3.0 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'runs/m1_b8_seed0/weights/best.pt' with input shape (1, 3, 480, 480) BCHW and output shape(s) (1, 16, 4725) (5.2 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.23.2 opset 18...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.99...
+[34m[1mONNX:[0m export success ✅ 3.3s, saved as 'runs/m1_b8_seed0/weights/best.onnx' (9.3 MB)
+
+Export complete (3.9s)
+Results saved to [1m/home/jetson/coen6314/runs/m1_b8_seed0/weights/best.onnx[0m
+Predict:         yolo predict task=detect model=runs/m1_b8_seed0/weights/best.onnx imgsz=480 
+Validate:        yolo val task=detect model=runs/m1_b8_seed0/weights/best.onnx imgsz=480 data=runs/data_train_val.yaml 
+Visualize:       https://netron.app
+[12/02/2026-15:17:52] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+   480 px FP16: exact value 179 / 175 of 190, right number of bands 180; network median  4.36 ms (p95  4.38), 9.94 W; whole reading median  29.4 ms
+WARNING ⚠️ 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+Ultralytics 8.4.224 🚀 Python-3.12.3 torch-2.14.1+cu130 CPU (aarch64)
+YOLO26n summary (fused): 121 layers, 2,392,408 parameters, 0 gradients, 1.3 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'runs/m1_b8_seed0/weights/best.pt' with input shape (1, 3, 320, 320) BCHW and output shape(s) (1, 16, 2100) (5.2 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.23.2 opset 18...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.99...
+[34m[1mONNX:[0m export success ✅ 3.4s, saved as 'runs/m1_b8_seed0/weights/best.onnx' (9.3 MB)
+
+Export complete (4.0s)
+Results saved to [1m/home/jetson/coen6314/runs/m1_b8_seed0/weights/best.onnx[0m
+Predict:         yolo predict task=detect model=runs/m1_b8_seed0/weights/best.onnx imgsz=320 
+Validate:        yolo val task=detect model=runs/m1_b8_seed0/weights/best.onnx imgsz=320 data=runs/data_train_val.yaml 
+Visualize:       https://netron.app
+[12/02/2026-15:28:12] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+   320 px FP16: exact value 141 / 134 of 190, right number of bands 162; network median  2.77 ms (p95  2.78), 8.34 W; whole reading median  21.7 ms
+[12/02/2026-15:28:17] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+/home/jetson/coen6314/code/jetson_resolution.py:81: DeprecationWarning: Use Deprecated in TensorRT 10.1. Superseded by explicit quantization. instead.
+  config.int8_calibrator = calibrator
+[12/02/2026-15:46:14] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+   640 px INT8: exact value 156 / 146 of 190, right number of bands 189; network median  4.70 ms (p95  4.71), 9.49 W; whole reading median  23.8 ms
+[12/02/2026-15:46:20] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+/home/jetson/coen6314/code/jetson_resolution.py:81: DeprecationWarning: Use Deprecated in TensorRT 10.1. Superseded by explicit quantization. instead.
+  config.int8_calibrator = calibrator
+[12/02/2026-16:02:26] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+   320 px INT8: exact value  69 /  63 of 190, right number of bands 164; network median  2.38 ms (p95  2.39), 7.21 W; whole reading median  21.2 ms
+M1 (seed 0, trained at 640) at other input sizes and in INT8, TensorRT 10.16.2.10 on the Jetson (NV Power Mode: 25W); 190 val photos. INT8 calibrated on 200 training photos.
+Exact value: main reading (cues + repair, D70) / old decoder (D57). Network: trtexec, batch 1. Whole reading: per photo, after 20 warm-up photos.
+
+   640 px FP16: exact value 186 / 177 of 190, right number of bands 189; network median  5.52 ms (p95  5.53), 13.34 W; whole reading median  21.4 ms
+   480 px FP16: exact value 179 / 175 of 190, right number of bands 180; network median  4.36 ms (p95  4.38), 9.94 W; whole reading median  29.4 ms
+   320 px FP16: exact value 141 / 134 of 190, right number of bands 162; network median  2.77 ms (p95  2.78), 8.34 W; whole reading median  21.7 ms
+   640 px INT8: exact value 156 / 146 of 190, right number of bands 189; network median  4.70 ms (p95  4.71), 9.49 W; whole reading median  23.8 ms
+   320 px INT8: exact value  69 /  63 of 190, right number of bands 164; network median  2.38 ms (p95  2.39), 7.21 W; whole reading median  21.2 ms
+2026-12-02 16:02:40 command finished, exit code 0 (137 = killed)

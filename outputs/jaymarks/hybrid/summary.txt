@@ -1,0 +1,9 @@
+H1: M1's boxes (outputs/jetson_runs/m1_b8_seed0/weights/best.pt), M0's Gaussian colours, common decoder. Scored on: val, 190 images.
+
+Exact value (old decoder / decoder with direction cues):
+   M0, HSV, finds its own bands              25 /  26
+   H1, M1's boxes + M0's colours            103 / 103
+   M0's colours on the true band outlines    98 /  99
+   M1, YOLO boxes and colours               177 / 181
+
+With cues: better band finding (H1 - M0) +77 images; better colour naming (M1 - H1) +78 images.

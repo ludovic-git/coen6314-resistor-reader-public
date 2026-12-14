@@ -1,0 +1,19 @@
+A  measured engine, read-only: exact value 156 / 190; same colours as the measured engine 190 / 190, as the first rebuild with extra output 138 / 190
+B  plain ONNX + saved calibration: exact value 120 / 190; same colours as the measured engine 138 / 190, as the first rebuild with extra output 180 / 190
+D  plain ONNX + new calibration (cache DIFFERENT from saved): exact value 119 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 179 / 190
+C  plain ONNX + saved calibration (second build): exact value 121 / 190; same colours as the measured engine 139 / 190, as the first rebuild with extra output 181 / 190
+E  ONNX with extra output + saved calibration, rebuilt: exact value 123 / 190; same colours as the measured engine 143 / 190, as the first rebuild with extra output 177 / 190
+F  Dec. 2 sequence (3 FP16 builds and benchmarks first), new calibration [214 layers, 20 reformatting]: exact value 153 / 190; same colours as the measured engine 184 / 190, as the first rebuild with extra output 137 / 190
+G1  plain ONNX + saved calibration, another build [219 layers, 25 reformatting]: exact value 119 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 180 / 190
+G2  plain ONNX + saved calibration, another build [215 layers, 21 reformatting]: exact value 119 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 180 / 190
+G3  plain ONNX + saved calibration, another build [215 layers, 21 reformatting]: exact value 118 / 190; same colours as the measured engine 135 / 190, as the first rebuild with extra output 180 / 190
+G4  plain ONNX + saved calibration, another build [217 layers, 23 reformatting]: exact value 156 / 190; same colours as the measured engine 188 / 190, as the first rebuild with extra output 138 / 190
+G5  plain ONNX + saved calibration, another build [213 layers, 19 reformatting]: exact value 119 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 182 / 190
+F2  Dec. 2 sequence (3 FP16 builds and benchmarks first), new calibration [214 layers, 20 reformatting]: exact value 119 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 179 / 190
+H1  layer-2 residual block forced to FP16 [221 layers, 27 reformatting]: exact value 154 / 190; same colours as the measured engine 185 / 190, as the first rebuild with extra output 139 / 190
+H2  layer-2 residual block forced to FP16 [218 layers, 24 reformatting]: exact value 156 / 190; same colours as the measured engine 188 / 190, as the first rebuild with extra output 137 / 190
+H3  layer-2 residual block forced to FP16 [217 layers, 23 reformatting]: exact value 154 / 190; same colours as the measured engine 184 / 190, as the first rebuild with extra output 138 / 190
+I1  layer-2 residual block forced to INT8 [215 layers, 21 reformatting]: exact value 117 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 178 / 190
+I2  layer-2 residual block forced to INT8 [223 layers, 29 reformatting]: exact value 118 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 178 / 190
+HD  layer-2 residual block forced to FP16 [219 layers, 0 reformatting]: exact value 153 / 190; same colours as the measured engine 184 / 190, as the first rebuild with extra output 139 / 190
+ID  layer-2 residual block forced to INT8 [216 layers, 0 reformatting]: exact value 117 / 190; same colours as the measured engine 136 / 190, as the first rebuild with extra output 178 / 190

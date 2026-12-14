@@ -1,0 +1,24 @@
+/home/jetson/coen6314/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+   640 px FP32: same colours as the measured engine on 190 / 190 photos; exact value 186 (measured engine: 186)
+   640 px FP16: same colours as the measured engine on 190 / 190 photos; exact value 186 (measured engine: 186)
+[12/06/2026-01:13:09] [TRT] [E] IBuilder::buildSerializedNetwork: Error Code 10: Internal Error (Could not find any implementation for node /model.16/cv2/conv/Conv + PWN(PWN(/model.16/cv2/act/Sigmoid), PWN(/model.16/cv2/act/Mul)). In computeCosts at /_src/optimizer/common/tactic/optimizer.cpp:4265)
+Traceback (most recent call last):
+  File "/home/jetson/coen6314/code/jetson_features.py", line 167, in <module>
+    main()
+  File "/home/jetson/coen6314/code/jetson_features.py", line 123, in main
+    build_int8_engine(onnx_path, engine_path, SavedCalibrator(
+  File "/home/jetson/coen6314/code/jetson_resolution.py", line 84, in build_int8_engine
+    engine_path.write_bytes(builder.build_serialized_network(network, config))
+  File "/usr/lib/python3.12/pathlib.py", line 1037, in write_bytes
+    view = memoryview(data)
+           ^^^^^^^^^^^^^^^^
+TypeError: memoryview: a bytes-like object is required, not 'NoneType'
+2026-12-06 01:13:14 command finished, exit code 1 (137 = killed)

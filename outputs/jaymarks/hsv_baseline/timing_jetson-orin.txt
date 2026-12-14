@@ -1,0 +1,3 @@
+M0 (HSV, full pipeline) on jetson-orin (aarch64), CPU, one process
+exact value 25 / 190 val images
+per image: median 483.7 ms, p95 490.7 ms (170 images after warm-up)

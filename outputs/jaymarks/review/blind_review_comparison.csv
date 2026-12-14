@@ -1,0 +1,73 @@
+review_id,source_name,resistor,expected_from_file_name,labelled,reading,category,file_name_support,resistor_reliable
+B01,4B-100R-T5-3,4B-100R-T5,brown black brown gold,brown green brown gold,gold brown black brown brown,neither,9/10,True
+B19,4B-100R-T5-6,4B-100R-T5,brown black brown gold,gold brown green red,gold brown black brown,reading = file name,9/10,True
+B62,4B-100R-T5-1,4B-100R-T5,brown black brown gold,brown green brown gold,brown black brown gold,reading = file name,9/10,True
+B16,4B-15K-T5-6,4B-15K-T5,brown green orange gold,gold red green brown,brown green orange gold,reading = file name,10/10,True
+B40,4B-180K-T5-4,4B-180K-T5,brown grey yellow gold,brown blue yellow gold,brown blue yellow gold,reading = label,9/10,True
+B05,4B-18K-T5-5,4B-18K-T5,brown grey orange gold,gold red grey brown,gold red green? brown,neither,0/10,False
+B14,4B-18K-T5-3,4B-18K-T5,brown grey orange gold,brown blue red gold,brown blue red gold,reading = label,0/10,False
+B18,4B-18K-T5-7,4B-18K-T5,brown grey orange gold,gold orange grey brown,gold orange blue brown,neither,0/10,False
+B23,4B-18K-T5-6,4B-18K-T5,brown grey orange gold,gold orange grey brown,gold orange blue brown,neither,0/10,False
+B32,4B-18K-T5-4,4B-18K-T5,brown grey orange gold,brown grey red gold,brown blue orange gold,neither,0/10,False
+B55,4B-18K-T5-9,4B-18K-T5,brown grey orange gold,gold red grey brown,gold orange green brown,neither,0/10,False
+B56,4B-18K-T5-1,4B-18K-T5,brown grey orange gold,gold red grey brown,gold orange green brown,neither,0/10,False
+B59,4B-18K-T5-2,4B-18K-T5,brown grey orange gold,gold red grey brown,gold orange green brown,neither,0/10,False
+B60,4B-18K-T5-10,4B-18K-T5,brown grey orange gold,gold red grey brown,gold orange green brown,neither,0/10,False
+B68,4B-18K-T5-8,4B-18K-T5,brown grey orange gold,brown grey orange gold,brown green orange gold,neither,0/10,False
+B21,4B-22K-T5-2,4B-22K-T5,red red orange gold,red red red gold,violet violet orange gold,neither,8/10,True
+B72,4B-22K-T5-9,4B-22K-T5,red red orange gold,red red red gold,violet violet orange gold,neither,8/10,True
+B09,4B-23R-T5-4,4B-23R-T5,red orange black gold,red red black gold,red red black gold,reading = label,6/10,False
+B13,4B-23R-T5-1,4B-23R-T5,red orange black gold,red red black gold,red violet black gold,neither,6/10,False
+B46,4B-23R-T5-10,4B-23R-T5,red orange black gold,gold black red red,gold black violet violet,neither,6/10,False
+B58,4B-23R-T5-2,4B-23R-T5,red orange black gold,gold black red red,gold black violet violet,neither,6/10,False
+B39,4B-3K3-T5-2,4B-3K3-T5,orange orange red gold,gold red red orange,gold violet orange orange,neither,8/10,True
+B49,4B-3K3-T5-10,4B-3K3-T5,orange orange red gold,red red red gold,orange orange violet gold,neither,8/10,True
+B45,4B-3R9-T5-7,4B-3R9-T5,orange white gold gold,gold gold white red,gold gold white orange,reading = file name,10/10,True
+B15,4B-47K-T5-2,4B-47K-T5,yellow violet orange gold,yellow violet red gold,yellow blue red gold,neither,8/10,True
+B22,4B-47K-T5-3,4B-47K-T5,yellow violet orange gold,yellow violet red gold,yellow blue orange gold,neither,8/10,True
+B43,4B-47K-T5-7,4B-47K-T5,yellow violet orange gold,yellow violet red gold,yellow violet orange gold,reading = file name,8/10,True
+B47,4B-47R-T5-1,4B-47R-T5,yellow violet black gold,yellow blue black gold,yellow blue black gold,reading = label,9/10,True
+B03,4B-4K7-T5-4,4B-4K7-T5,yellow violet red gold,bronze red violet yellow,gold red violet yellow,reading = file name,9/10,True
+B24,4B-4K7-T5-6,4B-4K7-T5,yellow violet red gold,bronze red violet yellow,gold violet blue yellow,neither,9/10,True
+B67,4B-4R3-T5-2,4B-4R3-T5,yellow orange gold gold,gold gold red yellow,gold gold orange yellow,reading = file name,10/10,True
+B33,4B-560R-T5-9,4B-560R-T5,green blue brown gold,gold red blue green,gold brown blue green,reading = file name,10/10,True
+B28,4B-5R1-T5-4,4B-5R1-T5,green brown gold gold,gold gold red green,gold gold brown green,reading = file name,10/10,True
+B11,4B-68K-T5-8,4B-68K-T5,blue grey orange gold,gold orange grey blue,gold red green blue,neither,0/10,False
+B25,4B-68K-T5-6,4B-68K-T5,blue grey orange gold,blue grey red gold,blue green orange gold,neither,0/10,False
+B27,4B-68K-T5-4,4B-68K-T5,blue grey orange gold,gold red grey blue,gold orange green blue,neither,0/10,False
+B35,4B-68K-T5-7,4B-68K-T5,blue grey orange gold,blue grey red gold,blue green orange gold,neither,0/10,False
+B36,4B-68K-T5-5,4B-68K-T5,blue grey orange gold,blue grey red gold,blue green orange gold,neither,0/10,False
+B37,4B-68K-T5-9,4B-68K-T5,blue grey orange gold,gold red grey blue,gold orange green blue,neither,0/10,False
+B42,4B-68K-T5-3,4B-68K-T5,blue grey orange gold,blue grey red gold,blue green orange gold,neither,0/10,False
+B48,4B-68K-T5-1,4B-68K-T5,blue grey orange gold,blue grey red gold,blue green orange gold,neither,0/10,False
+B51,4B-68K-T5-2,4B-68K-T5,blue grey orange gold,blue grey red gold,blue green orange gold,neither,0/10,False
+B64,4B-68K-T5-10,4B-68K-T5,blue grey orange gold,blue grey red gold,blue green orange gold,neither,0/10,False
+B17,5B-1M-T1-9,5B-1M-T1,brown black black yellow brown,brown black black gold brown,brown black black yellow brown,reading = file name,9/10,True
+B38,5B-1M-T1-4,5B-1M-T1,brown black black yellow brown,brown black black gold brown,violet black black yellow brown,reading ~ file name,9/10,True
+B41,5B-220R-T1-3,5B-220R-T1,red red black black brown,brown black black red red red,black black black violet violet,neither,9/10,True
+B34,5B-22K-T1-7,5B-22K-T1,red red black red brown,red red black red black,violet violet black violet brown,neither,9/10,True
+B08,5B-2M2-T1-2,5B-2M2-T1,red red black yellow brown,red red black yellow black,red red black yellow brown,reading = file name,10/10,True
+B04,5B-2R2-T1-4,5B-2R2-T1,red red black silver brown,black silver black red red,black silver black violet violet,neither,9/10,True
+B07,5B-300K-T1-1,5B-300K-T1,orange black black orange brown,orange black black brown brown,orange black black orange brown,reading = file name,10/10,True
+B61,5B-33K-T1-3,5B-33K-T1,orange orange black red brown,orange orange orange red brown,orange orange black violet brown,neither,8/10,True
+B71,5B-33K-T1-5,5B-33K-T1,orange orange black red brown,orange orange black red black,orange orange black violet brown,neither,8/10,True
+B10,5B-33R-T1-1,5B-33R-T1,orange orange black gold brown,black gold black orange orange,brown silver black orange red,neither,8/10,True
+B54,5B-33R-T1-7,5B-33R-T1,orange orange black gold brown,brown brown black orange orange,brown gold black orange red,reading ~ file name,8/10,True
+B65,5B-390K-T1-2,5B-390K-T1,orange white black orange brown,brown orange black silver orange,brown orange black white orange,reading = file name,10/10,True
+B02,5B-3K3-T1-3,5B-3K3-T1,orange orange black brown brown,orange orange black brown brown,orange orange x black brown brown,reading = file name,9/10,True
+B52,5B-3K3-T1-7,5B-3K3-T1,orange orange black brown brown,black brown black orange orange,brown violet black orange red,reading ~ file name,9/10,True
+B06,5B-3R3-T1-1,5B-3R3-T1,orange orange black silver brown,orange orange black silver black,orange orange black silver brown,reading = file name,10/10,True
+B44,5B-3R3-T1-10,5B-3R3-T1,orange orange black silver brown,black silver black orange orange,brown silver black orange orange,reading = file name,10/10,True
+B12,5B-47K-T1-2,5B-47K-T1,yellow violet black red brown,yellow violet black red black,yellow blue black red brown,neither,6/10,False
+B20,5B-47K-T1-9,5B-47K-T1,yellow violet black red brown,yellow violet violet brown brown,yellow blue black violet brown,neither,6/10,False
+B53,5B-47K-T1-7,5B-47K-T1,yellow violet black red brown,yellow violet black red black,yellow blue black violet brown,neither,6/10,False
+B70,5B-47K-T1-8,5B-47K-T1,yellow violet black red brown,yellow violet black red black,yellow blue black violet brown,neither,6/10,False
+B30,5B-4M7-T1-4,5B-4M7-T1,yellow violet black yellow brown,brown gold black violet gold,brown yellow black blue yellow,neither,9/10,True
+B26,5B-4R7-T1-9,5B-4R7-T1,yellow violet black silver brown,gold violet black silver brown,yellow blue black silver brown,neither,7/10,False
+B29,5B-4R7-T1-2,5B-4R7-T1,yellow violet black silver brown,brown silver black violet gold,brown silver black blue yellow,neither,7/10,False
+B63,5B-4R7-T1-4,5B-4R7-T1,yellow violet black silver brown,yellow blue black silver brown,yellow blue black silver brown,reading = label,7/10,False
+B69,5B-510R-T1-8,5B-510R-T1,green brown black black brown,green brown black black black,green brown black black brown,reading = file name,10/10,True
+B50,5B-680R-T1-2,5B-680R-T1,blue grey black black brown,blue grey black black brown,blue grey black x black brown,reading = file name,10/10,True
+B57,5B-680R-T1-5,5B-680R-T1,blue grey black black brown,brown brown black grey blue,brown black black grey blue,reading = file name,10/10,True
+B66,5B-68K-T1-1,5B-68K-T1,blue grey black red brown,brown red black green blue,brown violet black grey blue,neither,9/10,True
+B31,5B-9K1-T1-4,5B-9K1-T1,white brown black brown brown,silver brown black brown brown,white brown black brown brown,reading = file name,10/10,True

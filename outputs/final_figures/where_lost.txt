@@ -1,0 +1,17 @@
+S1/S2 where M2 loses the own val photos (M2 seeds 0-2; O3-O5 need no network):
+  bands found (IoU > 0.5)                      phone 142/144  Jetson 123/144
+  correct colour, found bands                  phone 114/142  Jetson 63/123
+  correct colour, true boxes                   phone 114/144  Jetson 65/144
+  M0b, true boxes                              phone 12/48  Jetson 9/48
+  M0b, refitted per camera                     phone 20/48  Jetson 16/48
+  correct band count                           phone 32/36  Jetson 13/36
+  exact value                                  phone 23/36  Jetson 2/36
+  predicted boxes, true colours                phone 32/36  Jetson 9/36
+  true boxes, predicted colours                phone 24/36  Jetson 1/36
+  true boxes and colours                       phone 12/12  Jetson 12/12
+  2700 K: correct band count                   phone 14/18  Jetson 3/18
+  2700 K: right colour, found                  phone 57/72  Jetson 29/57
+  2700 K: true colours                         phone 14/18  Jetson 1/18
+  5000 K: correct band count                   phone 18/18  Jetson 10/18
+  5000 K: right colour, found                  phone 57/70  Jetson 34/66
+  5000 K: true colours                         phone 18/18  Jetson 8/18

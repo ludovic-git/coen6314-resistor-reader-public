@@ -1,0 +1,26 @@
+Images with a value in their name: 1270 (other images: 15)
+  exact match                   1202  (94.6 %)
+  different colours               65  (5.1 %)
+  wrong number of bands            3  (0.2 %)
+
+Resistors (file name without the photo number): 127
+  photos per resistor: {10: 127}
+  resistors whose photos are in more than one Roboflow split: 114
+  resistors whose photos all match their value: 94
+
+Most frequent differences (expected -> labelled):
+    7  blue grey orange gold  ->  blue grey red gold
+    5  brown grey orange gold  ->  gold red grey brown
+    3  yellow violet orange gold  ->  yellow violet red gold
+    3  yellow violet black red brown  ->  yellow violet black red black
+    2  brown black brown gold  ->  brown green brown gold
+    2  red red orange gold  ->  red red red gold
+    2  red orange black gold  ->  gold black red red
+    2  red orange black gold  ->  red red black gold
+    2  yellow violet red gold  ->  bronze red violet yellow
+    2  blue grey orange gold  ->  gold red grey blue
+    2  brown black black yellow brown  ->  brown black black gold brown
+    1  brown black brown gold  ->  gold brown green red
+    1  brown green orange gold  ->  gold red green brown
+    1  brown grey yellow gold  ->  brown blue yellow gold
+    1  brown grey orange gold  ->  brown blue red gold

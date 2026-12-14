@@ -1,0 +1,25 @@
+id,resistor,true_colours,read_colours,bands_found,band_count_right,exact_sequence,exact_value,exact_value_free_reading
+R016_a_5000K_iphone,AI-R016,brown black orange gold,brown black orange brown,4,True,False,True,True
+R016_a_5000K_jetson,AI-R016,brown black orange gold,brown black black brown,4,True,False,False,False
+R016_b_5000K_iphone,AI-R016,brown black orange gold,brown black orange brown,4,True,False,True,True
+R016_b_5000K_jetson,AI-R016,brown black orange gold,brown black black brown,4,True,False,False,False
+R016_c_5000K_iphone,AI-R016,brown black orange gold,orange orange black brown,4,True,False,False,False
+R016_c_5000K_jetson,AI-R016,brown black orange gold,,2,False,False,False,False
+R038_a_5000K_iphone,AI-R038,brown black red gold,brown black brown brown,4,True,False,False,False
+R038_a_5000K_jetson,AI-R038,brown black red gold,brown black black black brown,5,False,False,False,False
+R038_b_5000K_iphone,AI-R038,brown black red gold,brown black brown brown,4,True,False,False,False
+R038_b_5000K_jetson,AI-R038,brown black red gold,brown brown brown,3,False,False,False,False
+R038_c_5000K_iphone,AI-R038,brown black red gold,brown black red brown,4,True,False,True,True
+R038_c_5000K_jetson,AI-R038,brown black red gold,brown black black brown,4,True,False,False,False
+R016_a_2700K_iphone,AI-R016,brown black orange gold,orange orange black brown,4,True,False,False,False
+R016_a_2700K_jetson,AI-R016,brown black orange gold,brown brown black gold gold,5,False,False,False,False
+R016_b_2700K_iphone,AI-R016,brown black orange gold,brown black orange gold,4,True,True,True,True
+R016_b_2700K_jetson,AI-R016,brown black orange gold,brown orange black black gold,5,False,False,False,False
+R016_c_2700K_iphone,AI-R016,brown black orange gold,orange orange black brown,4,True,False,False,False
+R016_c_2700K_jetson,AI-R016,brown black orange gold,brown black black black gold,5,False,False,False,False
+R038_a_2700K_iphone,AI-R038,brown black red gold,brown black orange brown,4,True,False,False,False
+R038_a_2700K_jetson,AI-R038,brown black red gold,brown black black orange gold,5,False,False,False,False
+R038_b_2700K_iphone,AI-R038,brown black red gold,brown black red brown,4,True,False,True,True
+R038_b_2700K_jetson,AI-R038,brown black red gold,gold gold brown,3,False,False,False,False
+R038_c_2700K_iphone,AI-R038,brown black red gold,brown black red black brown,5,False,False,False,False
+R038_c_2700K_jetson,AI-R038,brown black red gold,brown red brown brown brown,5,False,False,False,False

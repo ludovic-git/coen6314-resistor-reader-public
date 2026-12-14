@@ -1,0 +1,35 @@
+M1 probes on 190 val images (outputs/jetson_runs/m1_b8_seed0/weights/best.pt)
+
+1. Robustness: exact value on modified copies (each condition alone)
+   original                     177 / 190 ( 93.2 %)   right number of bands 184
+   darker (x0.6)                176 / 190 ( 92.6 %)   right number of bands 182
+   brighter (x1.4)              175 / 190 ( 92.1 %)   right number of bands 183
+   blurred (radius 2 px)        171 / 190 ( 90.0 %)   right number of bands 178
+   darker and blurred           172 / 190 ( 90.5 %)   right number of bands 179
+   shifted 40 px                177 / 190 ( 93.2 %)   right number of bands 184
+   rotated 30 deg               175 / 190 ( 92.1 %)   right number of bands 183
+   warmer light (red x1.15)     177 / 190 ( 93.2 %)   right number of bands 184
+   colder light (blue x1.15)    178 / 190 ( 93.7 %)   right number of bands 184
+
+2-3. Occlusion and body-colour shortcut (true band boxes used as masks)
+   original                   exact value 177 / 190; tolerance band right 184 / 190 (97 %); other bands right 631 / 660 (96 %); bands found 848
+   bands only (body hidden)   exact value 151 / 190; tolerance band right 173 / 190 (91 %); other bands right 578 / 660 (88 %); bands found 837
+   bands hidden               exact value   0 / 190; tolerance band right 1 / 190 (1 %); other bands right 1 / 660 (0 %); bands found 152
+
+4. Confidence = score of the weakest band kept in the image
+   right readings: median 0.84 (177 images)
+   wrong readings: median 0.82 (13 images)
+   wrong readings, most confident first:
+     j0315 weakest band 0.88  true: brown green black red brown        read: brown red black green brown
+     j0107 weakest band 0.87  true: brown green black red brown        read: brown red black green brown
+     j0333 weakest band 0.87  true: brown green black red brown        read: brown red black green brown
+     j1113 weakest band 0.86  true: orange white black gold            read: gold black orange
+     j0642 weakest band 0.84  true: orange white black gold            read: gold black orange
+     j0198 weakest band 0.83  true: orange white black gold            read: gold black orange
+     j1193 weakest band 0.82  true: orange white black gold            read: gold black orange
+     j0421 weakest band 0.73  true: red yellow black brown brown       read: red yellow black black brown
+     j1215 weakest band 0.71  true: brown green black brown brown      read: brown green black black brown
+     j0638 weakest band 0.44  true: brown green black red brown        read: brown red black green brown
+     j0733 weakest band 0.44  true: green brown black silver brown     read: green brown black gold brown
+     j0135 weakest band 0.29  true: orange white yellow gold           read: yellow white white yellow gold
+     j0990 weakest band 0.21  true: orange white yellow gold           read: yellow white white yellow gold

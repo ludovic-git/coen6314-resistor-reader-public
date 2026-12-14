@@ -1,0 +1,1271 @@
+split,source_name,resistor,expected,labelled,status
+train,4B-100K-T5-10,4B-100K-T5,brown black yellow gold,gold yellow black brown,exact match
+train,4B-100K-T5-1,4B-100K-T5,brown black yellow gold,gold yellow black brown,exact match
+train,4B-100K-T5-2,4B-100K-T5,brown black yellow gold,brown black yellow gold,exact match
+train,4B-100K-T5-3,4B-100K-T5,brown black yellow gold,brown black yellow gold,exact match
+train,4B-100K-T5-4,4B-100K-T5,brown black yellow gold,gold yellow black brown,exact match
+train,4B-100K-T5-5,4B-100K-T5,brown black yellow gold,brown black yellow gold,exact match
+train,4B-100K-T5-6,4B-100K-T5,brown black yellow gold,gold yellow black brown,exact match
+train,4B-100K-T5-7,4B-100K-T5,brown black yellow gold,gold yellow black brown,exact match
+train,4B-100K-T5-8,4B-100K-T5,brown black yellow gold,brown black yellow gold,exact match
+train,4B-100K-T5-9,4B-100K-T5,brown black yellow gold,gold yellow black brown,exact match
+train,4B-100R-T5-10,4B-100R-T5,brown black brown gold,brown black brown gold,exact match
+train,4B-100R-T5-1,4B-100R-T5,brown black brown gold,brown green brown gold,different colours
+train,4B-100R-T5-3,4B-100R-T5,brown black brown gold,brown green brown gold,different colours
+train,4B-100R-T5-4,4B-100R-T5,brown black brown gold,gold brown black brown,exact match
+train,4B-100R-T5-6,4B-100R-T5,brown black brown gold,gold brown green red,different colours
+train,4B-100R-T5-7,4B-100R-T5,brown black brown gold,brown black brown gold,exact match
+train,4B-100R-T5-8,4B-100R-T5,brown black brown gold,brown black brown gold,exact match
+train,4B-100R-T5-9,4B-100R-T5,brown black brown gold,brown black brown gold,exact match
+train,4B-10R-T5-10,4B-10R-T5,brown black black gold,gold black black brown,exact match
+train,4B-10R-T5-1,4B-10R-T5,brown black black gold,gold black black brown,exact match
+train,4B-10R-T5-2,4B-10R-T5,brown black black gold,brown black black gold,exact match
+train,4B-10R-T5-4,4B-10R-T5,brown black black gold,brown black black gold,exact match
+train,4B-10R-T5-5,4B-10R-T5,brown black black gold,brown black black gold,exact match
+train,4B-10R-T5-6,4B-10R-T5,brown black black gold,gold black black brown,exact match
+train,4B-10R-T5-7,4B-10R-T5,brown black black gold,brown black black gold,exact match
+train,4B-10R-T5-8,4B-10R-T5,brown black black gold,brown black black gold,exact match
+train,4B-10R-T5-9,4B-10R-T5,brown black black gold,gold black black brown,exact match
+train,4B-120K-T5-10,4B-120K-T5,brown red yellow gold,gold yellow red brown,exact match
+train,4B-120K-T5-1,4B-120K-T5,brown red yellow gold,gold yellow red brown,exact match
+train,4B-120K-T5-2,4B-120K-T5,brown red yellow gold,gold yellow red brown,exact match
+train,4B-120K-T5-3,4B-120K-T5,brown red yellow gold,gold yellow red brown,exact match
+train,4B-120K-T5-4,4B-120K-T5,brown red yellow gold,brown red yellow gold,exact match
+train,4B-120K-T5-5,4B-120K-T5,brown red yellow gold,brown red yellow gold,exact match
+train,4B-120K-T5-6,4B-120K-T5,brown red yellow gold,gold yellow red brown,exact match
+train,4B-120K-T5-7,4B-120K-T5,brown red yellow gold,gold yellow red brown,exact match
+train,4B-120K-T5-8,4B-120K-T5,brown red yellow gold,gold yellow red brown,exact match
+train,4B-120K-T5-9,4B-120K-T5,brown red yellow gold,brown red yellow gold,exact match
+train,4B-12K-T5-10,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+train,4B-12K-T5-1,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+train,4B-12K-T5-2,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+train,4B-12K-T5-3,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+train,4B-12K-T5-4,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+train,4B-12K-T5-5,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+train,4B-12K-T5-6,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+train,4B-12K-T5-8,4B-12K-T5,brown red orange gold,brown red orange gold,exact match
+train,4B-12K-T5-9,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+train,4B-12R-T5-10,4B-12R-T5,brown red black gold,gold black red brown,exact match
+train,4B-12R-T5-2,4B-12R-T5,brown red black gold,gold black red brown,exact match
+train,4B-12R-T5-3,4B-12R-T5,brown red black gold,gold black red brown,exact match
+train,4B-12R-T5-4,4B-12R-T5,brown red black gold,gold black red brown,exact match
+train,4B-12R-T5-5,4B-12R-T5,brown red black gold,gold black red brown,exact match
+train,4B-12R-T5-6,4B-12R-T5,brown red black gold,gold black red brown,exact match
+train,4B-12R-T5-7,4B-12R-T5,brown red black gold,gold black red brown,exact match
+train,4B-12R-T5-8,4B-12R-T5,brown red black gold,gold black red brown,exact match
+train,4B-12R-T5-9,4B-12R-T5,brown red black gold,brown red black gold,exact match
+train,4B-150R-T5-2,4B-150R-T5,brown green brown gold,gold brown green brown,exact match
+train,4B-150R-T5-3,4B-150R-T5,brown green brown gold,gold brown green brown,exact match
+train,4B-150R-T5-4,4B-150R-T5,brown green brown gold,brown green brown gold,exact match
+train,4B-150R-T5-6,4B-150R-T5,brown green brown gold,brown green brown gold,exact match
+train,4B-150R-T5-7,4B-150R-T5,brown green brown gold,gold brown green brown,exact match
+train,4B-150R-T5-8,4B-150R-T5,brown green brown gold,gold brown green brown,exact match
+train,4B-150R-T5-9,4B-150R-T5,brown green brown gold,gold brown green brown,exact match
+train,4B-15K-T5-10,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+train,4B-15K-T5-1,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+train,4B-15K-T5-2,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+train,4B-15K-T5-3,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+train,4B-15K-T5-4,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+train,4B-15K-T5-5,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+train,4B-15K-T5-6,4B-15K-T5,brown green orange gold,gold red green brown,different colours
+train,4B-15K-T5-7,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+train,4B-15K-T5-8,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+train,4B-180K-T5-10,4B-180K-T5,brown grey yellow gold,brown grey yellow gold,exact match
+train,4B-180K-T5-1,4B-180K-T5,brown grey yellow gold,brown grey yellow gold,exact match
+train,4B-180K-T5-3,4B-180K-T5,brown grey yellow gold,brown grey yellow gold,exact match
+train,4B-180K-T5-4,4B-180K-T5,brown grey yellow gold,brown blue yellow gold,different colours
+train,4B-180K-T5-5,4B-180K-T5,brown grey yellow gold,brown grey yellow gold,exact match
+train,4B-180K-T5-6,4B-180K-T5,brown grey yellow gold,brown grey yellow gold,exact match
+train,4B-180K-T5-7,4B-180K-T5,brown grey yellow gold,brown grey yellow gold,exact match
+train,4B-180K-T5-8,4B-180K-T5,brown grey yellow gold,gold yellow grey brown,exact match
+train,4B-180K-T5-9,4B-180K-T5,brown grey yellow gold,brown grey yellow gold,exact match
+train,4B-180R-T5-10,4B-180R-T5,brown grey brown gold,brown grey brown gold,exact match
+train,4B-180R-T5-1,4B-180R-T5,brown grey brown gold,brown grey brown gold,exact match
+train,4B-180R-T5-2,4B-180R-T5,brown grey brown gold,brown grey brown gold,exact match
+train,4B-180R-T5-3,4B-180R-T5,brown grey brown gold,brown grey brown gold,exact match
+train,4B-180R-T5-4,4B-180R-T5,brown grey brown gold,gold brown grey brown,exact match
+train,4B-180R-T5-5,4B-180R-T5,brown grey brown gold,brown grey brown gold,exact match
+train,4B-180R-T5-6,4B-180R-T5,brown grey brown gold,gold brown grey brown,exact match
+train,4B-180R-T5-7,4B-180R-T5,brown grey brown gold,gold brown grey brown,exact match
+train,4B-180R-T5-8,4B-180R-T5,brown grey brown gold,brown grey brown gold,exact match
+train,4B-180R-T5-9,4B-180R-T5,brown grey brown gold,gold brown grey brown,exact match
+train,4B-18K-T5-10,4B-18K-T5,brown grey orange gold,gold red grey brown,different colours
+train,4B-18K-T5-1,4B-18K-T5,brown grey orange gold,gold red grey brown,different colours
+train,4B-18K-T5-2,4B-18K-T5,brown grey orange gold,gold red grey brown,different colours
+train,4B-18K-T5-3,4B-18K-T5,brown grey orange gold,brown blue red gold,different colours
+train,4B-18K-T5-4,4B-18K-T5,brown grey orange gold,brown grey red gold,different colours
+train,4B-18K-T5-5,4B-18K-T5,brown grey orange gold,gold red grey brown,different colours
+train,4B-18K-T5-6,4B-18K-T5,brown grey orange gold,gold orange grey brown,exact match
+train,4B-18K-T5-7,4B-18K-T5,brown grey orange gold,gold orange grey brown,exact match
+train,4B-18K-T5-8,4B-18K-T5,brown grey orange gold,brown grey orange gold,exact match
+train,4B-18R-T5-10,4B-18R-T5,brown grey black gold,brown grey black gold,exact match
+train,4B-18R-T5-2,4B-18R-T5,brown grey black gold,brown grey black gold,exact match
+train,4B-18R-T5-3,4B-18R-T5,brown grey black gold,gold black grey brown,exact match
+train,4B-18R-T5-4,4B-18R-T5,brown grey black gold,brown grey black gold,exact match
+train,4B-18R-T5-5,4B-18R-T5,brown grey black gold,gold black grey brown,exact match
+train,4B-18R-T5-6,4B-18R-T5,brown grey black gold,gold black grey brown,exact match
+train,4B-18R-T5-7,4B-18R-T5,brown grey black gold,gold black grey brown,exact match
+train,4B-18R-T5-8,4B-18R-T5,brown grey black gold,gold black grey brown,exact match
+train,4B-18R-T5-9,4B-18R-T5,brown grey black gold,gold black grey brown,exact match
+train,4B-1K-T5-10,4B-1K-T5,brown black red gold,brown black red gold,exact match
+train,4B-1K-T5-1,4B-1K-T5,brown black red gold,brown black red gold,exact match
+train,4B-1K-T5-2,4B-1K-T5,brown black red gold,brown black red gold,exact match
+train,4B-1K-T5-3,4B-1K-T5,brown black red gold,brown black red gold,exact match
+train,4B-1K-T5-4,4B-1K-T5,brown black red gold,brown black red gold,exact match
+train,4B-1K-T5-5,4B-1K-T5,brown black red gold,brown black red gold,exact match
+train,4B-1K-T5-7,4B-1K-T5,brown black red gold,gold red black brown,exact match
+train,4B-1K-T5-8,4B-1K-T5,brown black red gold,brown black red gold,exact match
+train,4B-1K-T5-9,4B-1K-T5,brown black red gold,brown black red gold,exact match
+train,4B-1K2-T5-10,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+train,4B-1K2-T5-1,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+train,4B-1K2-T5-2,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+train,4B-1K2-T5-3,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+train,4B-1K2-T5-4,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+train,4B-1K2-T5-5,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+train,4B-1K2-T5-7,4B-1K2-T5,brown red red gold,brown red red gold,exact match
+train,4B-1K2-T5-8,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+train,4B-1K2-T5-9,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+train,4B-1K5-T5-10,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+train,4B-1K5-T5-1,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+train,4B-1K5-T5-2,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+train,4B-1K5-T5-3,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+train,4B-1K5-T5-4,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+train,4B-1K5-T5-5,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+train,4B-1K5-T5-6,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+train,4B-1K5-T5-7,4B-1K5-T5,brown green red gold,brown green red gold,exact match
+train,4B-1K5-T5-9,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+train,4B-1K8-T5-10,4B-1K8-T5,brown grey red gold,brown grey red gold,exact match
+train,4B-1K8-T5-3,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+train,4B-1K8-T5-4,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+train,4B-1K8-T5-6,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+train,4B-1K8-T5-7,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+train,4B-1K8-T5-8,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+train,4B-1K8-T5-9,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+train,4B-1M-T5-10,4B-1M-T5,brown black green gold,gold green black brown,exact match
+train,4B-1M-T5-1,4B-1M-T5,brown black green gold,gold green black brown,exact match
+train,4B-1M-T5-2,4B-1M-T5,brown black green gold,brown black green gold,exact match
+train,4B-1M-T5-3,4B-1M-T5,brown black green gold,brown black green gold,exact match
+train,4B-1M-T5-4,4B-1M-T5,brown black green gold,brown black green gold,exact match
+train,4B-1M-T5-5,4B-1M-T5,brown black green gold,brown black green gold,exact match
+train,4B-1M-T5-6,4B-1M-T5,brown black green gold,gold green black brown,exact match
+train,4B-1M-T5-7,4B-1M-T5,brown black green gold,brown black green gold,exact match
+train,4B-1M-T5-8,4B-1M-T5,brown black green gold,brown black green gold,exact match
+train,4B-1M-T5-9,4B-1M-T5,brown black green gold,gold green black brown,exact match
+train,4B-1R-T5-10,4B-1R-T5,brown black gold gold,brown black gold gold,exact match
+train,4B-1R-T5-1,4B-1R-T5,brown black gold gold,gold gold black brown,exact match
+train,4B-1R-T5-3,4B-1R-T5,brown black gold gold,gold gold black brown,exact match
+train,4B-1R-T5-4,4B-1R-T5,brown black gold gold,gold gold black brown,exact match
+train,4B-1R-T5-5,4B-1R-T5,brown black gold gold,gold gold black brown,exact match
+train,4B-1R-T5-6,4B-1R-T5,brown black gold gold,brown black gold gold,exact match
+train,4B-1R-T5-7,4B-1R-T5,brown black gold gold,gold gold black brown,exact match
+train,4B-1R-T5-8,4B-1R-T5,brown black gold gold,gold gold black brown,exact match
+train,4B-1R-T5-9,4B-1R-T5,brown black gold gold,gold gold black brown,exact match
+train,4B-1R2-T5-10,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R2-T5-1,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R2-T5-2,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R2-T5-3,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R2-T5-4,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R2-T5-5,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R2-T5-6,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R2-T5-7,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R2-T5-9,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+train,4B-1R5-T5-10,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R5-T5-1,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R5-T5-2,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R5-T5-3,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R5-T5-4,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R5-T5-5,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R5-T5-6,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R5-T5-7,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R5-T5-9,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+train,4B-1R8-T5-10,4B-1R8-T5,brown grey gold gold,gold gold grey brown,exact match
+train,4B-1R8-T5-1,4B-1R8-T5,brown grey gold gold,gold gold grey brown,exact match
+train,4B-1R8-T5-2,4B-1R8-T5,brown grey gold gold,gold gold grey brown,exact match
+train,4B-1R8-T5-3,4B-1R8-T5,brown grey gold gold,gold gold grey brown,exact match
+train,4B-1R8-T5-5,4B-1R8-T5,brown grey gold gold,gold gold grey brown,exact match
+train,4B-1R8-T5-7,4B-1R8-T5,brown grey gold gold,brown grey gold gold,exact match
+train,4B-1R8-T5-8,4B-1R8-T5,brown grey gold gold,brown grey gold gold,exact match
+train,4B-1R8-T5-9,4B-1R8-T5,brown grey gold gold,gold gold grey brown,exact match
+train,4B-220K-T5-10,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+train,4B-220K-T5-1,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+train,4B-220K-T5-2,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+train,4B-220K-T5-3,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+train,4B-220K-T5-6,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+train,4B-220K-T5-7,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+train,4B-220K-T5-8,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+train,4B-220K-T5-9,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+train,4B-220R-T5-10,4B-220R-T5,red red brown gold,gold brown red red,exact match
+train,4B-220R-T5-1,4B-220R-T5,red red brown gold,red red brown gold,exact match
+train,4B-220R-T5-2,4B-220R-T5,red red brown gold,red red brown gold,exact match
+train,4B-220R-T5-3,4B-220R-T5,red red brown gold,red red brown gold,exact match
+train,4B-220R-T5-6,4B-220R-T5,red red brown gold,red red brown gold,exact match
+train,4B-220R-T5-7,4B-220R-T5,red red brown gold,red red brown gold,exact match
+train,4B-220R-T5-8,4B-220R-T5,red red brown gold,red red brown gold,exact match
+train,4B-220R-T5-9,4B-220R-T5,red red brown gold,gold brown red red,exact match
+train,4B-22K-T5-10,4B-22K-T5,red red orange gold,gold orange red red,exact match
+train,4B-22K-T5-1,4B-22K-T5,red red orange gold,gold orange red red,exact match
+train,4B-22K-T5-2,4B-22K-T5,red red orange gold,red red red gold,different colours
+train,4B-22K-T5-3,4B-22K-T5,red red orange gold,red red orange gold,exact match
+train,4B-22K-T5-4,4B-22K-T5,red red orange gold,red red orange gold,exact match
+train,4B-22K-T5-5,4B-22K-T5,red red orange gold,red red orange gold,exact match
+train,4B-22K-T5-6,4B-22K-T5,red red orange gold,red red orange gold,exact match
+train,4B-22K-T5-7,4B-22K-T5,red red orange gold,red red orange gold,exact match
+train,4B-22K-T5-8,4B-22K-T5,red red orange gold,red red orange gold,exact match
+train,4B-22K-T5-9,4B-22K-T5,red red orange gold,red red red gold,different colours
+train,4B-22R-T5-10,4B-22R-T5,red red black gold,gold black red red,exact match
+train,4B-22R-T5-1,4B-22R-T5,red red black gold,gold black red red,exact match
+train,4B-22R-T5-2,4B-22R-T5,red red black gold,red red black gold,exact match
+train,4B-22R-T5-3,4B-22R-T5,red red black gold,gold black red red,exact match
+train,4B-22R-T5-4,4B-22R-T5,red red black gold,red red black gold,exact match
+train,4B-22R-T5-5,4B-22R-T5,red red black gold,gold black red red,exact match
+train,4B-22R-T5-6,4B-22R-T5,red red black gold,gold black red red,exact match
+train,4B-22R-T5-7,4B-22R-T5,red red black gold,red red black gold,exact match
+train,4B-22R-T5-8,4B-22R-T5,red red black gold,gold black red red,exact match
+train,4B-22R-T5-9,4B-22R-T5,red red black gold,red red black gold,exact match
+train,4B-23R-T5-10,4B-23R-T5,red orange black gold,gold black red red,different colours
+train,4B-23R-T5-1,4B-23R-T5,red orange black gold,red red black gold,different colours
+train,4B-23R-T5-2,4B-23R-T5,red orange black gold,gold black red red,different colours
+train,4B-23R-T5-3,4B-23R-T5,red orange black gold,red orange black gold,exact match
+train,4B-23R-T5-4,4B-23R-T5,red orange black gold,red red black gold,different colours
+train,4B-23R-T5-5,4B-23R-T5,red orange black gold,red orange black gold,exact match
+train,4B-23R-T5-6,4B-23R-T5,red orange black gold,red orange black gold,exact match
+train,4B-23R-T5-7,4B-23R-T5,red orange black gold,red orange black gold,exact match
+train,4B-23R-T5-8,4B-23R-T5,red orange black gold,red orange black gold,exact match
+train,4B-23R-T5-9,4B-23R-T5,red orange black gold,gold black orange red,exact match
+train,4B-270K-T5-10,4B-270K-T5,red violet yellow gold,gold yellow violet red,exact match
+train,4B-270K-T5-1,4B-270K-T5,red violet yellow gold,gold yellow violet red,exact match
+train,4B-270K-T5-2,4B-270K-T5,red violet yellow gold,red violet yellow gold,exact match
+train,4B-270K-T5-3,4B-270K-T5,red violet yellow gold,red violet yellow gold,exact match
+train,4B-270K-T5-4,4B-270K-T5,red violet yellow gold,red violet yellow gold,exact match
+train,4B-270K-T5-5,4B-270K-T5,red violet yellow gold,gold yellow violet red,exact match
+train,4B-270K-T5-6,4B-270K-T5,red violet yellow gold,gold yellow violet red,exact match
+train,4B-270K-T5-7,4B-270K-T5,red violet yellow gold,gold yellow violet red,exact match
+train,4B-270K-T5-8,4B-270K-T5,red violet yellow gold,red violet yellow gold,exact match
+train,4B-270K-T5-9,4B-270K-T5,red violet yellow gold,gold yellow violet red,exact match
+train,4B-270R-T5-10,4B-270R-T5,red violet brown gold,red violet brown gold,exact match
+train,4B-270R-T5-1,4B-270R-T5,red violet brown gold,gold brown violet red,exact match
+train,4B-270R-T5-2,4B-270R-T5,red violet brown gold,gold brown violet red,exact match
+train,4B-270R-T5-3,4B-270R-T5,red violet brown gold,red violet brown gold,exact match
+train,4B-270R-T5-4,4B-270R-T5,red violet brown gold,gold brown violet red,exact match
+train,4B-270R-T5-5,4B-270R-T5,red violet brown gold,gold brown violet red,exact match
+train,4B-270R-T5-6,4B-270R-T5,red violet brown gold,gold brown violet red,exact match
+train,4B-270R-T5-7,4B-270R-T5,red violet brown gold,gold brown violet red,exact match
+train,4B-270R-T5-8,4B-270R-T5,red violet brown gold,gold brown violet red,exact match
+train,4B-270R-T5-9,4B-270R-T5,red violet brown gold,gold brown violet red,exact match
+train,4B-27K-T5-10,4B-27K-T5,red violet orange gold,gold orange violet red,exact match
+train,4B-27K-T5-1,4B-27K-T5,red violet orange gold,gold orange violet red,exact match
+train,4B-27K-T5-2,4B-27K-T5,red violet orange gold,gold orange violet red,exact match
+train,4B-27K-T5-3,4B-27K-T5,red violet orange gold,gold orange violet red,exact match
+train,4B-27K-T5-4,4B-27K-T5,red violet orange gold,gold orange violet red,exact match
+train,4B-27K-T5-5,4B-27K-T5,red violet orange gold,red violet orange gold,exact match
+train,4B-27K-T5-6,4B-27K-T5,red violet orange gold,gold orange violet red,exact match
+train,4B-27K-T5-7,4B-27K-T5,red violet orange gold,red violet orange gold,exact match
+train,4B-27K-T5-8,4B-27K-T5,red violet orange gold,gold orange violet red,exact match
+train,4B-27K-T5-9,4B-27K-T5,red violet orange gold,gold orange violet red,exact match
+train,4B-27R-T5-2,4B-27R-T5,red violet black gold,gold black violet red,exact match
+train,4B-27R-T5-4,4B-27R-T5,red violet black gold,red violet black gold,exact match
+train,4B-27R-T5-5,4B-27R-T5,red violet black gold,red violet black gold,exact match
+train,4B-27R-T5-6,4B-27R-T5,red violet black gold,gold black violet red,exact match
+train,4B-27R-T5-7,4B-27R-T5,red violet black gold,red violet black gold,exact match
+train,4B-27R-T5-9,4B-27R-T5,red violet black gold,red violet black gold,exact match
+train,4B-2K2-T5-10,4B-2K2-T5,red red red gold,red red red gold,exact match
+train,4B-2K2-T5-1,4B-2K2-T5,red red red gold,red red red gold,exact match
+train,4B-2K2-T5-2,4B-2K2-T5,red red red gold,red red red gold,exact match
+train,4B-2K2-T5-3,4B-2K2-T5,red red red gold,gold red red red,exact match
+train,4B-2K2-T5-5,4B-2K2-T5,red red red gold,red red red gold,exact match
+train,4B-2K2-T5-6,4B-2K2-T5,red red red gold,red red red gold,exact match
+train,4B-2K2-T5-7,4B-2K2-T5,red red red gold,red red red gold,exact match
+train,4B-2K2-T5-8,4B-2K2-T5,red red red gold,red red red gold,exact match
+train,4B-2K2-T5-9,4B-2K2-T5,red red red gold,red red red gold,exact match
+train,4B-2K7-T5-1,4B-2K7-T5,red violet red gold,gold red violet red,exact match
+train,4B-2K7-T5-4,4B-2K7-T5,red violet red gold,gold red violet red,exact match
+train,4B-2K7-T5-6,4B-2K7-T5,red violet red gold,red violet red gold,exact match
+train,4B-2K7-T5-7,4B-2K7-T5,red violet red gold,red violet red gold,exact match
+train,4B-2K7-T5-8,4B-2K7-T5,red violet red gold,gold red violet red,exact match
+train,4B-2K7-T5-9,4B-2K7-T5,red violet red gold,gold red violet red,exact match
+train,4B-2M2-T5-1,4B-2M2-T5,red red green gold,gold green red red,exact match
+train,4B-2M2-T5-4,4B-2M2-T5,red red green gold,red red green gold,exact match
+train,4B-2M2-T5-5,4B-2M2-T5,red red green gold,red red green gold,exact match
+train,4B-2M2-T5-9,4B-2M2-T5,red red green gold,red red green gold,exact match
+train,4B-2R2-T5-4,4B-2R2-T5,red red gold gold,gold gold red red,exact match
+train,4B-2R2-T5-6,4B-2R2-T5,red red gold gold,gold gold red red,exact match
+train,4B-2R2-T5-7,4B-2R2-T5,red red gold gold,gold gold red red,exact match
+train,4B-2R2-T5-8,4B-2R2-T5,red red gold gold,red red gold gold,exact match
+train,4B-2R7-T5-10,4B-2R7-T5,red violet gold gold,red violet gold gold,exact match
+train,4B-2R7-T5-1,4B-2R7-T5,red violet gold gold,gold gold violet red,exact match
+train,4B-2R7-T5-2,4B-2R7-T5,red violet gold gold,red violet gold gold,exact match
+train,4B-2R7-T5-3,4B-2R7-T5,red violet gold gold,gold gold violet red,exact match
+train,4B-2R7-T5-4,4B-2R7-T5,red violet gold gold,red violet gold gold,exact match
+train,4B-2R7-T5-6,4B-2R7-T5,red violet gold gold,red violet gold gold,exact match
+train,4B-2R7-T5-8,4B-2R7-T5,red violet gold gold,red violet gold gold,exact match
+train,4B-2R7-T5-9,4B-2R7-T5,red violet gold gold,gold gold violet red,exact match
+train,4B-330K-T5-10,4B-330K-T5,orange orange yellow gold,gold yellow orange orange,exact match
+train,4B-330K-T5-2,4B-330K-T5,orange orange yellow gold,gold yellow orange orange,exact match
+train,4B-330K-T5-3,4B-330K-T5,orange orange yellow gold,orange orange yellow gold,exact match
+train,4B-330K-T5-4,4B-330K-T5,orange orange yellow gold,orange orange yellow gold,exact match
+train,4B-330K-T5-5,4B-330K-T5,orange orange yellow gold,gold yellow orange orange,exact match
+train,4B-330K-T5-6,4B-330K-T5,orange orange yellow gold,gold yellow orange orange,exact match
+train,4B-330K-T5-7,4B-330K-T5,orange orange yellow gold,gold yellow orange orange,exact match
+train,4B-330K-T5-9,4B-330K-T5,orange orange yellow gold,gold yellow orange orange,exact match
+train,4B-330R-T5-3,4B-330R-T5,orange orange brown gold,orange orange brown gold,exact match
+train,4B-330R-T5-4,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+train,4B-330R-T5-6,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+train,4B-330R-T5-8,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+train,4B-33K-T5-10,4B-33K-T5,orange orange orange gold,orange orange orange gold,exact match
+train,4B-33K-T5-1,4B-33K-T5,orange orange orange gold,gold orange orange orange,exact match
+train,4B-33K-T5-2,4B-33K-T5,orange orange orange gold,gold orange orange orange,exact match
+train,4B-33K-T5-3,4B-33K-T5,orange orange orange gold,orange orange orange gold,exact match
+train,4B-33K-T5-5,4B-33K-T5,orange orange orange gold,gold orange orange orange,exact match
+train,4B-33K-T5-6,4B-33K-T5,orange orange orange gold,orange orange orange gold,exact match
+train,4B-33K-T5-8,4B-33K-T5,orange orange orange gold,gold orange orange orange,exact match
+train,4B-33R-T5-10,4B-33R-T5,orange orange black gold,orange orange black gold,exact match
+train,4B-33R-T5-1,4B-33R-T5,orange orange black gold,gold black orange orange,exact match
+train,4B-33R-T5-3,4B-33R-T5,orange orange black gold,orange orange black gold,exact match
+train,4B-33R-T5-4,4B-33R-T5,orange orange black gold,orange orange black gold,exact match
+train,4B-33R-T5-5,4B-33R-T5,orange orange black gold,orange orange black gold,exact match
+train,4B-33R-T5-6,4B-33R-T5,orange orange black gold,gold black orange orange,exact match
+train,4B-33R-T5-7,4B-33R-T5,orange orange black gold,gold black orange orange,exact match
+train,4B-33R-T5-8,4B-33R-T5,orange orange black gold,gold black orange orange,exact match
+train,4B-390K-T5-10,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+train,4B-390K-T5-1,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+train,4B-390K-T5-3,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+train,4B-390K-T5-4,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+train,4B-390K-T5-5,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+train,4B-390K-T5-8,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+train,4B-390K-T5-9,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+train,4B-390R-T5-4,4B-390R-T5,orange white brown gold,orange white brown gold,exact match
+train,4B-390R-T5-6,4B-390R-T5,orange white brown gold,gold brown white orange,exact match
+train,4B-390R-T5-7,4B-390R-T5,orange white brown gold,orange white brown gold,exact match
+train,4B-390R-T5-8,4B-390R-T5,orange white brown gold,gold brown white orange,exact match
+train,4B-39R-T5-1,4B-39R-T5,orange white black gold,orange white black gold,exact match
+train,4B-39R-T5-2,4B-39R-T5,orange white black gold,gold black white orange,exact match
+train,4B-39R-T5-3,4B-39R-T5,orange white black gold,orange white black gold,exact match
+train,4B-39R-T5-4,4B-39R-T5,orange white black gold,gold black white orange,exact match
+train,4B-39R-T5-6,4B-39R-T5,orange white black gold,orange white black gold,exact match
+train,4B-39R-T5-8,4B-39R-T5,orange white black gold,orange white black gold,exact match
+train,4B-39R-T5-9,4B-39R-T5,orange white black gold,gold black white orange,exact match
+train,4B-3K3-T5-10,4B-3K3-T5,orange orange red gold,red red red gold,different colours
+train,4B-3K3-T5-1,4B-3K3-T5,orange orange red gold,gold red orange orange,exact match
+train,4B-3K3-T5-2,4B-3K3-T5,orange orange red gold,gold red red orange,different colours
+train,4B-3K3-T5-5,4B-3K3-T5,orange orange red gold,gold red orange orange,exact match
+train,4B-3K3-T5-6,4B-3K3-T5,orange orange red gold,gold red orange orange,exact match
+train,4B-3K3-T5-7,4B-3K3-T5,orange orange red gold,gold red orange orange,exact match
+train,4B-3K3-T5-9,4B-3K3-T5,orange orange red gold,gold red orange orange,exact match
+train,4B-3K9-T5-10,4B-3K9-T5,orange white red gold,gold red white orange,exact match
+train,4B-3K9-T5-1,4B-3K9-T5,orange white red gold,gold red white orange,exact match
+train,4B-3K9-T5-3,4B-3K9-T5,orange white red gold,gold red white orange,exact match
+train,4B-3K9-T5-4,4B-3K9-T5,orange white red gold,gold red white orange,exact match
+train,4B-3K9-T5-5,4B-3K9-T5,orange white red gold,gold red white orange,exact match
+train,4B-3K9-T5-8,4B-3K9-T5,orange white red gold,orange white red gold,exact match
+train,4B-3K9-T5-9,4B-3K9-T5,orange white red gold,gold red white orange,exact match
+train,4B-3R3-T5-2,4B-3R3-T5,orange orange gold gold,gold gold orange orange,exact match
+train,4B-3R3-T5-3,4B-3R3-T5,orange orange gold gold,orange orange gold gold,exact match
+train,4B-3R3-T5-4,4B-3R3-T5,orange orange gold gold,gold gold orange orange,exact match
+train,4B-3R3-T5-5,4B-3R3-T5,orange orange gold gold,gold gold orange orange,exact match
+train,4B-3R3-T5-7,4B-3R3-T5,orange orange gold gold,gold gold orange orange,exact match
+train,4B-3R3-T5-9,4B-3R3-T5,orange orange gold gold,gold gold orange orange,exact match
+train,4B-3R9-T5-10,4B-3R9-T5,orange white gold gold,orange white gold gold,exact match
+train,4B-3R9-T5-1,4B-3R9-T5,orange white gold gold,orange white gold gold,exact match
+train,4B-3R9-T5-2,4B-3R9-T5,orange white gold gold,gold gold white orange,exact match
+train,4B-3R9-T5-3,4B-3R9-T5,orange white gold gold,orange white gold gold,exact match
+train,4B-3R9-T5-4,4B-3R9-T5,orange white gold gold,orange white gold gold,exact match
+train,4B-3R9-T5-5,4B-3R9-T5,orange white gold gold,gold gold white orange,exact match
+train,4B-3R9-T5-7,4B-3R9-T5,orange white gold gold,gold gold white red,different colours
+train,4B-3R9-T5-8,4B-3R9-T5,orange white gold gold,gold gold white orange,exact match
+train,4B-470K-T5-1,4B-470K-T5,yellow violet yellow gold,gold yellow violet yellow,exact match
+train,4B-470K-T5-2,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+train,4B-470K-T5-3,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+train,4B-470K-T5-4,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+train,4B-470K-T5-7,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+train,4B-470K-T5-8,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+train,4B-470K-T5-9,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+train,4B-47K-T5-10,4B-47K-T5,yellow violet orange gold,yellow violet orange gold,exact match
+train,4B-47K-T5-1,4B-47K-T5,yellow violet orange gold,yellow violet orange gold,exact match
+train,4B-47K-T5-3,4B-47K-T5,yellow violet orange gold,yellow violet red gold,different colours
+train,4B-47K-T5-4,4B-47K-T5,yellow violet orange gold,gold orange violet yellow,exact match
+train,4B-47K-T5-5,4B-47K-T5,yellow violet orange gold,yellow violet orange gold,exact match
+train,4B-47K-T5-6,4B-47K-T5,yellow violet orange gold,gold orange violet yellow,exact match
+train,4B-47K-T5-7,4B-47K-T5,yellow violet orange gold,yellow violet red gold,different colours
+train,4B-47K-T5-8,4B-47K-T5,yellow violet orange gold,yellow violet orange gold,exact match
+train,4B-47K-T5-9,4B-47K-T5,yellow violet orange gold,yellow violet orange gold,exact match
+train,4B-47R-T5-10,4B-47R-T5,yellow violet black gold,yellow violet black gold,exact match
+train,4B-47R-T5-1,4B-47R-T5,yellow violet black gold,yellow blue black gold,different colours
+train,4B-47R-T5-3,4B-47R-T5,yellow violet black gold,yellow violet black gold,exact match
+train,4B-47R-T5-4,4B-47R-T5,yellow violet black gold,gold black violet yellow,exact match
+train,4B-47R-T5-5,4B-47R-T5,yellow violet black gold,gold black violet yellow,exact match
+train,4B-47R-T5-6,4B-47R-T5,yellow violet black gold,yellow violet black gold,exact match
+train,4B-47R-T5-7,4B-47R-T5,yellow violet black gold,yellow violet black gold,exact match
+train,4B-4K7-T5-10,4B-4K7-T5,yellow violet red gold,gold red violet yellow,exact match
+train,4B-4K7-T5-1,4B-4K7-T5,yellow violet red gold,yellow violet red gold,exact match
+train,4B-4K7-T5-2,4B-4K7-T5,yellow violet red gold,yellow violet red gold,exact match
+train,4B-4K7-T5-3,4B-4K7-T5,yellow violet red gold,yellow violet red gold,exact match
+train,4B-4K7-T5-4,4B-4K7-T5,yellow violet red gold,bronze red violet yellow,different colours
+train,4B-4K7-T5-6,4B-4K7-T5,yellow violet red gold,bronze red violet yellow,different colours
+train,4B-4K7-T5-7,4B-4K7-T5,yellow violet red gold,yellow violet red gold,exact match
+train,4B-4K7-T5-8,4B-4K7-T5,yellow violet red gold,yellow violet red gold,exact match
+train,4B-4R3-T5-10,4B-4R3-T5,yellow orange gold gold,gold gold orange yellow,exact match
+train,4B-4R3-T5-1,4B-4R3-T5,yellow orange gold gold,yellow orange gold gold,exact match
+train,4B-4R3-T5-2,4B-4R3-T5,yellow orange gold gold,gold gold red yellow,different colours
+train,4B-4R3-T5-3,4B-4R3-T5,yellow orange gold gold,gold gold orange yellow,exact match
+train,4B-4R3-T5-4,4B-4R3-T5,yellow orange gold gold,gold gold orange yellow,exact match
+train,4B-4R3-T5-5,4B-4R3-T5,yellow orange gold gold,gold gold orange yellow,exact match
+train,4B-4R3-T5-6,4B-4R3-T5,yellow orange gold gold,yellow orange gold gold,exact match
+train,4B-4R3-T5-7,4B-4R3-T5,yellow orange gold gold,yellow orange gold gold,exact match
+train,4B-4R3-T5-9,4B-4R3-T5,yellow orange gold gold,gold gold orange yellow,exact match
+train,4B-4R7-T5-10,4B-4R7-T5,yellow violet gold gold,yellow violet gold gold,exact match
+train,4B-4R7-T5-1,4B-4R7-T5,yellow violet gold gold,yellow violet gold gold,exact match
+train,4B-4R7-T5-4,4B-4R7-T5,yellow violet gold gold,yellow violet gold gold,exact match
+train,4B-4R7-T5-5,4B-4R7-T5,yellow violet gold gold,gold gold violet yellow,exact match
+train,4B-4R7-T5-6,4B-4R7-T5,yellow violet gold gold,yellow violet gold gold,exact match
+train,4B-4R7-T5-7,4B-4R7-T5,yellow violet gold gold,gold gold violet yellow,exact match
+train,4B-4R7-T5-8,4B-4R7-T5,yellow violet gold gold,yellow violet gold gold,exact match
+train,4B-4R7-T5-9,4B-4R7-T5,yellow violet gold gold,yellow violet gold gold,exact match
+train,4B-560K-T5-10,4B-560K-T5,green blue yellow gold,green blue yellow gold,exact match
+train,4B-560K-T5-2,4B-560K-T5,green blue yellow gold,green blue yellow gold,exact match
+train,4B-560K-T5-3,4B-560K-T5,green blue yellow gold,green blue yellow gold,exact match
+train,4B-560K-T5-4,4B-560K-T5,green blue yellow gold,green blue yellow gold,exact match
+train,4B-560K-T5-5,4B-560K-T5,green blue yellow gold,gold yellow blue green,exact match
+train,4B-560K-T5-6,4B-560K-T5,green blue yellow gold,green blue yellow gold,exact match
+train,4B-560K-T5-7,4B-560K-T5,green blue yellow gold,gold yellow blue green,exact match
+train,4B-560K-T5-8,4B-560K-T5,green blue yellow gold,gold yellow blue green,exact match
+train,4B-560K-T5-9,4B-560K-T5,green blue yellow gold,green blue yellow gold,exact match
+train,4B-560R-T5-10,4B-560R-T5,green blue brown gold,gold brown blue green,exact match
+train,4B-560R-T5-1,4B-560R-T5,green blue brown gold,green blue brown gold,exact match
+train,4B-560R-T5-3,4B-560R-T5,green blue brown gold,gold brown blue green,exact match
+train,4B-560R-T5-4,4B-560R-T5,green blue brown gold,green blue brown gold,exact match
+train,4B-560R-T5-5,4B-560R-T5,green blue brown gold,green blue brown gold,exact match
+train,4B-560R-T5-6,4B-560R-T5,green blue brown gold,green blue brown gold,exact match
+train,4B-560R-T5-7,4B-560R-T5,green blue brown gold,gold brown blue green,exact match
+train,4B-560R-T5-8,4B-560R-T5,green blue brown gold,green blue brown gold,exact match
+train,4B-560R-T5-9,4B-560R-T5,green blue brown gold,gold red blue green,different colours
+train,4B-56K-T5-10,4B-56K-T5,green blue orange gold,gold orange blue green,exact match
+train,4B-56K-T5-1,4B-56K-T5,green blue orange gold,green blue orange gold,exact match
+train,4B-56K-T5-2,4B-56K-T5,green blue orange gold,green blue orange gold,exact match
+train,4B-56K-T5-3,4B-56K-T5,green blue orange gold,gold orange blue green,exact match
+train,4B-56K-T5-4,4B-56K-T5,green blue orange gold,green blue orange gold,exact match
+train,4B-56K-T5-5,4B-56K-T5,green blue orange gold,green blue orange gold,exact match
+train,4B-56K-T5-6,4B-56K-T5,green blue orange gold,gold orange blue green,exact match
+train,4B-56K-T5-8,4B-56K-T5,green blue orange gold,green blue orange gold,exact match
+train,4B-56K-T5-9,4B-56K-T5,green blue orange gold,green blue orange gold,exact match
+train,4B-5K6-T5-10,4B-5K6-T5,green blue red gold,gold red blue green,exact match
+train,4B-5K6-T5-2,4B-5K6-T5,green blue red gold,gold red blue green,exact match
+train,4B-5K6-T5-3,4B-5K6-T5,green blue red gold,green blue red gold,exact match
+train,4B-5K6-T5-4,4B-5K6-T5,green blue red gold,gold red blue green,exact match
+train,4B-5K6-T5-5,4B-5K6-T5,green blue red gold,green blue red gold,exact match
+train,4B-5K6-T5-6,4B-5K6-T5,green blue red gold,gold red blue green,exact match
+train,4B-5K6-T5-7,4B-5K6-T5,green blue red gold,green blue red gold,exact match
+train,4B-5K6-T5-8,4B-5K6-T5,green blue red gold,green blue red gold,exact match
+train,4B-5K6-T5-9,4B-5K6-T5,green blue red gold,green blue red gold,exact match
+train,4B-5R1-T5-10,4B-5R1-T5,green brown gold gold,green brown gold gold,exact match
+train,4B-5R1-T5-1,4B-5R1-T5,green brown gold gold,gold gold brown green,exact match
+train,4B-5R1-T5-2,4B-5R1-T5,green brown gold gold,gold gold brown green,exact match
+train,4B-5R1-T5-3,4B-5R1-T5,green brown gold gold,gold gold brown green,exact match
+train,4B-5R1-T5-4,4B-5R1-T5,green brown gold gold,gold gold red green,different colours
+train,4B-5R1-T5-6,4B-5R1-T5,green brown gold gold,green brown gold gold,exact match
+train,4B-5R1-T5-7,4B-5R1-T5,green brown gold gold,gold gold brown green,exact match
+train,4B-5R1-T5-8,4B-5R1-T5,green brown gold gold,green brown gold gold,exact match
+train,4B-5R1-T5-9,4B-5R1-T5,green brown gold gold,gold gold brown green,exact match
+train,4B-5R6-T5-10,4B-5R6-T5,green blue gold gold,green blue gold gold,exact match
+train,4B-5R6-T5-1,4B-5R6-T5,green blue gold gold,gold gold blue green,exact match
+train,4B-5R6-T5-2,4B-5R6-T5,green blue gold gold,gold gold blue green,exact match
+train,4B-5R6-T5-3,4B-5R6-T5,green blue gold gold,green blue gold gold,exact match
+train,4B-5R6-T5-4,4B-5R6-T5,green blue gold gold,green blue gold gold,exact match
+train,4B-5R6-T5-5,4B-5R6-T5,green blue gold gold,green blue gold gold,exact match
+train,4B-5R6-T5-6,4B-5R6-T5,green blue gold gold,gold gold blue green,exact match
+train,4B-5R6-T5-7,4B-5R6-T5,green blue gold gold,green blue gold gold,exact match
+train,4B-5R6-T5-8,4B-5R6-T5,green blue gold gold,gold gold blue green,exact match
+train,4B-5R6-T5-9,4B-5R6-T5,green blue gold gold,gold gold blue green,exact match
+train,4B-680K-T5-10,4B-680K-T5,blue grey yellow gold,blue grey yellow gold,exact match
+train,4B-680K-T5-1,4B-680K-T5,blue grey yellow gold,gold yellow grey blue,exact match
+train,4B-680K-T5-2,4B-680K-T5,blue grey yellow gold,blue grey yellow gold,exact match
+train,4B-680K-T5-3,4B-680K-T5,blue grey yellow gold,gold yellow grey blue,exact match
+train,4B-680K-T5-4,4B-680K-T5,blue grey yellow gold,gold yellow grey blue,exact match
+train,4B-680K-T5-5,4B-680K-T5,blue grey yellow gold,gold yellow grey blue,exact match
+train,4B-680K-T5-6,4B-680K-T5,blue grey yellow gold,gold yellow grey blue,exact match
+train,4B-680K-T5-7,4B-680K-T5,blue grey yellow gold,blue grey yellow gold,exact match
+train,4B-680K-T5-8,4B-680K-T5,blue grey yellow gold,blue grey yellow gold,exact match
+train,4B-680K-T5-9,4B-680K-T5,blue grey yellow gold,gold yellow grey blue,exact match
+train,4B-680R-T5-10,4B-680R-T5,blue grey brown gold,blue grey brown gold,exact match
+train,4B-680R-T5-1,4B-680R-T5,blue grey brown gold,blue grey brown gold,exact match
+train,4B-680R-T5-2,4B-680R-T5,blue grey brown gold,blue grey brown gold,exact match
+train,4B-680R-T5-3,4B-680R-T5,blue grey brown gold,blue grey brown gold,exact match
+train,4B-680R-T5-4,4B-680R-T5,blue grey brown gold,gold brown grey blue,exact match
+train,4B-680R-T5-5,4B-680R-T5,blue grey brown gold,gold brown grey blue,exact match
+train,4B-680R-T5-6,4B-680R-T5,blue grey brown gold,gold brown grey blue,exact match
+train,4B-680R-T5-8,4B-680R-T5,blue grey brown gold,blue grey brown gold,exact match
+train,4B-680R-T5-9,4B-680R-T5,blue grey brown gold,gold brown grey blue,exact match
+train,4B-68K-T5-2,4B-68K-T5,blue grey orange gold,blue grey red gold,different colours
+train,4B-68K-T5-3,4B-68K-T5,blue grey orange gold,blue grey red gold,different colours
+train,4B-68K-T5-4,4B-68K-T5,blue grey orange gold,gold red grey blue,different colours
+train,4B-68K-T5-5,4B-68K-T5,blue grey orange gold,blue grey red gold,different colours
+train,4B-68K-T5-9,4B-68K-T5,blue grey orange gold,gold red grey blue,different colours
+train,4B-68R-T5-1,4B-68R-T5,blue grey black gold,gold black grey blue,exact match
+train,4B-68R-T5-3,4B-68R-T5,blue grey black gold,gold black grey blue,exact match
+train,4B-68R-T5-4,4B-68R-T5,blue grey black gold,gold black grey blue,exact match
+train,4B-68R-T5-5,4B-68R-T5,blue grey black gold,gold black grey blue,exact match
+train,4B-68R-T5-6,4B-68R-T5,blue grey black gold,gold black grey blue,exact match
+train,4B-68R-T5-7,4B-68R-T5,blue grey black gold,gold black grey blue,exact match
+train,4B-68R-T5-9,4B-68R-T5,blue grey black gold,blue grey black gold,exact match
+train,4B-820K-T5-1,4B-820K-T5,grey red yellow gold,gold yellow red grey,exact match
+train,4B-820K-T5-3,4B-820K-T5,grey red yellow gold,grey red yellow gold,exact match
+train,4B-820K-T5-4,4B-820K-T5,grey red yellow gold,gold yellow red grey,exact match
+train,4B-820K-T5-5,4B-820K-T5,grey red yellow gold,gold yellow red grey,exact match
+train,4B-820K-T5-6,4B-820K-T5,grey red yellow gold,grey red yellow gold,exact match
+train,4B-820K-T5-7,4B-820K-T5,grey red yellow gold,grey red yellow gold,exact match
+train,4B-820K-T5-8,4B-820K-T5,grey red yellow gold,grey red yellow gold,exact match
+train,4B-820K-T5-9,4B-820K-T5,grey red yellow gold,grey red yellow gold,exact match
+train,4B-820R-T5-10,4B-820R-T5,grey red brown gold,gold brown red grey,exact match
+train,4B-820R-T5-2,4B-820R-T5,grey red brown gold,gold brown red grey,exact match
+train,4B-820R-T5-4,4B-820R-T5,grey red brown gold,grey red brown gold,exact match
+train,4B-820R-T5-5,4B-820R-T5,grey red brown gold,gold brown red grey,exact match
+train,4B-820R-T5-7,4B-820R-T5,grey red brown gold,grey red brown gold,exact match
+train,4B-820R-T5-8,4B-820R-T5,grey red brown gold,grey red brown gold,exact match
+train,4B-820R-T5-9,4B-820R-T5,grey red brown gold,grey red brown gold,exact match
+train,4B-82R-T5-10,4B-82R-T5,grey red black gold,gold black red grey,exact match
+train,4B-82R-T5-1,4B-82R-T5,grey red black gold,grey red black gold,exact match
+train,4B-82R-T5-2,4B-82R-T5,grey red black gold,grey red black gold,exact match
+train,4B-82R-T5-3,4B-82R-T5,grey red black gold,grey red black gold,exact match
+train,4B-82R-T5-6,4B-82R-T5,grey red black gold,gold black red grey,exact match
+train,4B-82R-T5-7,4B-82R-T5,grey red black gold,gold black red grey,exact match
+train,4B-82R-T5-8,4B-82R-T5,grey red black gold,gold black red grey,exact match
+train,4B-82R-T5-9,4B-82R-T5,grey red black gold,gold black red grey,exact match
+train,4B-8K2-T5-4,4B-8K2-T5,grey red red gold,gold red red grey,exact match
+train,4B-8K2-T5-6,4B-8K2-T5,grey red red gold,grey red red gold,exact match
+train,4B-8K2-T5-7,4B-8K2-T5,grey red red gold,gold red red grey,exact match
+train,4B-8K2-T5-9,4B-8K2-T5,grey red red gold,grey red red gold,exact match
+train,4B-8R2-T5-10,4B-8R2-T5,grey red gold gold,gold gold red grey,exact match
+train,4B-8R2-T5-1,4B-8R2-T5,grey red gold gold,grey red gold gold,exact match
+train,4B-8R2-T5-3,4B-8R2-T5,grey red gold gold,grey red gold gold,exact match
+train,4B-8R2-T5-4,4B-8R2-T5,grey red gold gold,gold gold red grey,exact match
+train,4B-8R2-T5-5,4B-8R2-T5,grey red gold gold,grey red gold gold,exact match
+train,4B-8R2-T5-6,4B-8R2-T5,grey red gold gold,gold gold red grey,exact match
+train,4B-8R2-T5-7,4B-8R2-T5,grey red gold gold,grey red gold gold,exact match
+train,4B-8R2-T5-8,4B-8R2-T5,grey red gold gold,gold gold red grey,exact match
+train,5B-100K-T1-10,5B-100K-T1,brown black black orange brown,brown black black orange brown,exact match
+train,5B-100K-T1-1,5B-100K-T1,brown black black orange brown,brown black black orange brown,exact match
+train,5B-100K-T1-2,5B-100K-T1,brown black black orange brown,brown black black orange brown,exact match
+train,5B-100K-T1-3,5B-100K-T1,brown black black orange brown,brown orange black black brown,exact match
+train,5B-100K-T1-4,5B-100K-T1,brown black black orange brown,brown black black orange brown,exact match
+train,5B-100K-T1-5,5B-100K-T1,brown black black orange brown,brown black black orange brown,exact match
+train,5B-100K-T1-6,5B-100K-T1,brown black black orange brown,brown black black orange brown,exact match
+train,5B-100K-T1-8,5B-100K-T1,brown black black orange brown,brown orange black black brown,exact match
+train,5B-100R-T1-10,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-100R-T1-1,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-100R-T1-2,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-100R-T1-3,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-100R-T1-4,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-100R-T1-5,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-100R-T1-7,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-100R-T1-8,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-100R-T1-9,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+train,5B-10K-T1-10,5B-10K-T1,brown black black red brown,brown black black red brown,exact match
+train,5B-10K-T1-1,5B-10K-T1,brown black black red brown,brown black black red brown,exact match
+train,5B-10K-T1-2,5B-10K-T1,brown black black red brown,brown black black red brown,exact match
+train,5B-10K-T1-3,5B-10K-T1,brown black black red brown,brown black black red brown,exact match
+train,5B-10K-T1-4,5B-10K-T1,brown black black red brown,brown black black red brown,exact match
+train,5B-10K-T1-5,5B-10K-T1,brown black black red brown,brown red black black brown,exact match
+train,5B-10K-T1-6,5B-10K-T1,brown black black red brown,brown red black black brown,exact match
+train,5B-10K-T1-7,5B-10K-T1,brown black black red brown,brown red black black brown,exact match
+train,5B-10K-T1-9,5B-10K-T1,brown black black red brown,brown black black red brown,exact match
+train,5B-10R-T1-1,5B-10R-T1,brown black black gold brown,brown black black gold brown,exact match
+train,5B-10R-T1-2,5B-10R-T1,brown black black gold brown,brown gold black black brown,exact match
+train,5B-10R-T1-5,5B-10R-T1,brown black black gold brown,brown gold black black brown,exact match
+train,5B-10R-T1-6,5B-10R-T1,brown black black gold brown,brown black black gold brown,exact match
+train,5B-10R-T1-7,5B-10R-T1,brown black black gold brown,brown black black gold brown,exact match
+train,5B-10R-T1-9,5B-10R-T1,brown black black gold brown,brown gold black black brown,exact match
+train,5B-120R-T1-10,5B-120R-T1,brown red black black brown,brown black black red brown,exact match
+train,5B-120R-T1-1,5B-120R-T1,brown red black black brown,brown red black black brown,exact match
+train,5B-120R-T1-2,5B-120R-T1,brown red black black brown,brown red black black brown,exact match
+train,5B-120R-T1-3,5B-120R-T1,brown red black black brown,brown black black red brown,exact match
+train,5B-120R-T1-4,5B-120R-T1,brown red black black brown,brown red black black brown,exact match
+train,5B-120R-T1-5,5B-120R-T1,brown red black black brown,brown black black red brown,exact match
+train,5B-120R-T1-6,5B-120R-T1,brown red black black brown,brown black black red brown,exact match
+train,5B-120R-T1-7,5B-120R-T1,brown red black black brown,brown red black black brown,exact match
+train,5B-120R-T1-8,5B-120R-T1,brown red black black brown,brown black black red brown,exact match
+train,5B-120R-T1-9,5B-120R-T1,brown red black black brown,brown black black red brown,exact match
+train,5B-150K-T1-1,5B-150K-T1,brown green black orange brown,brown green black orange brown,exact match
+train,5B-150K-T1-2,5B-150K-T1,brown green black orange brown,brown orange black green brown,exact match
+train,5B-150K-T1-5,5B-150K-T1,brown green black orange brown,brown green black orange brown,exact match
+train,5B-150K-T1-6,5B-150K-T1,brown green black orange brown,brown orange black green brown,exact match
+train,5B-150K-T1-7,5B-150K-T1,brown green black orange brown,brown orange black green brown,exact match
+train,5B-150K-T1-8,5B-150K-T1,brown green black orange brown,brown green black orange brown,exact match
+train,5B-150K-T1-9,5B-150K-T1,brown green black orange brown,brown orange black green brown,exact match
+train,5B-150R-T1-1,5B-150R-T1,brown green black black brown,brown black black green brown,exact match
+train,5B-150R-T1-2,5B-150R-T1,brown green black black brown,brown green black black brown,exact match
+train,5B-150R-T1-3,5B-150R-T1,brown green black black brown,brown black black green brown,exact match
+train,5B-150R-T1-4,5B-150R-T1,brown green black black brown,brown green black black brown,exact match
+train,5B-150R-T1-5,5B-150R-T1,brown green black black brown,brown black black green brown,exact match
+train,5B-150R-T1-7,5B-150R-T1,brown green black black brown,brown green black black brown,exact match
+train,5B-150R-T1-8,5B-150R-T1,brown green black black brown,brown black black green brown,exact match
+train,5B-150R-T1-9,5B-150R-T1,brown green black black brown,brown black black green brown,exact match
+train,5B-15K-T1-10,5B-15K-T1,brown green black red brown,brown green black red brown,exact match
+train,5B-15K-T1-1,5B-15K-T1,brown green black red brown,brown green black red brown,exact match
+train,5B-15K-T1-2,5B-15K-T1,brown green black red brown,brown green black red brown,exact match
+train,5B-15K-T1-3,5B-15K-T1,brown green black red brown,brown red black green brown,exact match
+train,5B-15K-T1-5,5B-15K-T1,brown green black red brown,brown green black red brown,exact match
+train,5B-15K-T1-6,5B-15K-T1,brown green black red brown,brown red black green brown,exact match
+train,5B-15K-T1-7,5B-15K-T1,brown green black red brown,brown green black red brown,exact match
+train,5B-15K-T1-8,5B-15K-T1,brown green black red brown,brown green black red brown,exact match
+train,5B-15K-T1-9,5B-15K-T1,brown green black red brown,brown green black red brown,exact match
+train,5B-1K-T1-10,5B-1K-T1,brown black black brown brown,brown brown black black brown,exact match
+train,5B-1K-T1-1,5B-1K-T1,brown black black brown brown,brown black black brown brown,exact match
+train,5B-1K-T1-3,5B-1K-T1,brown black black brown brown,brown black black brown brown,exact match
+train,5B-1K-T1-5,5B-1K-T1,brown black black brown brown,brown brown black black brown,exact match
+train,5B-1K-T1-6,5B-1K-T1,brown black black brown brown,brown brown black black brown,exact match
+train,5B-1K-T1-7,5B-1K-T1,brown black black brown brown,brown black black brown brown,exact match
+train,5B-1K-T1-8,5B-1K-T1,brown black black brown brown,brown black black brown brown,exact match
+train,5B-1K-T1-9,5B-1K-T1,brown black black brown brown,brown brown black black brown,exact match
+train,5B-1K2-T1-10,5B-1K2-T1,brown red black brown brown,brown brown black red brown,exact match
+train,5B-1K2-T1-1,5B-1K2-T1,brown red black brown brown,brown red black brown brown,exact match
+train,5B-1K2-T1-2,5B-1K2-T1,brown red black brown brown,brown brown black red brown,exact match
+train,5B-1K2-T1-4,5B-1K2-T1,brown red black brown brown,brown brown black red brown,exact match
+train,5B-1K2-T1-5,5B-1K2-T1,brown red black brown brown,brown brown black red brown,exact match
+train,5B-1K2-T1-7,5B-1K2-T1,brown red black brown brown,brown red black brown brown,exact match
+train,5B-1K2-T1-8,5B-1K2-T1,brown red black brown brown,brown brown black red brown,exact match
+train,5B-1K5-T1-10,5B-1K5-T1,brown green black brown brown,brown green black brown brown,exact match
+train,5B-1K5-T1-1,5B-1K5-T1,brown green black brown brown,brown green black brown brown,exact match
+train,5B-1K5-T1-2,5B-1K5-T1,brown green black brown brown,brown green black brown brown,exact match
+train,5B-1K5-T1-4,5B-1K5-T1,brown green black brown brown,brown green black brown brown,exact match
+train,5B-1K5-T1-6,5B-1K5-T1,brown green black brown brown,brown green black brown brown,exact match
+train,5B-1K5-T1-8,5B-1K5-T1,brown green black brown brown,brown brown black green brown,exact match
+train,5B-1M-T1-10,5B-1M-T1,brown black black yellow brown,brown yellow black black brown,exact match
+train,5B-1M-T1-1,5B-1M-T1,brown black black yellow brown,brown black black yellow brown,exact match
+train,5B-1M-T1-5,5B-1M-T1,brown black black yellow brown,brown black black yellow brown,exact match
+train,5B-1M-T1-6,5B-1M-T1,brown black black yellow brown,brown yellow black black brown,exact match
+train,5B-1M-T1-7,5B-1M-T1,brown black black yellow brown,brown black black yellow brown,exact match
+train,5B-1R-T1-1,5B-1R-T1,brown black black silver brown,brown black black silver brown,exact match
+train,5B-1R-T1-2,5B-1R-T1,brown black black silver brown,brown black black silver brown,exact match
+train,5B-1R-T1-4,5B-1R-T1,brown black black silver brown,brown silver black black brown,exact match
+train,5B-1R-T1-5,5B-1R-T1,brown black black silver brown,brown black black silver brown,exact match
+train,5B-1R-T1-6,5B-1R-T1,brown black black silver brown,brown silver black black brown,exact match
+train,5B-1R-T1-9,5B-1R-T1,brown black black silver brown,brown silver black black brown,exact match
+train,5B-1R5-T1-2,5B-1R5-T1,brown green black silver brown,brown silver black green brown,exact match
+train,5B-1R5-T1-3,5B-1R5-T1,brown green black silver brown,brown silver black green brown,exact match
+train,5B-1R5-T1-5,5B-1R5-T1,brown green black silver brown,brown silver black green brown,exact match
+train,5B-1R5-T1-6,5B-1R5-T1,brown green black silver brown,brown silver black green brown,exact match
+train,5B-1R5-T1-7,5B-1R5-T1,brown green black silver brown,brown silver black green brown,exact match
+train,5B-1R5-T1-9,5B-1R5-T1,brown green black silver brown,brown green black silver brown,exact match
+train,5B-200K-T1-10,5B-200K-T1,red black black orange brown,brown orange black black red,exact match
+train,5B-200K-T1-1,5B-200K-T1,red black black orange brown,brown orange black black red,exact match
+train,5B-200K-T1-4,5B-200K-T1,red black black orange brown,red black black orange brown,exact match
+train,5B-200K-T1-5,5B-200K-T1,red black black orange brown,red black black orange brown,exact match
+train,5B-200K-T1-6,5B-200K-T1,red black black orange brown,brown orange black black red,exact match
+train,5B-200K-T1-7,5B-200K-T1,red black black orange brown,red black black orange brown,exact match
+train,5B-200K-T1-8,5B-200K-T1,red black black orange brown,red black black orange brown,exact match
+train,5B-200R-T1-1,5B-200R-T1,red black black black brown,brown black black black red,exact match
+train,5B-200R-T1-2,5B-200R-T1,red black black black brown,brown black black black red,exact match
+train,5B-200R-T1-4,5B-200R-T1,red black black black brown,brown black black black red,exact match
+train,5B-200R-T1-6,5B-200R-T1,red black black black brown,red black black black brown,exact match
+train,5B-200R-T1-8,5B-200R-T1,red black black black brown,brown black black black red,exact match
+train,5B-200R-T1-9,5B-200R-T1,red black black black brown,brown black black black red,exact match
+train,5B-20K-T1-10,5B-20K-T1,red black black red brown,brown red black black red,exact match
+train,5B-20K-T1-2,5B-20K-T1,red black black red brown,brown red black black red,exact match
+train,5B-20K-T1-4,5B-20K-T1,red black black red brown,brown red black black red,exact match
+train,5B-20K-T1-7,5B-20K-T1,red black black red brown,brown red black black red,exact match
+train,5B-20K-T1-8,5B-20K-T1,red black black red brown,brown red black black red,exact match
+train,5B-20K-T1-9,5B-20K-T1,red black black red brown,brown red black black red,exact match
+train,5B-20R-T1-10,5B-20R-T1,red black black gold brown,brown gold black black red,exact match
+train,5B-20R-T1-3,5B-20R-T1,red black black gold brown,brown gold black black red,exact match
+train,5B-20R-T1-4,5B-20R-T1,red black black gold brown,brown gold black black red,exact match
+train,5B-20R-T1-5,5B-20R-T1,red black black gold brown,red black black gold brown,exact match
+train,5B-20R-T1-6,5B-20R-T1,red black black gold brown,red black black gold brown,exact match
+train,5B-220K-T1-10,5B-220K-T1,red red black orange brown,brown orange black red red,exact match
+train,5B-220K-T1-1,5B-220K-T1,red red black orange brown,red red black orange brown,exact match
+train,5B-220K-T1-3,5B-220K-T1,red red black orange brown,red red black orange brown,exact match
+train,5B-220K-T1-4,5B-220K-T1,red red black orange brown,brown orange black red red,exact match
+train,5B-220K-T1-8,5B-220K-T1,red red black orange brown,brown orange black red red,exact match
+train,5B-220K-T1-9,5B-220K-T1,red red black orange brown,brown orange black red red,exact match
+train,5B-220R-T1-10,5B-220R-T1,red red black black brown,red red black black brown,exact match
+train,5B-220R-T1-1,5B-220R-T1,red red black black brown,red red black black brown,exact match
+train,5B-220R-T1-2,5B-220R-T1,red red black black brown,brown black black red red,exact match
+train,5B-220R-T1-4,5B-220R-T1,red red black black brown,red red black black brown,exact match
+train,5B-220R-T1-5,5B-220R-T1,red red black black brown,brown black black red red,exact match
+train,5B-220R-T1-6,5B-220R-T1,red red black black brown,brown black black red red,exact match
+train,5B-220R-T1-7,5B-220R-T1,red red black black brown,brown black black red red,exact match
+train,5B-220R-T1-9,5B-220R-T1,red red black black brown,red red black black brown,exact match
+train,5B-22K-T1-10,5B-22K-T1,red red black red brown,brown red black red red,exact match
+train,5B-22K-T1-1,5B-22K-T1,red red black red brown,red red black red brown,exact match
+train,5B-22K-T1-6,5B-22K-T1,red red black red brown,brown red black red red,exact match
+train,5B-22K-T1-7,5B-22K-T1,red red black red brown,red red black red black,different colours
+train,5B-22K-T1-8,5B-22K-T1,red red black red brown,brown red black red red,exact match
+train,5B-22K-T1-9,5B-22K-T1,red red black red brown,brown red black red red,exact match
+train,5B-22R-T1-10,5B-22R-T1,red red black gold brown,brown gold black red red,exact match
+train,5B-22R-T1-2,5B-22R-T1,red red black gold brown,red red black gold brown,exact match
+train,5B-22R-T1-4,5B-22R-T1,red red black gold brown,red red black gold brown,exact match
+train,5B-22R-T1-5,5B-22R-T1,red red black gold brown,brown gold black red red,exact match
+train,5B-22R-T1-6,5B-22R-T1,red red black gold brown,red red black gold brown,exact match
+train,5B-22R-T1-8,5B-22R-T1,red red black gold brown,brown gold black red red,exact match
+train,5B-22R-T1-9,5B-22R-T1,red red black gold brown,red red black gold brown,exact match
+train,5B-240R-T1-1,5B-240R-T1,red yellow black black brown,brown black black yellow red,exact match
+train,5B-240R-T1-6,5B-240R-T1,red yellow black black brown,red yellow black black brown,exact match
+train,5B-240R-T1-9,5B-240R-T1,red yellow black black brown,red yellow black black brown,exact match
+train,5B-270R-T1-1,5B-270R-T1,red violet black black brown,red violet black black brown,exact match
+train,5B-270R-T1-2,5B-270R-T1,red violet black black brown,brown black black violet red,exact match
+train,5B-270R-T1-5,5B-270R-T1,red violet black black brown,red violet black black brown,exact match
+train,5B-270R-T1-6,5B-270R-T1,red violet black black brown,brown black black violet red,exact match
+train,5B-270R-T1-8,5B-270R-T1,red violet black black brown,red violet black black brown,exact match
+train,5B-270R-T1-9,5B-270R-T1,red violet black black brown,brown black black violet red,exact match
+train,5B-2K-T1-10,5B-2K-T1,red black black brown brown,brown brown black black red,exact match
+train,5B-2K-T1-2,5B-2K-T1,red black black brown brown,red black black brown brown,exact match
+train,5B-2K-T1-6,5B-2K-T1,red black black brown brown,brown brown black black red,exact match
+train,5B-2K-T1-8,5B-2K-T1,red black black brown brown,brown brown black black red,exact match
+train,5B-2K-T1-9,5B-2K-T1,red black black brown brown,red black black brown brown,exact match
+train,5B-2K2-T1-10,5B-2K2-T1,red red black brown brown,brown brown black red red,exact match
+train,5B-2K2-T1-1,5B-2K2-T1,red red black brown brown,brown brown black red red,exact match
+train,5B-2K2-T1-3,5B-2K2-T1,red red black brown brown,brown brown black red red,exact match
+train,5B-2K2-T1-4,5B-2K2-T1,red red black brown brown,brown brown black red red,exact match
+train,5B-2K2-T1-5,5B-2K2-T1,red red black brown brown,brown brown black red red,exact match
+train,5B-2K2-T1-6,5B-2K2-T1,red red black brown brown,red red black brown brown,exact match
+train,5B-2K2-T1-7,5B-2K2-T1,red red black brown brown,red red black brown brown,exact match
+train,5B-2K2-T1-8,5B-2K2-T1,red red black brown brown,red red black brown brown,exact match
+train,5B-2K2-T1-9,5B-2K2-T1,red red black brown brown,brown brown black red red,exact match
+train,5B-2K4-T1-10,5B-2K4-T1,red yellow black brown brown,brown brown black yellow red,exact match
+train,5B-2K4-T1-1,5B-2K4-T1,red yellow black brown brown,brown brown black yellow red,exact match
+train,5B-2K4-T1-2,5B-2K4-T1,red yellow black brown brown,brown brown black yellow red,exact match
+train,5B-2K4-T1-3,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,exact match
+train,5B-2K4-T1-4,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,exact match
+train,5B-2K4-T1-5,5B-2K4-T1,red yellow black brown brown,brown brown black yellow red,exact match
+train,5B-2K4-T1-7,5B-2K4-T1,red yellow black brown brown,brown brown black yellow red,exact match
+train,5B-2K4-T1-8,5B-2K4-T1,red yellow black brown brown,brown brown black yellow red,exact match
+train,5B-2K4-T1-9,5B-2K4-T1,red yellow black brown brown,brown brown black yellow red,exact match
+train,5B-2K7-T1-10,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+train,5B-2K7-T1-2,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+train,5B-2K7-T1-3,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+train,5B-2K7-T1-5,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+train,5B-2K7-T1-6,5B-2K7-T1,red violet black brown brown,red violet black brown brown,exact match
+train,5B-2K7-T1-7,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+train,5B-2K7-T1-8,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+train,5B-2M2-T1-1,5B-2M2-T1,red red black yellow brown,red red black yellow brown,exact match
+train,5B-2M2-T1-3,5B-2M2-T1,red red black yellow brown,brown yellow black red red,exact match
+train,5B-2M2-T1-4,5B-2M2-T1,red red black yellow brown,brown yellow black red red,exact match
+train,5B-2M2-T1-5,5B-2M2-T1,red red black yellow brown,red red black yellow brown,exact match
+train,5B-2M2-T1-6,5B-2M2-T1,red red black yellow brown,brown yellow black red red,exact match
+train,5B-2M2-T1-7,5B-2M2-T1,red red black yellow brown,brown yellow black red red,exact match
+train,5B-2M2-T1-8,5B-2M2-T1,red red black yellow brown,brown yellow black red red,exact match
+train,5B-2M2-T1-9,5B-2M2-T1,red red black yellow brown,brown yellow black red red,exact match
+train,5B-2R2-T1-1,5B-2R2-T1,red red black silver brown,brown silver black red red,exact match
+train,5B-2R2-T1-2,5B-2R2-T1,red red black silver brown,brown silver black red red,exact match
+train,5B-2R2-T1-3,5B-2R2-T1,red red black silver brown,red red black silver brown,exact match
+train,5B-2R2-T1-4,5B-2R2-T1,red red black silver brown,black silver black red red,different colours
+train,5B-2R2-T1-5,5B-2R2-T1,red red black silver brown,red red black silver brown,exact match
+train,5B-2R2-T1-6,5B-2R2-T1,red red black silver brown,brown silver black red red,exact match
+train,5B-2R2-T1-7,5B-2R2-T1,red red black silver brown,brown silver black red red,exact match
+train,5B-2R2-T1-8,5B-2R2-T1,red red black silver brown,brown silver black red red,exact match
+train,5B-2R2-T1-9,5B-2R2-T1,red red black silver brown,red red black silver brown,exact match
+train,5B-300K-T1-10,5B-300K-T1,orange black black orange brown,orange black black orange brown,exact match
+train,5B-300K-T1-1,5B-300K-T1,orange black black orange brown,orange black black brown brown,different colours
+train,5B-300K-T1-3,5B-300K-T1,orange black black orange brown,orange black black orange brown,exact match
+train,5B-300K-T1-4,5B-300K-T1,orange black black orange brown,brown orange black black orange,exact match
+train,5B-300K-T1-5,5B-300K-T1,orange black black orange brown,orange black black orange brown,exact match
+train,5B-300K-T1-6,5B-300K-T1,orange black black orange brown,brown orange black black orange,exact match
+train,5B-300K-T1-8,5B-300K-T1,orange black black orange brown,orange black black orange brown,exact match
+train,5B-300K-T1-9,5B-300K-T1,orange black black orange brown,brown orange black black orange,exact match
+train,5B-300R-T1-10,5B-300R-T1,orange black black black brown,orange black black black brown,exact match
+train,5B-300R-T1-1,5B-300R-T1,orange black black black brown,orange black black black brown,exact match
+train,5B-300R-T1-3,5B-300R-T1,orange black black black brown,brown black black black orange,exact match
+train,5B-300R-T1-6,5B-300R-T1,orange black black black brown,orange black black black brown,exact match
+train,5B-300R-T1-7,5B-300R-T1,orange black black black brown,brown black black black orange,exact match
+train,5B-300R-T1-8,5B-300R-T1,orange black black black brown,brown black black black orange,exact match
+train,5B-30K-T1-1,5B-30K-T1,orange black black red brown,brown red black black orange,exact match
+train,5B-30K-T1-3,5B-30K-T1,orange black black red brown,orange black black red brown,exact match
+train,5B-30K-T1-4,5B-30K-T1,orange black black red brown,brown red black black orange,exact match
+train,5B-30K-T1-6,5B-30K-T1,orange black black red brown,brown red black black orange,exact match
+train,5B-30K-T1-7,5B-30K-T1,orange black black red brown,orange black black red brown,exact match
+train,5B-30K-T1-8,5B-30K-T1,orange black black red brown,brown red black black orange,exact match
+train,5B-30K-T1-9,5B-30K-T1,orange black black red brown,brown red black black orange,exact match
+train,5B-330K-T1-10,5B-330K-T1,orange orange black orange brown,orange orange black orange brown,exact match
+train,5B-330K-T1-1,5B-330K-T1,orange orange black orange brown,orange orange black orange brown,exact match
+train,5B-330K-T1-2,5B-330K-T1,orange orange black orange brown,brown orange black orange orange,exact match
+train,5B-330K-T1-4,5B-330K-T1,orange orange black orange brown,orange orange black orange brown,exact match
+train,5B-330K-T1-6,5B-330K-T1,orange orange black orange brown,orange orange black orange brown,exact match
+train,5B-330K-T1-9,5B-330K-T1,orange orange black orange brown,brown orange black orange orange,exact match
+train,5B-330R-T1-10,5B-330R-T1,orange orange black black brown,brown black black orange orange,exact match
+train,5B-330R-T1-1,5B-330R-T1,orange orange black black brown,brown black black orange orange,exact match
+train,5B-330R-T1-2,5B-330R-T1,orange orange black black brown,orange orange black black brown,exact match
+train,5B-330R-T1-4,5B-330R-T1,orange orange black black brown,orange orange black black brown,exact match
+train,5B-330R-T1-5,5B-330R-T1,orange orange black black brown,orange orange black black brown,exact match
+train,5B-330R-T1-6,5B-330R-T1,orange orange black black brown,brown black black orange orange,exact match
+train,5B-330R-T1-8,5B-330R-T1,orange orange black black brown,brown black black orange orange,exact match
+train,5B-330R-T1-9,5B-330R-T1,orange orange black black brown,orange orange black black brown,exact match
+train,5B-33K-T1-10,5B-33K-T1,orange orange black red brown,brown red black orange orange,exact match
+train,5B-33K-T1-2,5B-33K-T1,orange orange black red brown,brown red black orange orange,exact match
+train,5B-33K-T1-3,5B-33K-T1,orange orange black red brown,orange orange orange red brown,different colours
+train,5B-33K-T1-5,5B-33K-T1,orange orange black red brown,orange orange black red black,different colours
+train,5B-33K-T1-6,5B-33K-T1,orange orange black red brown,brown red black orange orange,exact match
+train,5B-33K-T1-7,5B-33K-T1,orange orange black red brown,brown red black orange orange,exact match
+train,5B-33K-T1-8,5B-33K-T1,orange orange black red brown,brown red black orange orange,exact match
+train,5B-33K-T1-9,5B-33K-T1,orange orange black red brown,orange orange black red brown,exact match
+train,5B-33R-T1-10,5B-33R-T1,orange orange black gold brown,orange orange black gold brown,exact match
+train,5B-33R-T1-1,5B-33R-T1,orange orange black gold brown,black gold black orange orange,different colours
+train,5B-33R-T1-2,5B-33R-T1,orange orange black gold brown,brown gold black orange orange,exact match
+train,5B-33R-T1-4,5B-33R-T1,orange orange black gold brown,orange orange black gold brown,exact match
+train,5B-33R-T1-5,5B-33R-T1,orange orange black gold brown,orange orange black gold brown,exact match
+train,5B-33R-T1-9,5B-33R-T1,orange orange black gold brown,brown gold black orange orange,exact match
+train,5B-390K-T1-10,5B-390K-T1,orange white black orange brown,orange white black orange brown,exact match
+train,5B-390K-T1-1,5B-390K-T1,orange white black orange brown,orange white black orange brown,exact match
+train,5B-390K-T1-3,5B-390K-T1,orange white black orange brown,brown orange black white orange,exact match
+train,5B-390K-T1-4,5B-390K-T1,orange white black orange brown,brown orange black white orange,exact match
+train,5B-390K-T1-6,5B-390K-T1,orange white black orange brown,brown orange black white orange,exact match
+train,5B-390K-T1-7,5B-390K-T1,orange white black orange brown,brown orange black white orange,exact match
+train,5B-390K-T1-8,5B-390K-T1,orange white black orange brown,orange white black orange brown,exact match
+train,5B-390K-T1-9,5B-390K-T1,orange white black orange brown,orange white black orange brown,exact match
+train,5B-3K-T1-10,5B-3K-T1,orange black black brown brown,orange black black brown brown,exact match
+train,5B-3K-T1-2,5B-3K-T1,orange black black brown brown,brown brown black black orange,exact match
+train,5B-3K-T1-5,5B-3K-T1,orange black black brown brown,orange black black brown brown,exact match
+train,5B-3K-T1-7,5B-3K-T1,orange black black brown brown,orange black black brown brown,exact match
+train,5B-3K-T1-8,5B-3K-T1,orange black black brown brown,brown brown black black orange,exact match
+train,5B-3K-T1-9,5B-3K-T1,orange black black brown brown,orange black black brown brown,exact match
+train,5B-3K3-T1-1,5B-3K3-T1,orange orange black brown brown,brown brown black orange orange,exact match
+train,5B-3K3-T1-2,5B-3K3-T1,orange orange black brown brown,brown brown black orange orange,exact match
+train,5B-3K3-T1-3,5B-3K3-T1,orange orange black brown brown,orange orange brown black brown brown,wrong number of bands
+train,5B-3K3-T1-4,5B-3K3-T1,orange orange black brown brown,orange orange black brown brown,exact match
+train,5B-3K3-T1-5,5B-3K3-T1,orange orange black brown brown,orange orange black brown brown,exact match
+train,5B-3K3-T1-7,5B-3K3-T1,orange orange black brown brown,black brown black orange orange,different colours
+train,5B-3K3-T1-8,5B-3K3-T1,orange orange black brown brown,brown brown black orange orange,exact match
+train,5B-3R3-T1-10,5B-3R3-T1,orange orange black silver brown,black silver black orange orange,different colours
+train,5B-3R3-T1-1,5B-3R3-T1,orange orange black silver brown,orange orange black silver black,different colours
+train,5B-3R3-T1-2,5B-3R3-T1,orange orange black silver brown,brown silver black orange orange,exact match
+train,5B-3R3-T1-4,5B-3R3-T1,orange orange black silver brown,brown silver black orange orange,exact match
+train,5B-3R3-T1-7,5B-3R3-T1,orange orange black silver brown,brown silver black orange orange,exact match
+train,5B-3R3-T1-9,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,exact match
+train,5B-470K-T1-10,5B-470K-T1,yellow violet black orange brown,yellow violet black orange brown,exact match
+train,5B-470K-T1-1,5B-470K-T1,yellow violet black orange brown,yellow violet black orange brown,exact match
+train,5B-470K-T1-2,5B-470K-T1,yellow violet black orange brown,brown orange black violet yellow,exact match
+train,5B-470K-T1-3,5B-470K-T1,yellow violet black orange brown,yellow violet black orange brown,exact match
+train,5B-470K-T1-4,5B-470K-T1,yellow violet black orange brown,yellow violet black orange brown,exact match
+train,5B-470K-T1-6,5B-470K-T1,yellow violet black orange brown,yellow violet black orange brown,exact match
+train,5B-470K-T1-7,5B-470K-T1,yellow violet black orange brown,yellow violet black orange brown,exact match
+train,5B-470K-T1-8,5B-470K-T1,yellow violet black orange brown,brown orange black violet yellow,exact match
+train,5B-470R-T1-10,5B-470R-T1,yellow violet black black brown,brown black black violet yellow,exact match
+train,5B-470R-T1-1,5B-470R-T1,yellow violet black black brown,yellow violet black black brown,exact match
+train,5B-470R-T1-2,5B-470R-T1,yellow violet black black brown,yellow violet black black brown,exact match
+train,5B-470R-T1-4,5B-470R-T1,yellow violet black black brown,brown black black violet yellow,exact match
+train,5B-470R-T1-6,5B-470R-T1,yellow violet black black brown,yellow violet black black brown,exact match
+train,5B-470R-T1-7,5B-470R-T1,yellow violet black black brown,brown black black violet yellow,exact match
+train,5B-470R-T1-8,5B-470R-T1,yellow violet black black brown,brown black black violet yellow,exact match
+train,5B-470R-T1-9,5B-470R-T1,yellow violet black black brown,yellow violet black black brown,exact match
+train,5B-47K-T1-10,5B-47K-T1,yellow violet black red brown,brown red black violet yellow,exact match
+train,5B-47K-T1-1,5B-47K-T1,yellow violet black red brown,yellow violet black red brown,exact match
+train,5B-47K-T1-2,5B-47K-T1,yellow violet black red brown,yellow violet black red black,different colours
+train,5B-47K-T1-4,5B-47K-T1,yellow violet black red brown,yellow violet black red brown,exact match
+train,5B-47K-T1-5,5B-47K-T1,yellow violet black red brown,yellow violet black red brown,exact match
+train,5B-47K-T1-9,5B-47K-T1,yellow violet black red brown,yellow violet violet brown brown,different colours
+train,5B-47R-T1-10,5B-47R-T1,yellow violet black gold brown,brown gold black violet yellow,exact match
+train,5B-47R-T1-1,5B-47R-T1,yellow violet black gold brown,yellow violet black gold brown,exact match
+train,5B-47R-T1-3,5B-47R-T1,yellow violet black gold brown,brown gold black violet yellow,exact match
+train,5B-47R-T1-4,5B-47R-T1,yellow violet black gold brown,yellow violet black gold brown,exact match
+train,5B-47R-T1-5,5B-47R-T1,yellow violet black gold brown,yellow violet black gold brown,exact match
+train,5B-47R-T1-7,5B-47R-T1,yellow violet black gold brown,brown gold black violet yellow,exact match
+train,5B-47R-T1-9,5B-47R-T1,yellow violet black gold brown,yellow violet black gold brown,exact match
+train,5B-4K7-T1-10,5B-4K7-T1,yellow violet black brown brown,brown brown black violet yellow,exact match
+train,5B-4K7-T1-2,5B-4K7-T1,yellow violet black brown brown,brown brown black violet yellow,exact match
+train,5B-4K7-T1-3,5B-4K7-T1,yellow violet black brown brown,brown brown black violet yellow,exact match
+train,5B-4K7-T1-4,5B-4K7-T1,yellow violet black brown brown,yellow violet black brown brown,exact match
+train,5B-4K7-T1-6,5B-4K7-T1,yellow violet black brown brown,brown brown black violet yellow,exact match
+train,5B-4K7-T1-7,5B-4K7-T1,yellow violet black brown brown,yellow violet black brown brown,exact match
+train,5B-4K7-T1-8,5B-4K7-T1,yellow violet black brown brown,yellow violet black brown brown,exact match
+train,5B-4K7-T1-9,5B-4K7-T1,yellow violet black brown brown,yellow violet black brown brown,exact match
+train,5B-4M7-T1-1,5B-4M7-T1,yellow violet black yellow brown,yellow violet black yellow brown,exact match
+train,5B-4M7-T1-2,5B-4M7-T1,yellow violet black yellow brown,brown yellow black violet yellow,exact match
+train,5B-4M7-T1-3,5B-4M7-T1,yellow violet black yellow brown,brown yellow black violet yellow,exact match
+train,5B-4M7-T1-4,5B-4M7-T1,yellow violet black yellow brown,brown gold black violet gold,different colours
+train,5B-4M7-T1-5,5B-4M7-T1,yellow violet black yellow brown,brown yellow black violet yellow,exact match
+train,5B-4M7-T1-7,5B-4M7-T1,yellow violet black yellow brown,yellow violet black yellow brown,exact match
+train,5B-4R7-T1-10,5B-4R7-T1,yellow violet black silver brown,yellow violet black silver brown,exact match
+train,5B-4R7-T1-2,5B-4R7-T1,yellow violet black silver brown,brown silver black violet gold,different colours
+train,5B-4R7-T1-3,5B-4R7-T1,yellow violet black silver brown,brown silver black violet yellow,exact match
+train,5B-4R7-T1-5,5B-4R7-T1,yellow violet black silver brown,brown silver black violet yellow,exact match
+train,5B-4R7-T1-7,5B-4R7-T1,yellow violet black silver brown,yellow violet black silver brown,exact match
+train,5B-4R7-T1-8,5B-4R7-T1,yellow violet black silver brown,yellow violet black silver brown,exact match
+train,5B-4R7-T1-9,5B-4R7-T1,yellow violet black silver brown,gold violet black silver brown,different colours
+train,5B-510R-T1-10,5B-510R-T1,green brown black black brown,brown black black brown green,exact match
+train,5B-510R-T1-1,5B-510R-T1,green brown black black brown,green brown black black brown,exact match
+train,5B-510R-T1-5,5B-510R-T1,green brown black black brown,brown black black brown green,exact match
+train,5B-510R-T1-6,5B-510R-T1,green brown black black brown,brown black black brown green,exact match
+train,5B-510R-T1-9,5B-510R-T1,green brown black black brown,brown black black brown green,exact match
+train,5B-51K-T1-10,5B-51K-T1,green brown black red brown,brown red black brown green,exact match
+train,5B-51K-T1-2,5B-51K-T1,green brown black red brown,brown red black brown green,exact match
+train,5B-51K-T1-4,5B-51K-T1,green brown black red brown,brown red black brown green,exact match
+train,5B-51K-T1-5,5B-51K-T1,green brown black red brown,green brown black red brown,exact match
+train,5B-51K-T1-7,5B-51K-T1,green brown black red brown,brown red black brown green,exact match
+train,5B-51K-T1-8,5B-51K-T1,green brown black red brown,brown red black brown green,exact match
+train,5B-51K-T1-9,5B-51K-T1,green brown black red brown,brown red black brown green,exact match
+train,5B-51R-T1-10,5B-51R-T1,green brown black gold brown,green brown black gold brown,exact match
+train,5B-51R-T1-1,5B-51R-T1,green brown black gold brown,brown gold black brown green,exact match
+train,5B-51R-T1-2,5B-51R-T1,green brown black gold brown,brown gold black brown green,exact match
+train,5B-51R-T1-4,5B-51R-T1,green brown black gold brown,green brown black gold brown,exact match
+train,5B-51R-T1-5,5B-51R-T1,green brown black gold brown,brown gold black brown green,exact match
+train,5B-51R-T1-6,5B-51R-T1,green brown black gold brown,green brown black gold brown,exact match
+train,5B-51R-T1-7,5B-51R-T1,green brown black gold brown,green brown black gold brown,exact match
+train,5B-51R-T1-9,5B-51R-T1,green brown black gold brown,green brown black gold brown,exact match
+train,5B-560R-T1-10,5B-560R-T1,green blue black black brown,green blue black black brown,exact match
+train,5B-560R-T1-1,5B-560R-T1,green blue black black brown,green blue black black brown,exact match
+train,5B-560R-T1-3,5B-560R-T1,green blue black black brown,brown black black blue green,exact match
+train,5B-560R-T1-5,5B-560R-T1,green blue black black brown,green blue black black brown,exact match
+train,5B-560R-T1-6,5B-560R-T1,green blue black black brown,green blue black black brown,exact match
+train,5B-560R-T1-7,5B-560R-T1,green blue black black brown,brown black black blue green,exact match
+train,5B-560R-T1-8,5B-560R-T1,green blue black black brown,green blue black black brown,exact match
+train,5B-560R-T1-9,5B-560R-T1,green blue black black brown,green blue black black brown,exact match
+train,5B-5K1-T1-10,5B-5K1-T1,green brown black brown brown,brown brown black brown green,exact match
+train,5B-5K1-T1-1,5B-5K1-T1,green brown black brown brown,green brown black brown brown,exact match
+train,5B-5K1-T1-3,5B-5K1-T1,green brown black brown brown,brown brown black brown green,exact match
+train,5B-5K1-T1-4,5B-5K1-T1,green brown black brown brown,brown brown black brown green,exact match
+train,5B-5K1-T1-5,5B-5K1-T1,green brown black brown brown,brown brown black brown green,exact match
+train,5B-5K1-T1-6,5B-5K1-T1,green brown black brown brown,green brown black brown brown,exact match
+train,5B-5K1-T1-8,5B-5K1-T1,green brown black brown brown,brown brown black brown green,exact match
+train,5B-5R1-T1-10,5B-5R1-T1,green brown black silver brown,brown silver black brown green,exact match
+train,5B-5R1-T1-1,5B-5R1-T1,green brown black silver brown,green brown black silver brown,exact match
+train,5B-5R1-T1-2,5B-5R1-T1,green brown black silver brown,brown silver black brown green,exact match
+train,5B-5R1-T1-3,5B-5R1-T1,green brown black silver brown,green brown black silver brown,exact match
+train,5B-5R1-T1-4,5B-5R1-T1,green brown black silver brown,brown silver black brown green,exact match
+train,5B-5R1-T1-6,5B-5R1-T1,green brown black silver brown,brown silver black brown green,exact match
+train,5B-5R1-T1-8,5B-5R1-T1,green brown black silver brown,green brown black silver brown,exact match
+train,5B-5R1-T1-9,5B-5R1-T1,green brown black silver brown,brown silver black brown green,exact match
+train,5B-680K-T1-10,5B-680K-T1,blue grey black orange brown,blue grey black orange brown,exact match
+train,5B-680K-T1-1,5B-680K-T1,blue grey black orange brown,brown orange black grey blue,exact match
+train,5B-680K-T1-3,5B-680K-T1,blue grey black orange brown,brown orange black grey blue,exact match
+train,5B-680K-T1-4,5B-680K-T1,blue grey black orange brown,blue grey black orange brown,exact match
+train,5B-680K-T1-5,5B-680K-T1,blue grey black orange brown,blue grey black orange brown,exact match
+train,5B-680K-T1-6,5B-680K-T1,blue grey black orange brown,blue grey black orange brown,exact match
+train,5B-680K-T1-9,5B-680K-T1,blue grey black orange brown,brown orange black grey blue,exact match
+train,5B-680R-T1-1,5B-680R-T1,blue grey black black brown,blue grey black black brown,exact match
+train,5B-680R-T1-2,5B-680R-T1,blue grey black black brown,blue grey black brown black brown,wrong number of bands
+train,5B-680R-T1-5,5B-680R-T1,blue grey black black brown,brown brown black grey blue,different colours
+train,5B-680R-T1-6,5B-680R-T1,blue grey black black brown,brown black black grey blue,exact match
+train,5B-680R-T1-7,5B-680R-T1,blue grey black black brown,blue grey black black brown,exact match
+train,5B-680R-T1-8,5B-680R-T1,blue grey black black brown,brown black black grey blue,exact match
+train,5B-68K-T1-1,5B-68K-T1,blue grey black red brown,brown red black green blue,different colours
+train,5B-68K-T1-3,5B-68K-T1,blue grey black red brown,blue grey black red brown,exact match
+train,5B-68K-T1-5,5B-68K-T1,blue grey black red brown,blue grey black red brown,exact match
+train,5B-68K-T1-7,5B-68K-T1,blue grey black red brown,brown red black grey blue,exact match
+train,5B-68K-T1-8,5B-68K-T1,blue grey black red brown,brown red black grey blue,exact match
+train,5B-6K8-T1-10,5B-6K8-T1,blue grey black brown brown,brown brown black grey blue,exact match
+train,5B-6K8-T1-1,5B-6K8-T1,blue grey black brown brown,blue grey black brown brown,exact match
+train,5B-6K8-T1-2,5B-6K8-T1,blue grey black brown brown,blue grey black brown brown,exact match
+train,5B-6K8-T1-3,5B-6K8-T1,blue grey black brown brown,brown brown black grey blue,exact match
+train,5B-6K8-T1-6,5B-6K8-T1,blue grey black brown brown,blue grey black brown brown,exact match
+train,5B-6K8-T1-7,5B-6K8-T1,blue grey black brown brown,brown brown black grey blue,exact match
+train,5B-6K8-T1-8,5B-6K8-T1,blue grey black brown brown,blue grey black brown brown,exact match
+train,5B-6K8-T1-9,5B-6K8-T1,blue grey black brown brown,blue grey black brown brown,exact match
+train,5B-820R-T1-10,5B-820R-T1,grey red black black brown,grey red black black brown,exact match
+train,5B-820R-T1-1,5B-820R-T1,grey red black black brown,grey red black black brown,exact match
+train,5B-820R-T1-2,5B-820R-T1,grey red black black brown,grey red black black brown,exact match
+train,5B-820R-T1-4,5B-820R-T1,grey red black black brown,brown black black red grey,exact match
+train,5B-820R-T1-5,5B-820R-T1,grey red black black brown,grey red black black brown,exact match
+train,5B-820R-T1-9,5B-820R-T1,grey red black black brown,grey red black black brown,exact match
+train,5B-9K1-T1-10,5B-9K1-T1,white brown black brown brown,white brown black brown brown,exact match
+train,5B-9K1-T1-1,5B-9K1-T1,white brown black brown brown,white brown black brown brown,exact match
+train,5B-9K1-T1-2,5B-9K1-T1,white brown black brown brown,brown brown black brown white,exact match
+train,5B-9K1-T1-3,5B-9K1-T1,white brown black brown brown,white brown black brown brown,exact match
+train,5B-9K1-T1-4,5B-9K1-T1,white brown black brown brown,silver brown black brown brown,different colours
+train,5B-9K1-T1-5,5B-9K1-T1,white brown black brown brown,white brown black brown brown,exact match
+train,5B-9K1-T1-7,5B-9K1-T1,white brown black brown brown,white brown black brown brown,exact match
+train,5B-9K1-T1-9,5B-9K1-T1,white brown black brown brown,white brown black brown brown,exact match
+valid,4B-27R-T5-1,4B-27R-T5,red violet black gold,red violet black gold,exact match
+valid,4B-27R-T5-3,4B-27R-T5,red violet black gold,red violet black gold,exact match
+valid,4B-2K2-T5-4,4B-2K2-T5,red red red gold,red red red gold,exact match
+valid,4B-2K7-T5-10,4B-2K7-T5,red violet red gold,gold red violet red,exact match
+valid,4B-2K7-T5-3,4B-2K7-T5,red violet red gold,gold red violet red,exact match
+valid,4B-2M2-T5-10,4B-2M2-T5,red red green gold,gold green red red,exact match
+valid,4B-2M2-T5-2,4B-2M2-T5,red red green gold,gold green red red,exact match
+valid,4B-2M2-T5-6,4B-2M2-T5,red red green gold,red red green gold,exact match
+valid,4B-2M2-T5-8,4B-2M2-T5,red red green gold,red red green gold,exact match
+valid,4B-2R2-T5-2,4B-2R2-T5,red red gold gold,gold gold red red,exact match
+valid,4B-2R2-T5-3,4B-2R2-T5,red red gold gold,red red gold gold,exact match
+valid,4B-2R2-T5-9,4B-2R2-T5,red red gold gold,red red gold gold,exact match
+valid,4B-2R7-T5-5,4B-2R7-T5,red violet gold gold,gold gold violet red,exact match
+valid,4B-2R7-T5-7,4B-2R7-T5,red violet gold gold,gold gold violet red,exact match
+valid,4B-330K-T5-1,4B-330K-T5,orange orange yellow gold,gold yellow orange orange,exact match
+valid,4B-330R-T5-1,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+valid,4B-330R-T5-2,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+valid,4B-33K-T5-4,4B-33K-T5,orange orange orange gold,orange orange orange gold,exact match
+valid,4B-33K-T5-9,4B-33K-T5,orange orange orange gold,orange orange orange gold,exact match
+valid,4B-33R-T5-2,4B-33R-T5,orange orange black gold,orange orange black gold,exact match
+valid,4B-33R-T5-9,4B-33R-T5,orange orange black gold,gold black orange orange,exact match
+valid,4B-390K-T5-7,4B-390K-T5,orange white yellow gold,orange white yellow gold,exact match
+valid,4B-390R-T5-2,4B-390R-T5,orange white brown gold,orange white brown gold,exact match
+valid,4B-390R-T5-3,4B-390R-T5,orange white brown gold,orange white brown gold,exact match
+valid,4B-390R-T5-5,4B-390R-T5,orange white brown gold,orange white brown gold,exact match
+valid,4B-390R-T5-9,4B-390R-T5,orange white brown gold,gold brown white orange,exact match
+valid,4B-39R-T5-10,4B-39R-T5,orange white black gold,gold black white orange,exact match
+valid,4B-39R-T5-5,4B-39R-T5,orange white black gold,orange white black gold,exact match
+valid,4B-39R-T5-7,4B-39R-T5,orange white black gold,gold black white orange,exact match
+valid,4B-3K3-T5-4,4B-3K3-T5,orange orange red gold,gold red orange orange,exact match
+valid,4B-3K3-T5-8,4B-3K3-T5,orange orange red gold,gold red orange orange,exact match
+valid,4B-3K9-T5-2,4B-3K9-T5,orange white red gold,gold red white orange,exact match
+valid,4B-3K9-T5-6,4B-3K9-T5,orange white red gold,orange white red gold,exact match
+valid,4B-3K9-T5-7,4B-3K9-T5,orange white red gold,gold red white orange,exact match
+valid,4B-3R3-T5-10,4B-3R3-T5,orange orange gold gold,gold gold orange orange,exact match
+valid,4B-3R3-T5-1,4B-3R3-T5,orange orange gold gold,gold gold orange orange,exact match
+valid,4B-3R3-T5-6,4B-3R3-T5,orange orange gold gold,orange orange gold gold,exact match
+valid,4B-3R3-T5-8,4B-3R3-T5,orange orange gold gold,gold gold orange orange,exact match
+valid,4B-3R9-T5-9,4B-3R9-T5,orange white gold gold,orange white gold gold,exact match
+valid,4B-470K-T5-10,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+valid,4B-470K-T5-5,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+valid,4B-470K-T5-6,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,exact match
+valid,4B-47K-T5-2,4B-47K-T5,yellow violet orange gold,yellow violet red gold,different colours
+valid,4B-47R-T5-8,4B-47R-T5,yellow violet black gold,yellow violet black gold,exact match
+valid,4B-47R-T5-9,4B-47R-T5,yellow violet black gold,yellow violet black gold,exact match
+valid,4B-4K7-T5-9,4B-4K7-T5,yellow violet red gold,yellow violet red gold,exact match
+valid,4B-4R3-T5-8,4B-4R3-T5,yellow orange gold gold,yellow orange gold gold,exact match
+valid,4B-68K-T5-10,4B-68K-T5,blue grey orange gold,blue grey red gold,different colours
+valid,4B-68K-T5-7,4B-68K-T5,blue grey orange gold,blue grey red gold,different colours
+valid,4B-68K-T5-8,4B-68K-T5,blue grey orange gold,gold orange grey blue,exact match
+valid,4B-68R-T5-10,4B-68R-T5,blue grey black gold,blue grey black gold,exact match
+valid,4B-68R-T5-8,4B-68R-T5,blue grey black gold,blue grey black gold,exact match
+valid,4B-820R-T5-1,4B-820R-T5,grey red brown gold,grey red brown gold,exact match
+valid,4B-820R-T5-6,4B-820R-T5,grey red brown gold,grey red brown gold,exact match
+valid,4B-82R-T5-4,4B-82R-T5,grey red black gold,gold black red grey,exact match
+valid,4B-8K2-T5-2,4B-8K2-T5,grey red red gold,gold red red grey,exact match
+valid,4B-8K2-T5-3,4B-8K2-T5,grey red red gold,grey red red gold,exact match
+valid,4B-8K2-T5-5,4B-8K2-T5,grey red red gold,gold red red grey,exact match
+valid,4B-8R2-T5-9,4B-8R2-T5,grey red gold gold,gold gold red grey,exact match
+valid,5B-100K-T1-9,5B-100K-T1,brown black black orange brown,brown black black orange brown,exact match
+valid,5B-100R-T1-6,5B-100R-T1,brown black black black brown,brown black black black brown,exact match
+valid,5B-10K-T1-8,5B-10K-T1,brown black black red brown,brown black black red brown,exact match
+valid,5B-10R-T1-10,5B-10R-T1,brown black black gold brown,brown gold black black brown,exact match
+valid,5B-10R-T1-3,5B-10R-T1,brown black black gold brown,brown black black gold brown,exact match
+valid,5B-10R-T1-8,5B-10R-T1,brown black black gold brown,brown gold black black brown,exact match
+valid,5B-150K-T1-10,5B-150K-T1,brown green black orange brown,brown orange black green brown,exact match
+valid,5B-150K-T1-3,5B-150K-T1,brown green black orange brown,brown orange black green brown,exact match
+valid,5B-150K-T1-4,5B-150K-T1,brown green black orange brown,brown green black orange brown,exact match
+valid,5B-150R-T1-6,5B-150R-T1,brown green black black brown,brown black black green brown,exact match
+valid,5B-15K-T1-4,5B-15K-T1,brown green black red brown,brown red black green brown,exact match
+valid,5B-1K-T1-2,5B-1K-T1,brown black black brown brown,brown brown black black brown,exact match
+valid,5B-1K-T1-4,5B-1K-T1,brown black black brown brown,brown black black brown brown,exact match
+valid,5B-1K2-T1-6,5B-1K2-T1,brown red black brown brown,brown brown black red brown,exact match
+valid,5B-1K2-T1-9,5B-1K2-T1,brown red black brown brown,brown brown black red brown,exact match
+valid,5B-1K5-T1-3,5B-1K5-T1,brown green black brown brown,brown green black brown brown,exact match
+valid,5B-1K5-T1-7,5B-1K5-T1,brown green black brown brown,brown brown black green brown,exact match
+valid,5B-1K5-T1-9,5B-1K5-T1,brown green black brown brown,brown green black brown brown,exact match
+valid,5B-1M-T1-2,5B-1M-T1,brown black black yellow brown,brown black black yellow brown,exact match
+valid,5B-1M-T1-3,5B-1M-T1,brown black black yellow brown,brown black black yellow brown,exact match
+valid,5B-1M-T1-4,5B-1M-T1,brown black black yellow brown,brown black black gold brown,different colours
+valid,5B-1M-T1-8,5B-1M-T1,brown black black yellow brown,brown yellow black black brown,exact match
+valid,5B-1R-T1-10,5B-1R-T1,brown black black silver brown,brown silver black black brown,exact match
+valid,5B-1R-T1-8,5B-1R-T1,brown black black silver brown,brown black black silver brown,exact match
+valid,5B-1R5-T1-10,5B-1R5-T1,brown green black silver brown,brown green black silver brown,exact match
+valid,5B-1R5-T1-1,5B-1R5-T1,brown green black silver brown,brown silver black green brown,exact match
+valid,5B-1R5-T1-8,5B-1R5-T1,brown green black silver brown,brown silver black green brown,exact match
+valid,5B-200K-T1-3,5B-200K-T1,red black black orange brown,red black black orange brown,exact match
+valid,5B-200K-T1-9,5B-200K-T1,red black black orange brown,brown orange black black red,exact match
+valid,5B-200R-T1-5,5B-200R-T1,red black black black brown,red black black black brown,exact match
+valid,5B-200R-T1-7,5B-200R-T1,red black black black brown,brown black black black red,exact match
+valid,5B-20K-T1-1,5B-20K-T1,red black black red brown,brown red black black red,exact match
+valid,5B-20K-T1-5,5B-20K-T1,red black black red brown,red black black red brown,exact match
+valid,5B-20R-T1-2,5B-20R-T1,red black black gold brown,red black black gold brown,exact match
+valid,5B-20R-T1-7,5B-20R-T1,red black black gold brown,red black black gold brown,exact match
+valid,5B-20R-T1-8,5B-20R-T1,red black black gold brown,red black black gold brown,exact match
+valid,5B-20R-T1-9,5B-20R-T1,red black black gold brown,brown gold black black red,exact match
+valid,5B-220K-T1-2,5B-220K-T1,red red black orange brown,brown orange black red red,exact match
+valid,5B-220K-T1-5,5B-220K-T1,red red black orange brown,brown orange black red red,exact match
+valid,5B-22K-T1-2,5B-22K-T1,red red black red brown,brown red black red red,exact match
+valid,5B-22K-T1-3,5B-22K-T1,red red black red brown,brown red black red red,exact match
+valid,5B-22K-T1-4,5B-22K-T1,red red black red brown,red red black red brown,exact match
+valid,5B-22K-T1-5,5B-22K-T1,red red black red brown,brown red black red red,exact match
+valid,5B-22R-T1-3,5B-22R-T1,red red black gold brown,red red black gold brown,exact match
+valid,5B-22R-T1-7,5B-22R-T1,red red black gold brown,red red black gold brown,exact match
+valid,5B-240R-T1-10,5B-240R-T1,red yellow black black brown,brown black black yellow red,exact match
+valid,5B-240R-T1-2,5B-240R-T1,red yellow black black brown,red yellow black black brown,exact match
+valid,5B-240R-T1-4,5B-240R-T1,red yellow black black brown,brown black black yellow red,exact match
+valid,5B-240R-T1-7,5B-240R-T1,red yellow black black brown,brown black black yellow red,exact match
+valid,5B-270R-T1-3,5B-270R-T1,red violet black black brown,brown black black violet red,exact match
+valid,5B-270R-T1-4,5B-270R-T1,red violet black black brown,red violet black black brown,exact match
+valid,5B-2K-T1-1,5B-2K-T1,red black black brown brown,brown brown black black red,exact match
+valid,5B-2K-T1-3,5B-2K-T1,red black black brown brown,red black black brown brown,exact match
+valid,5B-2K-T1-5,5B-2K-T1,red black black brown brown,brown brown black black red,exact match
+valid,5B-2K2-T1-2,5B-2K2-T1,red red black brown brown,brown brown black red red,exact match
+valid,5B-2K4-T1-6,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,exact match
+valid,5B-2K7-T1-1,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+valid,5B-2K7-T1-9,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+valid,5B-2M2-T1-2,5B-2M2-T1,red red black yellow brown,red red black yellow black,different colours
+valid,5B-2R2-T1-10,5B-2R2-T1,red red black silver brown,red red black silver brown,exact match
+valid,5B-300K-T1-2,5B-300K-T1,orange black black orange brown,brown orange black black orange,exact match
+valid,5B-300R-T1-2,5B-300R-T1,orange black black black brown,brown black black black orange,exact match
+valid,5B-300R-T1-9,5B-300R-T1,orange black black black brown,brown black black black orange,exact match
+valid,5B-30K-T1-10,5B-30K-T1,orange black black red brown,orange black black red brown,exact match
+valid,5B-30K-T1-2,5B-30K-T1,orange black black red brown,brown red black black orange,exact match
+valid,5B-30K-T1-5,5B-30K-T1,orange black black red brown,brown red black black orange,exact match
+valid,5B-330K-T1-3,5B-330K-T1,orange orange black orange brown,brown orange black orange orange,exact match
+valid,5B-330K-T1-5,5B-330K-T1,orange orange black orange brown,orange orange black orange brown,exact match
+valid,5B-330K-T1-7,5B-330K-T1,orange orange black orange brown,orange orange black orange brown,exact match
+valid,5B-330K-T1-8,5B-330K-T1,orange orange black orange brown,orange orange black orange brown,exact match
+valid,5B-330R-T1-3,5B-330R-T1,orange orange black black brown,brown black black orange orange,exact match
+valid,5B-33R-T1-6,5B-33R-T1,orange orange black gold brown,brown gold black orange orange,exact match
+valid,5B-33R-T1-7,5B-33R-T1,orange orange black gold brown,brown brown black orange orange,different colours
+valid,5B-33R-T1-8,5B-33R-T1,orange orange black gold brown,brown gold black orange orange,exact match
+valid,5B-390K-T1-2,5B-390K-T1,orange white black orange brown,brown orange black silver orange,different colours
+valid,5B-3K-T1-1,5B-3K-T1,orange black black brown brown,orange black black brown brown,exact match
+valid,5B-3K-T1-3,5B-3K-T1,orange black black brown brown,orange black black brown brown,exact match
+valid,5B-3K-T1-4,5B-3K-T1,orange black black brown brown,brown brown black black orange,exact match
+valid,5B-3K-T1-6,5B-3K-T1,orange black black brown brown,brown brown black black orange,exact match
+valid,5B-3K3-T1-10,5B-3K3-T1,orange orange black brown brown,orange orange black brown brown,exact match
+valid,5B-3K3-T1-6,5B-3K3-T1,orange orange black brown brown,brown brown black orange orange,exact match
+valid,5B-3R3-T1-3,5B-3R3-T1,orange orange black silver brown,brown silver black orange orange,exact match
+valid,5B-3R3-T1-6,5B-3R3-T1,orange orange black silver brown,brown silver black orange orange,exact match
+valid,5B-470K-T1-9,5B-470K-T1,yellow violet black orange brown,brown orange black violet yellow,exact match
+valid,5B-470R-T1-3,5B-470R-T1,yellow violet black black brown,yellow violet black black brown,exact match
+valid,5B-47K-T1-3,5B-47K-T1,yellow violet black red brown,brown red black violet yellow,exact match
+valid,5B-47K-T1-7,5B-47K-T1,yellow violet black red brown,yellow violet black red black,different colours
+valid,5B-47K-T1-8,5B-47K-T1,yellow violet black red brown,yellow violet black red black,different colours
+valid,5B-47R-T1-2,5B-47R-T1,yellow violet black gold brown,brown gold black violet yellow,exact match
+valid,5B-47R-T1-6,5B-47R-T1,yellow violet black gold brown,brown gold black violet yellow,exact match
+valid,5B-47R-T1-8,5B-47R-T1,yellow violet black gold brown,brown gold black violet yellow,exact match
+valid,5B-4K7-T1-1,5B-4K7-T1,yellow violet black brown brown,yellow violet black brown brown,exact match
+valid,5B-4M7-T1-6,5B-4M7-T1,yellow violet black yellow brown,yellow violet black yellow brown,exact match
+valid,5B-4M7-T1-8,5B-4M7-T1,yellow violet black yellow brown,brown yellow black violet yellow,exact match
+valid,5B-4R7-T1-1,5B-4R7-T1,yellow violet black silver brown,yellow violet black silver brown,exact match
+valid,5B-4R7-T1-6,5B-4R7-T1,yellow violet black silver brown,yellow violet black silver brown,exact match
+valid,5B-510R-T1-3,5B-510R-T1,green brown black black brown,brown black black brown green,exact match
+valid,5B-510R-T1-4,5B-510R-T1,green brown black black brown,brown black black brown green,exact match
+valid,5B-510R-T1-8,5B-510R-T1,green brown black black brown,green brown black black black,different colours
+valid,5B-51K-T1-1,5B-51K-T1,green brown black red brown,brown red black brown green,exact match
+valid,5B-51K-T1-3,5B-51K-T1,green brown black red brown,green brown black red brown,exact match
+valid,5B-51K-T1-6,5B-51K-T1,green brown black red brown,brown red black brown green,exact match
+valid,5B-51R-T1-3,5B-51R-T1,green brown black gold brown,green brown black gold brown,exact match
+valid,5B-51R-T1-8,5B-51R-T1,green brown black gold brown,green brown black gold brown,exact match
+valid,5B-560R-T1-2,5B-560R-T1,green blue black black brown,green blue black black brown,exact match
+valid,5B-5K1-T1-7,5B-5K1-T1,green brown black brown brown,brown brown black brown green,exact match
+valid,5B-5K1-T1-9,5B-5K1-T1,green brown black brown brown,green brown black brown brown,exact match
+valid,5B-5R1-T1-5,5B-5R1-T1,green brown black silver brown,brown silver black brown green,exact match
+valid,5B-5R1-T1-7,5B-5R1-T1,green brown black silver brown,brown silver black brown green,exact match
+valid,5B-680K-T1-2,5B-680K-T1,blue grey black orange brown,blue grey black orange brown,exact match
+valid,5B-680K-T1-7,5B-680K-T1,blue grey black orange brown,brown orange black grey blue,exact match
+valid,5B-680K-T1-8,5B-680K-T1,blue grey black orange brown,blue grey black orange brown,exact match
+valid,5B-680R-T1-10,5B-680R-T1,blue grey black black brown,blue grey black black brown,exact match
+valid,5B-680R-T1-3,5B-680R-T1,blue grey black black brown,brown black black grey blue,exact match
+valid,5B-680R-T1-9,5B-680R-T1,blue grey black black brown,brown black black grey blue,exact match
+valid,5B-68K-T1-4,5B-68K-T1,blue grey black red brown,blue grey black red brown,exact match
+valid,5B-68K-T1-6,5B-68K-T1,blue grey black red brown,blue grey black red brown,exact match
+valid,5B-6K8-T1-4,5B-6K8-T1,blue grey black brown brown,brown brown black grey blue,exact match
+valid,5B-6K8-T1-5,5B-6K8-T1,blue grey black brown brown,brown brown black grey blue,exact match
+valid,5B-820R-T1-6,5B-820R-T1,grey red black black brown,grey red black black brown,exact match
+valid,5B-820R-T1-8,5B-820R-T1,grey red black black brown,grey red black black brown,exact match
+test,4B-100R-T5-2,4B-100R-T5,brown black brown gold,brown black brown gold,exact match
+test,4B-100R-T5-5,4B-100R-T5,brown black brown gold,gold brown black brown,exact match
+test,4B-10R-T5-3,4B-10R-T5,brown black black gold,brown black black gold,exact match
+test,4B-12K-T5-7,4B-12K-T5,brown red orange gold,gold orange red brown,exact match
+test,4B-12R-T5-1,4B-12R-T5,brown red black gold,gold black red brown,exact match
+test,4B-150R-T5-10,4B-150R-T5,brown green brown gold,gold brown green brown,exact match
+test,4B-150R-T5-1,4B-150R-T5,brown green brown gold,gold brown green brown,exact match
+test,4B-150R-T5-5,4B-150R-T5,brown green brown gold,gold brown green brown,exact match
+test,4B-15K-T5-9,4B-15K-T5,brown green orange gold,gold orange green brown,exact match
+test,4B-180K-T5-2,4B-180K-T5,brown grey yellow gold,brown grey yellow gold,exact match
+test,4B-18K-T5-9,4B-18K-T5,brown grey orange gold,gold red grey brown,different colours
+test,4B-18R-T5-1,4B-18R-T5,brown grey black gold,gold black grey brown,exact match
+test,4B-1K-T5-6,4B-1K-T5,brown black red gold,brown black red gold,exact match
+test,4B-1K2-T5-6,4B-1K2-T5,brown red red gold,gold red red brown,exact match
+test,4B-1K5-T5-8,4B-1K5-T5,brown green red gold,gold red green brown,exact match
+test,4B-1K8-T5-1,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+test,4B-1K8-T5-2,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+test,4B-1K8-T5-5,4B-1K8-T5,brown grey red gold,gold red grey brown,exact match
+test,4B-1R-T5-2,4B-1R-T5,brown black gold gold,gold gold black brown,exact match
+test,4B-1R2-T5-8,4B-1R2-T5,brown red gold gold,gold gold red brown,exact match
+test,4B-1R5-T5-8,4B-1R5-T5,brown green gold gold,gold gold green brown,exact match
+test,4B-1R8-T5-4,4B-1R8-T5,brown grey gold gold,gold gold grey brown,exact match
+test,4B-1R8-T5-6,4B-1R8-T5,brown grey gold gold,gold gold grey brown,exact match
+test,4B-220K-T5-4,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+test,4B-220K-T5-5,4B-220K-T5,red red yellow gold,red red yellow gold,exact match
+test,4B-220R-T5-4,4B-220R-T5,red red brown gold,red red brown gold,exact match
+test,4B-220R-T5-5,4B-220R-T5,red red brown gold,red red brown gold,exact match
+test,4B-27R-T5-10,4B-27R-T5,red violet black gold,red violet black gold,exact match
+test,4B-27R-T5-8,4B-27R-T5,red violet black gold,gold black violet red,exact match
+test,4B-2K7-T5-2,4B-2K7-T5,red violet red gold,gold red violet red,exact match
+test,4B-2K7-T5-5,4B-2K7-T5,red violet red gold,gold red violet red,exact match
+test,4B-2M2-T5-3,4B-2M2-T5,red red green gold,red red green gold,exact match
+test,4B-2M2-T5-7,4B-2M2-T5,red red green gold,red red green gold,exact match
+test,4B-2R2-T5-10,4B-2R2-T5,red red gold gold,gold gold red red,exact match
+test,4B-2R2-T5-1,4B-2R2-T5,red red gold gold,gold gold red red,exact match
+test,4B-2R2-T5-5,4B-2R2-T5,red red gold gold,gold gold red red,exact match
+test,4B-330K-T5-8,4B-330K-T5,orange orange yellow gold,gold yellow orange orange,exact match
+test,4B-330R-T5-10,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+test,4B-330R-T5-5,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+test,4B-330R-T5-7,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+test,4B-330R-T5-9,4B-330R-T5,orange orange brown gold,gold brown orange orange,exact match
+test,4B-33K-T5-7,4B-33K-T5,orange orange orange gold,orange orange orange gold,exact match
+test,4B-390K-T5-2,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+test,4B-390K-T5-6,4B-390K-T5,orange white yellow gold,gold yellow white orange,exact match
+test,4B-390R-T5-10,4B-390R-T5,orange white brown gold,gold brown white orange,exact match
+test,4B-390R-T5-1,4B-390R-T5,orange white brown gold,orange white brown gold,exact match
+test,4B-3K3-T5-3,4B-3K3-T5,orange orange red gold,gold red orange orange,exact match
+test,4B-3R9-T5-6,4B-3R9-T5,orange white gold gold,gold gold white orange,exact match
+test,4B-47R-T5-2,4B-47R-T5,yellow violet black gold,yellow violet black gold,exact match
+test,4B-4K7-T5-5,4B-4K7-T5,yellow violet red gold,gold red violet yellow,exact match
+test,4B-4R7-T5-2,4B-4R7-T5,yellow violet gold gold,gold gold violet yellow,exact match
+test,4B-4R7-T5-3,4B-4R7-T5,yellow violet gold gold,gold gold violet yellow,exact match
+test,4B-560K-T5-1,4B-560K-T5,green blue yellow gold,gold yellow blue green,exact match
+test,4B-560R-T5-2,4B-560R-T5,green blue brown gold,green blue brown gold,exact match
+test,4B-56K-T5-7,4B-56K-T5,green blue orange gold,gold orange blue green,exact match
+test,4B-5K6-T5-1,4B-5K6-T5,green blue red gold,green blue red gold,exact match
+test,4B-5R1-T5-5,4B-5R1-T5,green brown gold gold,green brown gold gold,exact match
+test,4B-680R-T5-7,4B-680R-T5,blue grey brown gold,gold brown grey blue,exact match
+test,4B-68K-T5-1,4B-68K-T5,blue grey orange gold,blue grey red gold,different colours
+test,4B-68K-T5-6,4B-68K-T5,blue grey orange gold,blue grey red gold,different colours
+test,4B-68R-T5-2,4B-68R-T5,blue grey black gold,gold black grey blue,exact match
+test,4B-820K-T5-10,4B-820K-T5,grey red yellow gold,grey red yellow gold,exact match
+test,4B-820K-T5-2,4B-820K-T5,grey red yellow gold,grey red yellow gold,exact match
+test,4B-820R-T5-3,4B-820R-T5,grey red brown gold,grey red brown gold,exact match
+test,4B-82R-T5-5,4B-82R-T5,grey red black gold,grey red black gold,exact match
+test,4B-8K2-T5-10,4B-8K2-T5,grey red red gold,gold red red grey,exact match
+test,4B-8K2-T5-1,4B-8K2-T5,grey red red gold,grey red red gold,exact match
+test,4B-8K2-T5-8,4B-8K2-T5,grey red red gold,grey red red gold,exact match
+test,4B-8R2-T5-2,4B-8R2-T5,grey red gold gold,gold gold red grey,exact match
+test,5B-100K-T1-7,5B-100K-T1,brown black black orange brown,brown orange black black brown,exact match
+test,5B-10R-T1-4,5B-10R-T1,brown black black gold brown,brown black black gold brown,exact match
+test,5B-150R-T1-10,5B-150R-T1,brown green black black brown,brown green black black brown,exact match
+test,5B-1K2-T1-3,5B-1K2-T1,brown red black brown brown,brown brown black red brown,exact match
+test,5B-1K5-T1-5,5B-1K5-T1,brown green black brown brown,brown brown black green brown,exact match
+test,5B-1M-T1-9,5B-1M-T1,brown black black yellow brown,brown black black gold brown,different colours
+test,5B-1R-T1-3,5B-1R-T1,brown black black silver brown,brown black black silver brown,exact match
+test,5B-1R-T1-7,5B-1R-T1,brown black black silver brown,brown silver black black brown,exact match
+test,5B-1R5-T1-4,5B-1R5-T1,brown green black silver brown,brown silver black green brown,exact match
+test,5B-200K-T1-2,5B-200K-T1,red black black orange brown,brown orange black black red,exact match
+test,5B-200R-T1-10,5B-200R-T1,red black black black brown,brown black black black red,exact match
+test,5B-200R-T1-3,5B-200R-T1,red black black black brown,red black black black brown,exact match
+test,5B-20K-T1-3,5B-20K-T1,red black black red brown,red black black red brown,exact match
+test,5B-20K-T1-6,5B-20K-T1,red black black red brown,brown red black black red,exact match
+test,5B-20R-T1-1,5B-20R-T1,red black black gold brown,red black black gold brown,exact match
+test,5B-220K-T1-6,5B-220K-T1,red red black orange brown,red red black orange brown,exact match
+test,5B-220K-T1-7,5B-220K-T1,red red black orange brown,red red black orange brown,exact match
+test,5B-220R-T1-3,5B-220R-T1,red red black black brown,brown black black red red red,wrong number of bands
+test,5B-220R-T1-8,5B-220R-T1,red red black black brown,brown black black red red,exact match
+test,5B-22R-T1-1,5B-22R-T1,red red black gold brown,red red black gold brown,exact match
+test,5B-240R-T1-3,5B-240R-T1,red yellow black black brown,red yellow black black brown,exact match
+test,5B-240R-T1-5,5B-240R-T1,red yellow black black brown,brown black black yellow red,exact match
+test,5B-240R-T1-8,5B-240R-T1,red yellow black black brown,red yellow black black brown,exact match
+test,5B-270R-T1-10,5B-270R-T1,red violet black black brown,brown black black violet red,exact match
+test,5B-270R-T1-7,5B-270R-T1,red violet black black brown,brown black black violet red,exact match
+test,5B-2K-T1-4,5B-2K-T1,red black black brown brown,brown brown black black red,exact match
+test,5B-2K-T1-7,5B-2K-T1,red black black brown brown,brown brown black black red,exact match
+test,5B-2K7-T1-4,5B-2K7-T1,red violet black brown brown,brown brown black violet red,exact match
+test,5B-2M2-T1-10,5B-2M2-T1,red red black yellow brown,brown yellow black red red,exact match
+test,5B-300K-T1-7,5B-300K-T1,orange black black orange brown,orange black black orange brown,exact match
+test,5B-300R-T1-4,5B-300R-T1,orange black black black brown,orange black black black brown,exact match
+test,5B-300R-T1-5,5B-300R-T1,orange black black black brown,orange black black black brown,exact match
+test,5B-330R-T1-7,5B-330R-T1,orange orange black black brown,orange orange black black brown,exact match
+test,5B-33K-T1-1,5B-33K-T1,orange orange black red brown,brown red black orange orange,exact match
+test,5B-33K-T1-4,5B-33K-T1,orange orange black red brown,orange orange black red brown,exact match
+test,5B-33R-T1-3,5B-33R-T1,orange orange black gold brown,brown gold black orange orange,exact match
+test,5B-390K-T1-5,5B-390K-T1,orange white black orange brown,orange white black orange brown,exact match
+test,5B-3K3-T1-9,5B-3K3-T1,orange orange black brown brown,brown brown black orange orange,exact match
+test,5B-3R3-T1-5,5B-3R3-T1,orange orange black silver brown,brown silver black orange orange,exact match
+test,5B-3R3-T1-8,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,exact match
+test,5B-470K-T1-5,5B-470K-T1,yellow violet black orange brown,yellow violet black orange brown,exact match
+test,5B-470R-T1-5,5B-470R-T1,yellow violet black black brown,brown black black violet yellow,exact match
+test,5B-47K-T1-6,5B-47K-T1,yellow violet black red brown,yellow violet black red brown,exact match
+test,5B-4K7-T1-5,5B-4K7-T1,yellow violet black brown brown,yellow violet black brown brown,exact match
+test,5B-4M7-T1-10,5B-4M7-T1,yellow violet black yellow brown,yellow violet black yellow brown,exact match
+test,5B-4M7-T1-9,5B-4M7-T1,yellow violet black yellow brown,yellow violet black yellow brown,exact match
+test,5B-4R7-T1-4,5B-4R7-T1,yellow violet black silver brown,yellow blue black silver brown,different colours
+test,5B-510R-T1-2,5B-510R-T1,green brown black black brown,green brown black black brown,exact match
+test,5B-510R-T1-7,5B-510R-T1,green brown black black brown,green brown black black brown,exact match
+test,5B-560R-T1-4,5B-560R-T1,green blue black black brown,brown black black blue green,exact match
+test,5B-5K1-T1-2,5B-5K1-T1,green brown black brown brown,green brown black brown brown,exact match
+test,5B-680R-T1-4,5B-680R-T1,blue grey black black brown,brown black black grey blue,exact match
+test,5B-68K-T1-10,5B-68K-T1,blue grey black red brown,brown red black grey blue,exact match
+test,5B-68K-T1-2,5B-68K-T1,blue grey black red brown,blue grey black red brown,exact match
+test,5B-68K-T1-9,5B-68K-T1,blue grey black red brown,brown red black grey blue,exact match
+test,5B-820R-T1-3,5B-820R-T1,grey red black black brown,brown black black red grey,exact match
+test,5B-820R-T1-7,5B-820R-T1,grey red black black brown,brown black black red grey,exact match
+test,5B-9K1-T1-6,5B-9K1-T1,white brown black brown brown,white brown black brown brown,exact match
+test,5B-9K1-T1-8,5B-9K1-T1,white brown black brown brown,white brown black brown brown,exact match

@@ -1,0 +1,13 @@
+D1 bands per colour (Jaymarks train / own train / own val):
+  black     768   132    24
+  brown     859   168    24
+  red       588    36    12
+  orange    310    48    12
+  yellow    180    36     0
+  green     160     0     0
+  blue      110    12     0
+  violet    140    36     0
+  grey      170     0     0
+  white      30    24     0
+  gold      590    84    24
+  silver     30    12     0

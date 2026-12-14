@@ -1,0 +1,159 @@
+image,action,band,old_colour,new_colour,reason
+resbody-3,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-12,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-13,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-14,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-15,relabel,1,Red,Orange,"part C: first band is Orange, not Red"
+resbody-29,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-29,relabel,4,Side-Silver,Side-Gold,"part C: second band is Brown, not Black"
+resbody-31,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-35,relabel,4,Side-Silver,Side-Gold,"part B: tolerance is gold, other bands right"
+resbody-38,confirm,,,,"part B: colours checked, right"
+resbody-39,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-46,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-50,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-61,drop,,,,blue page: a wire crosses the resistor
+resbody-70,confirm,,,,"part B: colours checked, right"
+resbody-72,confirm,,,,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-74,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-79,confirm,,,,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-91,confirm,,,,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-94,relabel,1,Blue,Brown,part C: band labelled Blue is Brown
+resbody-97,confirm,,,,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-99,confirm,,,,"part C: colours checked, right although 21 kOhm is not in E24"
+resbody-103,confirm,,,,"part B: colours checked, right"
+resbody-107,drop,,,,"part B: same photo as resbody-35, whose colours are right"
+resbody-109,drop,,,,"part B: same photo as resbody-38, whose colours are right"
+resbody-115,confirm,,,,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-118,confirm,,,,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-121,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-122,confirm,,,,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-123,drop,,,,"part B: same photo as resbody-103, whose colours are right"
+resbody-131,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-135,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-136,relabel,1,Green,Side-Gold,"part C: all bands wrong, tolerance was at the wrong end"
+resbody-136,relabel,2,Black,Brown,"part C: all bands wrong, tolerance was at the wrong end"
+resbody-136,relabel,4,Side-Silver,Orange,"part C: all bands wrong, tolerance was at the wrong end"
+resbody-143,confirm,,,,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-152,drop,,,,"part B: same photo as resbody-70, whose colours are right"
+resbody-159,drop,,,,"part B: same photo as resbody-506, whose colours are right"
+resbody-164,drop,,,,part A: too blurry to read
+resbody-166,drop,,,,"part B: same photo as resbody-217, whose colours are right"
+resbody-168,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-171,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-175,relabel,1,Red,Orange,"part C: first band is Orange, not Red"
+resbody-181,relabel,1,Brown,Side-Gold,part A: band labelled Brown is the gold tolerance band; same photo as resbody-278
+resbody-183,relabel,3,Side-Gold,Brown,part A: inner Gold band is Brown; matches its copy resbody-280
+resbody-184,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-185,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-187,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-188,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-202,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-207,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-213,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-214,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-217,confirm,,,,"part B: colours checked, right"
+resbody-220,confirm,,,,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-221,confirm,,,,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-226,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-228,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-229,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-234,confirm,,,,"part B: colours checked, right"
+resbody-243,relabel,2,Black,Brown,part C: second and third bands are Brown
+resbody-243,relabel,3,Black,Brown,part C: second and third bands are Brown
+resbody-244,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-248,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-257,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-260,relabel,1,Orange,Side-Gold,part A: Brown is Green and Orange is the gold tolerance band
+resbody-260,relabel,2,Brown,Green,part A: Brown is Green and Orange is the gold tolerance band
+resbody-264,relabel,4,Side-Silver,Side-Gold,"part C: colours checked, right although 21 kOhm is not in E24"
+resbody-270,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-272,confirm,,,,"part C: colours checked, right although 230 Ohm is not in E24"
+resbody-274,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-283,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-296,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-299,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-306,confirm,,,,"part B: colours checked, right"
+resbody-326,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-330,confirm,,,,"part C: colours checked, right although 230 Ohm is not in E24"
+resbody-331,relabel,1,Green,Brown,"part C: first band is Brown, not Green"
+resbody-339,confirm,,,,"part C: colours checked, right although 230 Ohm is not in E24"
+resbody-350,drop,,,,"part B: same photo as resbody-234, whose colours are right"
+resbody-354,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-358,confirm,,,,"part C: colours checked, right although 21 kOhm is not in E24"
+resbody-359,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-360,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-361,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-378,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-387,relabel,1,Side-Silver,Side-Gold,part A: the two Silver bands are Gold (tolerance) and Yellow
+resbody-387,relabel,4,Side-Silver,Yellow,part A: the two Silver bands are Gold (tolerance) and Yellow
+resbody-391,drop,,,,"part A: blurry, reading uncertain (in doubt, drop)"
+resbody-392,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-405,drop,,,,"part B: same photo as resbody-306, whose colours are right"
+resbody-407,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-410,drop,,,,"part B: same photo as resbody-306, whose colours are right"
+resbody-413,confirm,,,,"part C: colours checked, right although 21 kOhm is not in E24"
+resbody-415,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-416,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-425,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-430,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-436,confirm,,,,"part B: colours checked, right"
+resbody-442,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-445,confirm,,,,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-447,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-458,confirm,,,,"part C: colours checked, right although 21 kOhm is not in E24"
+resbody-459,drop,,,,part A: yellow band not annotated; same photo as resbody-471
+resbody-460,relabel,1,Green,Orange,part C: band labelled Green is Orange
+resbody-461,drop,,,,part A: one band not annotated
+resbody-465,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-471,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-480,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-481,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-489,relabel,1,Red,Orange,"part C: first band is Orange, not Red"
+resbody-493,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-494,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-496,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-501,drop,,,,"part B: same photo as resbody-559, whose colours are right"
+resbody-506,confirm,,,,"part B: colours checked, right"
+resbody-511,drop,,,,"part B: same photo as resbody-436, whose colours are right"
+resbody-522,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-525,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-530,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-531,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-533,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-539,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-540,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-547,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-548,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-551,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-559,confirm,,,,"part B: colours checked, right"
+resbody-564,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-566,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-567,confirm,,,,"part B: colours checked, right"
+resbody-570,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-573,relabel,3,Side-Gold,Brown,part A: inner Gold band is Brown
+resbody-577,drop,,,,part A: yellow band not annotated; same photo as resbody-522 and resbody-634
+resbody-586,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-597,drop,,,,part A: one band not annotated
+resbody-600,relabel,4,Side-Silver,Side-Gold,"part C: colours checked, right although 21 kOhm is not in E24"
+resbody-613,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-614,drop,,,,part A: green band not annotated
+resbody-637,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-639,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"
+resbody-641,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-645,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-650,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-651,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-657,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-659,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-662,relabel,2,Black,Brown,"part C: second band is Brown, not Black"
+resbody-665,drop,,,,"part B: same photo as resbody-567, whose colours are right"
+resbody-666,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-667,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-675,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-677,confirm,,,,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-684,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-689,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks blue on this photo; tolerance gold
+resbody-694,relabel,4,Side-Silver,Side-Gold,blue page: checked; band 2 looks purple on this photo; tolerance gold
+resbody-708,relabel,1,Green,Side-Gold,part A: band labelled Green is the gold tolerance band
+resbody-710,drop,,,,"part C: probably Green Brown Brown but hard to tell Black from Brown (in doubt, drop)"

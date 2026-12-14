@@ -1,0 +1,37 @@
+Classes (9): Black, Blue, Brown, Green, Orange, Red, Side-Gold, Side-Silver, Yellow
+
+Images and bands per split
+  train   377 images   1507 bands
+  valid   105 images    418 bands
+  test     59 images    235 bands
+  total   541 images   2160 bands
+
+Bands per class (train / valid / test / total)
+  Black          215    67    25    307
+  Blue            73    11    11     95
+  Brown          327   100    55    482
+  Green          190    50    34    274
+  Orange         174    45    27    246
+  Red             81    29    13    123
+  Side-Gold      229    69    33    331
+  Side-Silver    149    36    26    211
+  Yellow          69    11    11     91
+
+Image sizes: {(432, 432): 541}
+Label format per image: {'polygon': 541}
+Bands per image: {3: 5, 4: 535, 5: 1}
+Gold or silver bands per image: {0: 3, 1: 534, 2: 4}
+Distinct source names: 541 (repeated: none)
+Source numbering: 541 numbers between 1 and 711
+Exact duplicate files (same bytes): 0
+
+Near-duplicate pairs (pHash distance <= 10): 133
+  of which across two different splits: 63
+  images whose nearest neighbour is at distance <=  0: 91
+  images whose nearest neighbour is at distance <=  2: 171
+  images whose nearest neighbour is at distance <=  4: 189
+  images whose nearest neighbour is at distance <=  6: 197
+  images whose nearest neighbour is at distance <=  8: 199
+  images whose nearest neighbour is at distance <= 10: 211
+
+Images with label problems: 0

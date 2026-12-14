@@ -1,0 +1,32 @@
+850 validation bands, chosen reader (threshold + band repair)
+
+1. Confusion at 640 px (rows: labelled; last column: missed)
+         black brown   red orang yello green  blue viole  grey white  gold silve  miss
+black      160     0     0     0     0     0     0     0     0     0     0     0     0
+brown        3   207     0     0     0     0     0     0     0     0     0     0     0
+red          0     0   120     0     0     0     0     0     0     0     0     0     0
+orange       0     0     0    70     0     0     0     0     0     0     0     0     0
+yellow       0     0     0     0    60     0     0     0     0     0     0     0     0
+green        0     0     0     0     0    50     0     0     0     0     0     0     0
+blue         0     0     0     0     0     0     9     0     1     0     0     0     0
+violet       0     0     0     0     0     0     0    20     0     0     0     0     0
+grey         0     0     0     0     0     0     0     0    10     0     0     0     0
+white        0     0     0     0     0     0     0     0     0    17     0     0     3
+gold         0     0     0     0     0     0     0     0     0     0   100     0     0
+silver       0     0     0     0     0     0     0     0     0     0     1    19     0
+
+2. Bands found by contrast with the body (Delta E), 640 px
+   0-10       46 bands  100.0 %
+   10-20     354 bands   99.2 %
+   20-30     257 bands  100.0 %
+   30-45     146 bands  100.0 %
+   45-200     47 bands  100.0 %
+   median contrast: all bands 20.5, white bands 17.5
+
+3. Bands found by band pitch in the input (pixels)
+   640 px: 0-10: 0 bands nan %; 10-14: 0 bands nan %; 14-18: 6 bands 83 %; 18-24: 27 bands 96 %; 24-200: 817 bands 100 %
+      all: 99.6 % found, median pitch 32.2 px
+   480 px: 0-10: 0 bands nan %; 10-14: 6 bands 50 %; 14-18: 27 bands 74 %; 18-24: 380 bands 100 %; 24-200: 437 bands 100 %
+      all: 98.8 % found, median pitch 24.2 px
+   320 px: 0-10: 20 bands 55 %; 10-14: 185 bands 92 %; 14-18: 386 bands 99 %; 18-24: 224 bands 100 %; 24-200: 35 bands 97 %
+      all: 96.6 % found, median pitch 16.1 px

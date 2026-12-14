@@ -1,0 +1,81 @@
+Final test, read once, main reading (cues + repair). Exact value: right / photos (share, 95 % bootstrap interval over resistors or references).
+
+Jaymarks test (190 photos, 19 resistors) and own test (360 photos, 30 references), PC (PyTorch FP32):
+  M0 (HSV)      Jaymarks  32 / 190 ( 16.8 %,   8.9- 25.3)   own   0 / 360 (  0.0 %,   0.0-  0.0)
+                exact sequence: Jaymarks 27, own 0; right band count: Jaymarks 96, own 103
+  M1            Jaymarks 174 / 190 ( 91.6 %,  77.9-100.0)   own  21 / 360 (  5.8 %,   3.1-  8.9)
+                exact sequence: Jaymarks 174, own 17; right band count: Jaymarks 185, own 73
+  chosen (M2s)  Jaymarks 182 / 190 ( 95.8 %,  88.4-100.0)   own  90 / 360 ( 25.0 %,  17.8- 33.1)
+                exact sequence: Jaymarks 182, own 84; right band count: Jaymarks 186, own 248
+  chosen, Jetson TensorRT FP32 640: Jaymarks 182 / 190 ( 95.8 %,  88.4-100.0)   own  90 / 360 ( 25.0 %,  17.8- 33.1)
+  chosen, Jetson TensorRT FP16 640: Jaymarks 182 / 190 ( 95.8 %,  88.4-100.0)   own  90 / 360 ( 25.0 %,  17.8- 33.1)
+
+Own test per camera and light (exact value; references resampled):
+  M0 (HSV)      iphone 5000K   0 / 90 (  0.0 %,   0.0-  0.0)   2700K   0 / 90 (  0.0 %,   0.0-  0.0)   both   0 / 180 (  0.0 %,   0.0-  0.0)
+  M0 (HSV)      jetson 5000K   0 / 90 (  0.0 %,   0.0-  0.0)   2700K   0 / 90 (  0.0 %,   0.0-  0.0)   both   0 / 180 (  0.0 %,   0.0-  0.0)
+  M1            iphone 5000K  16 / 90 ( 17.8 %,   8.9- 27.8)   2700K   5 / 90 (  5.6 %,   1.1- 12.2)   both  21 / 180 ( 11.7 %,   6.1- 17.8)
+  M1            jetson 5000K   0 / 90 (  0.0 %,   0.0-  0.0)   2700K   0 / 90 (  0.0 %,   0.0-  0.0)   both   0 / 180 (  0.0 %,   0.0-  0.0)
+  chosen (M2s)  iphone 5000K  42 / 90 ( 46.7 %,  32.2- 61.1)   2700K  33 / 90 ( 36.7 %,  23.3- 51.1)   both  75 / 180 ( 41.7 %,  28.9- 54.4)
+  chosen (M2s)  jetson 5000K  10 / 90 ( 11.1 %,   4.4- 17.8)   2700K   5 / 90 (  5.6 %,   1.1- 11.1)   both  15 / 180 (  8.3 %,   3.9- 13.3)
+
+Own test per band count (4 bands: 5 %, beige or other bodies; 5 bands: 1 %):
+  M0 (HSV)      iphone 4 bands   0 / 102 (  0.0 %,   0.0-  0.0)   5 bands   0 / 78 (  0.0 %,   0.0-  0.0)
+  M0 (HSV)      jetson 4 bands   0 / 102 (  0.0 %,   0.0-  0.0)   5 bands   0 / 78 (  0.0 %,   0.0-  0.0)
+  M1            iphone 4 bands  15 / 102 ( 14.7 %,   6.9- 23.5)   5 bands   6 / 78 (  7.7 %,   1.3- 15.4)
+  M1            jetson 4 bands   0 / 102 (  0.0 %,   0.0-  0.0)   5 bands   0 / 78 (  0.0 %,   0.0-  0.0)
+  chosen (M2s)  iphone 4 bands  51 / 102 ( 50.0 %,  34.3- 65.7)   5 bands  24 / 78 ( 30.8 %,  12.8- 51.3)
+  chosen (M2s)  jetson 4 bands  11 / 102 ( 10.8 %,   3.9- 18.6)   5 bands   4 / 78 (  5.1 %,   0.0- 10.3)
+
+Chosen model, own test per body colour (catalogue) and band count (exact value):
+  beige      4 bands iphone  34 / 60  (10 references)
+  beige      4 bands jetson   7 / 60  (10 references)
+  blue       4 bands iphone   8 / 12  (2 references)
+  blue       4 bands jetson   0 / 12  (2 references)
+  blue       5 bands iphone   7 / 54  (9 references)
+  blue       5 bands jetson   1 / 54  (9 references)
+  blue_gray  4 bands iphone   4 / 6  (1 references)
+  blue_gray  4 bands jetson   0 / 6  (1 references)
+  light_green 4 bands iphone   4 / 6  (1 references)
+  light_green 4 bands jetson   0 / 6  (1 references)
+  light_green 5 bands iphone  11 / 18  (3 references)
+  light_green 5 bands jetson   1 / 18  (3 references)
+  red        4 bands iphone   0 / 12  (2 references)
+  red        4 bands jetson   2 / 12  (2 references)
+  reddish_brown 4 bands iphone   1 / 6  (1 references)
+  reddish_brown 4 bands jetson   2 / 6  (1 references)
+  reddish_brown 5 bands iphone   6 / 6  (1 references)
+  reddish_brown 5 bands jetson   2 / 6  (1 references)
+
+Chosen model, own test: where the reading is lost (no box labels: from the read sequence only):
+  iphone right band count 145 / 180, of which exact value 75; most frequent colour swaps (true -> read) when the read sequence has the right length: yellow->white 13, red->brown 9, gold->brown 9, red->orange 9, blue->black 7, violet->brown 6
+  jetson right band count 103 / 180, of which exact value 13; most frequent colour swaps (true -> read) when the read sequence has the right length: black->brown 20, red->black 11, green->brown 10, red->gold 10, green->black 7, blue->black 6
+
+Paired outcomes on the same photos (exact value): both right / only first / only second / neither; 95 % paired bootstrap interval of the difference (first - second), resampling resistors:
+  chosen (M2s) vs M1            Jaymarks   173 /   9 /   1 /   7   difference +0.0 to +10.5 points
+  chosen (M2s) vs M1            own phone   18 /  57 /   3 / 102   difference +19.4 to +41.7 points
+  chosen (M2s) vs M1            own Jetson   0 /  15 /   0 / 165   difference +3.9 to +13.3 points
+  chosen (M2s) vs M0 (HSV)      Jaymarks    32 / 150 /   0 /   8   difference +70.0 to +86.8 points
+  chosen (M2s) vs M0 (HSV)      own phone    0 /  75 /   0 / 105   difference +28.9 to +54.4 points
+  chosen (M2s) vs M0 (HSV)      own Jetson   0 /  15 /   0 / 165   difference +3.9 to +13.3 points
+  M1 vs M0 (HSV)      Jaymarks    32 / 142 /   0 /  16   difference +62.6 to +84.7 points
+  M1 vs M0 (HSV)      own phone    0 /  21 /   0 / 159   difference +6.1 to +17.8 points
+  M1 vs M0 (HSV)      own Jetson   0 /   0 /   0 / 180   difference +0.0 to +0.0 points
+
+Chosen model, PC against Jetson (same photos, exact value): both / only PC / only Jetson / neither:
+  FP32 Jaymarks  182 /   0 /   0 /   8   difference +0.0 to +0.0 points
+  FP32 own        90 /   0 /   0 / 270   difference +0.0 to +0.0 points
+  FP16 Jaymarks  182 /   0 /   0 /   8   difference +0.0 to +0.0 points
+  FP16 own        90 /   0 /   0 / 270   difference +0.0 to +0.0 points
+
+Same piece and light, phone against Jetson camera (exact value): both right / phone only / Jetson only / neither; 95 % paired bootstrap interval of phone - Jetson, resampling references:
+  M0 (HSV)        0 /   0 /   0 / 180   difference +0.0 to +0.0 points
+  M1              0 /  21 /   0 / 159   difference +6.1 to +17.8 points
+  chosen (M2s)   11 /  64 /   4 / 101   difference +21.1 to +45.0 points
+
+Chosen model, colour sequences read on the PC and on the Jetson (same photos): identical / photos
+  FP32 Jaymarks  190 / 190
+  FP32 own       360 / 360
+  FP16 Jaymarks  190 / 190
+  FP16 own       355 / 360
+  FP32 against FP16 Jaymarks  190 / 190
+  FP32 against FP16 own       355 / 360

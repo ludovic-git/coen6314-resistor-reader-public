@@ -1,0 +1,8 @@
+Post-processing options on the Jetson (NV Power Mode: 25W), TensorRT FP16, 190 val images; times per image after 20 warm-up images.
+
+   old decoder                        network passes 1; exact value 177 / 190; median  16.9 ms, p95  20.1 ms
+   + direction cues                         network passes 1; exact value 181 / 190; median  17.1 ms, p95  21.1 ms
+   + cues + band repair                     network passes 1; exact value 186 / 190; median  18.4 ms, p95  22.3 ms
+   + cues + repair + mirrored               network passes 2; exact value 187 / 190; median  31.4 ms, p95  34.7 ms
+   + cues + repair + 3 seeds                network passes 3; exact value 186 / 190; median  44.5 ms, p95  47.3 ms
+   + cues + repair + mirrored + 3 seeds     network passes 6; exact value 187 / 190; median  85.8 ms, p95  89.4 ms

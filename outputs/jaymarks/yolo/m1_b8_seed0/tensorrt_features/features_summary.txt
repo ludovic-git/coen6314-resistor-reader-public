@@ -1,0 +1,6 @@
+M1 features inside TensorRT 10.16.2.10 engines (layer 16 added as an output); check against the measured engines of tensorrt/ (main reading, colours per photo).
+
+   640 px FP32: same colours as the measured engine on 190 / 190 photos; exact value 186 (earlier run)
+   640 px FP16: same colours as the measured engine on 190 / 190 photos; exact value 186 (earlier run)
+   640 px INT8: same colours as the measured engine on 138 / 190 photos; exact value 123 (measured engine: 156)
+   480 px INT8: same colours as the measured engine on 177 / 190 photos; exact value 84 (measured engine: 83)

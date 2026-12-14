@@ -1,0 +1,62 @@
+Source: data/raw/Resistor and Band Detection.v1i.yolov8.zip
+
+Excluded images: 26
+   15  not a single-resistor photo (breadboard)
+   10  File-name value 23 Ohm is not in E24; on its 4 reviewed photos both the labels and the blind reading see a red second band (22 Ohm), so the file name is doubtful
+    1  Blind review B41: 6 outlines on a 5-band resistor, the reading cannot be mapped to them
+
+Kept: 1259 images of 126 resistors (66 four-band, 60 five-band)
+Recoloured from the file name: 61 images, 66 bands; outlines deleted: 2
+   27  red -> orange
+   12  black -> brown
+    6  gold -> yellow
+    3  green -> black
+    3  red -> brown
+    2  blue -> violet
+    2  blue -> grey
+    2  bronze -> gold
+    2  silver -> white
+    1  brown -> orange
+    1  orange -> black
+    1  violet -> black
+    1  brown -> red
+    1  brown -> black
+    1  green -> grey
+    1  brown -> gold
+
+Split by resistor, seed 2029 (4 draws until every colour was in every split). Rejected draws (missing colours):
+  seed 2026: val lacks white; test lacks blue
+  seed 2027: val lacks silver; test lacks white
+  seed 2028: val lacks silver; test lacks blue
+  split  resistors  4-band  5-band  images  bands
+  train         88      46      42     879   3935
+  val           19      10       9     190    850
+  test          19      10       9     190    850
+
+Bands per colour (train / val / test / total):
+  black     768   160   130   1058
+  brown     859   210   180   1249
+  red       588   120    50    758
+  orange    310    70   150    530
+  yellow    180    60    50    290
+  green     160    50    20    230
+  blue      110    10    20    140
+  violet    140    20    40    200
+  grey      170    10    20    200
+  white      30    20    20     70
+  gold      590   100   160    850
+  silver     30    20    10     60
+
+Resistors carrying each colour (train / val / test / total):
+  black      51    13    11     75
+  brown      63    13    13     89
+  red        42     9     5     56
+  orange     23     6     8     37
+  yellow     17     5     5     27
+  green      16     5     2     23
+  blue       11     1     2     14
+  violet     14     2     4     20
+  grey       17     1     2     20
+  white       3     2     2      7
+  gold       50    10    12     72
+  silver      3     2     1      6

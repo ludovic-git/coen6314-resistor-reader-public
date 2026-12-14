@@ -1,0 +1,5 @@
+target,action,band,old_colour,reason
+4B-23R-T5,drop_resistor,,,"File-name value 23 Ohm is not in E24; on its 4 reviewed photos both the labels and the blind reading see a red second band (22 Ohm), so the file name is doubtful (D41, D42)"
+5B-220R-T1-3,drop_image,,,"Blind review B41: 6 outlines on a 5-band resistor, the reading cannot be mapped to them (D42)"
+5B-3K3-T1-3,delete_band,3,brown,"Blind review B02: outline 3 covers the background and body, it is not a band (D42)"
+5B-680R-T1-2,delete_band,4,brown,"Blind review B50: outline 4 is the resistor body, not a band (D42)"

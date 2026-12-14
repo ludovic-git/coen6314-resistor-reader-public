@@ -1,0 +1,5 @@
+Chosen reader (cues + repair) on the Jetson (NV Power Mode: 25W), measured engines at 640 px, 190 val photos; times per photo after 20 warm-up photos.
+
+   FP32: exact value 186 / 190; whole reading median  26.0 ms, p95  30.5 ms
+   FP16: exact value 186 / 190; whole reading median  19.1 ms, p95  22.3 ms
+   INT8: exact value 156 / 190; whole reading median  19.2 ms, p95  22.6 ms

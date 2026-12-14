@@ -1,0 +1,50 @@
+/home/jetson/coen6314/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+WARNING ⚠️ 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+Ultralytics 8.4.224 🚀 Python-3.12.3 torch-2.14.1+cu130 CPU (aarch64)
+YOLO26n summary (fused): 121 layers, 2,392,408 parameters, 0 gradients, 5.4 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'runs/m1_b8_seed1/weights/best.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 16, 8400) (5.2 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.23.2 opset 18...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.99...
+[34m[1mONNX:[0m export success ✅ 5.2s, saved as 'runs/m1_b8_seed1/weights/best.onnx' (9.4 MB)
+
+Export complete (6.4s)
+Results saved to [1m/home/jetson/coen6314/runs/m1_b8_seed1/weights/best.onnx[0m
+Predict:         yolo predict task=detect model=runs/m1_b8_seed1/weights/best.onnx imgsz=640 
+Validate:        yolo val task=detect model=runs/m1_b8_seed1/weights/best.onnx imgsz=640 data=runs/data_train_val.yaml 
+Visualize:       https://netron.app
+[12/02/2026-08:26:06] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+WARNING ⚠️ 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+Ultralytics 8.4.224 🚀 Python-3.12.3 torch-2.14.1+cu130 CPU (aarch64)
+YOLO26n summary (fused): 121 layers, 2,392,408 parameters, 0 gradients, 5.4 GFLOPs
+
+[34m[1mPyTorch:[0m starting from 'runs/m1_b8_seed2/weights/best.pt' with input shape (1, 3, 640, 640) BCHW and output shape(s) (1, 16, 8400) (5.2 MB)
+
+[34m[1mONNX:[0m starting export with onnx 1.23.2 opset 18...
+[34m[1mONNX:[0m slimming with onnxslim 0.1.99...
+[34m[1mONNX:[0m export success ✅ 3.6s, saved as 'runs/m1_b8_seed2/weights/best.onnx' (9.4 MB)
+
+Export complete (4.6s)
+Results saved to [1m/home/jetson/coen6314/runs/m1_b8_seed2/weights/best.onnx[0m
+Predict:         yolo predict task=detect model=runs/m1_b8_seed2/weights/best.onnx imgsz=640 
+Validate:        yolo val task=detect model=runs/m1_b8_seed2/weights/best.onnx imgsz=640 data=runs/data_train_val.yaml 
+Visualize:       https://netron.app
+[12/02/2026-08:35:08] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+Post-processing options on the Jetson (NV Power Mode: 25W), TensorRT FP16, 190 val images; times per image after 20 warm-up images.
+
+   old decoder (D57)                        network passes 1; exact value 177 / 190; median  16.9 ms, p95  20.1 ms
+   + direction cues                         network passes 1; exact value 181 / 190; median  17.1 ms, p95  21.1 ms
+   + cues + band repair                     network passes 1; exact value 186 / 190; median  18.4 ms, p95  22.3 ms
+   + cues + repair + mirrored               network passes 2; exact value 187 / 190; median  31.4 ms, p95  34.7 ms
+   + cues + repair + 3 seeds                network passes 3; exact value 186 / 190; median  44.5 ms, p95  47.3 ms
+   + cues + repair + mirrored + 3 seeds     network passes 6; exact value 187 / 190; median  85.8 ms, p95  89.4 ms
+2026-12-02 08:35:53 command finished, exit code 0 (137 = killed)

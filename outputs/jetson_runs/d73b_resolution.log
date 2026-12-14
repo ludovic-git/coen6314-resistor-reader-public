@@ -1,0 +1,26 @@
+/home/jetson/coen6314/.venv/lib/python3.12/site-packages/torch/cuda/__init__.py:484: UserWarning: Found GPU0 Orin which is of compute capability (CC) 8.7.
+The following list shows the CCs this version of PyTorch was built for and the hardware CCs it supports:
+- 8.0 which supports hardware CC >=8.0,<9.0 except {8.7}
+- 9.0 which supports hardware CC >=9.0,<10.0
+- 10.0 which supports hardware CC >=10.0,<11.0 except {10.1}
+- 11.0 which supports hardware CC {10.1, 11.0}
+- 12.0 which supports hardware CC >=12.0,<13.0
+No published PyTorch CUDA builds for release 2.14.1+cu130 support this GPU. Visit https://pytorch.org/get-started/locally/ to find a compatible release.
+  _warn_unsupported_code(d, device_cc, code_ccs)
+   640 px FP32: exact value 186 / 177 of 190, right number of bands 189; network median 10.97 ms (p95 10.99), 14.32 W; whole reading median  25.5 ms
+[12/05/2026-17:59:59] [TRT] [W] WARNING The logger passed into createInferBuilder differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+/home/jetson/coen6314/code/jetson_resolution.py:83: DeprecationWarning: Use Deprecated in TensorRT 10.1. Superseded by explicit quantization. instead.
+  config.int8_calibrator = calibrator
+[12/05/2026-18:18:28] [TRT] [W] WARNING The logger passed into createInferRuntime differs from one already registered for an existing builder, runtime, or refitter. So the current new logger is ignored, and TensorRT will use the existing one which is returned by nvinfer1::getLogger() instead.
+   480 px INT8: exact value  83 /  82 of 190, right number of bands 183; network median  3.36 ms (p95  3.37), 8.64 W; whole reading median  28.1 ms
+M1 (seed 0, trained at 640) at other input sizes and in INT8, TensorRT 10.16.2.10 on the Jetson (NV Power Mode: 25W); 190 val photos. INT8 calibrated on 200 training photos.
+Exact value: main reading (cues + repair, D70) / old decoder (D57). Network: trtexec, batch 1. Whole reading: per photo, after 20 warm-up photos.
+
+   640 px FP16: exact value 186 / 177 of 190, right number of bands 189; network median  5.52 ms (p95  5.53), 13.34 W; whole reading median  21.4 ms
+   480 px FP16: exact value 179 / 175 of 190, right number of bands 180; network median  4.36 ms (p95  4.38), 9.94 W; whole reading median  29.4 ms
+   320 px FP16: exact value 141 / 134 of 190, right number of bands 162; network median  2.77 ms (p95  2.78), 8.34 W; whole reading median  21.7 ms
+   640 px INT8: exact value 156 / 146 of 190, right number of bands 189; network median  4.70 ms (p95  4.71), 9.49 W; whole reading median  23.8 ms
+   320 px INT8: exact value  69 /  63 of 190, right number of bands 164; network median  2.38 ms (p95  2.39), 7.21 W; whole reading median  21.2 ms
+   640 px FP32: exact value 186 / 177 of 190, right number of bands 189; network median 10.97 ms (p95 10.99), 14.32 W; whole reading median  25.5 ms
+   480 px INT8: exact value  83 /  82 of 190, right number of bands 183; network median  3.36 ms (p95  3.37), 8.64 W; whole reading median  28.1 ms
+2026-12-05 18:18:43 command finished, exit code 0 (137 = killed)

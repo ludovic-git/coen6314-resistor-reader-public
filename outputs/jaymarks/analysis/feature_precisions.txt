@@ -1,0 +1,33 @@
+3935 training bands (reference), 850 validation bands (scored)
+
+Nearest-neighbour accuracy per colour (% of its validation bands)
+colour   bands     M1, 640 px FP32     M1, 640 px FP16     M1, 640 px INT8     M1, 480 px INT8
+black      160               99.38               99.38               91.25               91.25
+brown      210               94.76               94.76               91.43               88.10
+red        120               99.17               99.17               95.83               97.50
+orange      70              100.00              100.00               87.14               91.43
+yellow      60               98.33               98.33               88.33               83.33
+green       50              100.00              100.00               92.00               86.00
+blue        10               90.00               90.00               60.00               50.00
+violet      20               90.00               90.00               85.00               75.00
+grey        10               80.00               80.00               80.00               70.00
+white       20               60.00               60.00               70.00               50.00
+gold       100              100.00              100.00              100.00              100.00
+silver      20               45.00               45.00               70.00               75.00
+all        850               95.53               95.53               90.82               89.06
+
+Silhouette per colour (1 = well apart, < 0 = closer to another colour)
+colour   bands     M1, 640 px FP32     M1, 640 px FP16     M1, 640 px INT8     M1, 480 px INT8
+black      160                0.04                0.04                0.01               -0.00
+brown      210                0.09                0.09                0.07                0.04
+red        120                0.11                0.11                0.07                0.06
+orange      70                0.10                0.10                0.04                0.04
+yellow      60                0.08                0.08                0.03                0.02
+green       50                0.10                0.10                0.01               -0.03
+blue        10                0.22                0.22                0.17                0.14
+violet      20               -0.01               -0.01               -0.02               -0.03
+grey        10                0.22                0.22                0.14                0.10
+white       20               -0.02               -0.02               -0.00               -0.01
+gold       100                0.11                0.11                0.13                0.12
+silver      20                0.06                0.06                0.04                0.03
+all        850                0.08                0.08                0.05                0.04

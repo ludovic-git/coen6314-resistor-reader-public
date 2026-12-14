@@ -1,0 +1,10 @@
+HSV baseline, full pipeline (no labels at inference): resistor, axis, profile, bands, colours
+Scored on: val, 190 images.
+
+Images, resistor found: 119 / 190 (62.6 %)
+Images, right number of bands: 80 / 190 (42.1 %)
+Images, exact value, free reading: 20 / 190 (10.5 %)
+Images, exact colour sequence, code-constrained reading: 21 / 190 (11.1 %)
+Images, exact value, code-constrained reading: 25 / 190 (13.2 %)
+Bands found minus true bands (images): {-5: 6, -4: 21, -3: 15, -2: 15, -1: 31, 0: 80, 1: 22}
+Resistors whose value is exact on most of their photos: 0 / 19

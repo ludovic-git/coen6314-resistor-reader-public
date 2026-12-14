@@ -1,0 +1,4 @@
+M1 (seed 0, PyTorch 2.14.1+cpu, CPU, 4 threads) on the PC (x86_64)
+exact value 186 / 190 val images (chosen reader: cues + repair)
+network alone: median 51.3 ms, p95 54.2 ms
+whole reading: median 56.0 ms, p95 58.2 ms (170 images after warm-up)

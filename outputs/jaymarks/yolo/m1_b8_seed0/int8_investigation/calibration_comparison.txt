@@ -1,0 +1,7 @@
+4 calibrations (F, F2, new, saved), 389 tensors in all of them
+   F vs F2: 0 of 389 scales differ
+   F vs new: 0 of 389 scales differ
+   F vs saved: 0 of 389 scales differ
+   F2 vs new: 0 of 389 scales differ
+   F2 vs saved: 0 of 389 scales differ
+   new vs saved: 0 of 389 scales differ

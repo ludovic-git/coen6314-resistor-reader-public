@@ -1,0 +1,7 @@
+m2s_b4_seed0 (trained at 640) at other input sizes and in INT8, TensorRT 10.16.2.10 on the Jetson (NV Power Mode: 25W); 190 test photos, 360 test_own photos. INT8 calibrated on 200 training photos.
+Exact value: main reading (cues + repair) / old decoder. Network: trtexec, batch 1. Whole reading: per photo, after 20 warm-up photos.
+
+   640 px FP32: exact value 182 / 180 of 190, right number of bands 186; network median 26.13 ms (p95 26.15), 15.36 W; whole reading median  52.9 ms (p95  57.9)
+   640 px FP32 own test: exact value  90 /  88 of 360, right number of bands 248
+   640 px FP16: exact value 182 / 180 of 190, right number of bands 186; network median  8.91 ms (p95  8.93), 15.34 W; whole reading median  21.5 ms (p95  24.7)
+   640 px FP16 own test: exact value  90 /  86 of 360, right number of bands 249

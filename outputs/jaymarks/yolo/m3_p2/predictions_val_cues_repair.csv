@@ -1,0 +1,191 @@
+id,resistor,true_colours,read_colours,bands_found,band_count_right,exact_sequence,exact_value,exact_value_free_reading
+j0001,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j0010,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j0022,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True
+j0025,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0029,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,False
+j0043,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j0060,4B-390K-T5,orange white yellow gold,orange white yellow gold,4,True,True,True,True
+j0065,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0069,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j0073,4B-390K-T5,orange white yellow gold,orange white yellow gold,4,True,True,True,True
+j0078,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,False
+j0082,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j0084,5B-5R1-T1,green brown black silver brown,green brown black silver brown,5,True,True,True,True
+j0091,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,False
+j0095,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True
+j0107,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,False
+j0117,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j0134,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j0135,4B-390K-T5,orange white yellow gold,orange white yellow gold,4,True,True,True,True
+j0136,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0141,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j0144,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j0147,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0151,4B-390K-T5,orange white yellow gold,brown yellow orange white red,5,False,False,False,False
+j0163,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True
+j0167,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j0171,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j0179,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j0189,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j0198,4B-39R-T5,orange white black gold,gold black orange,3,False,False,False,False
+j0203,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j0204,4B-39R-T5,orange white black gold,orange white black gold,4,True,True,True,True
+j0221,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0232,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j0234,4B-390K-T5,orange white yellow gold,blue white grey yellow gold,5,False,False,False,False
+j0240,4B-390K-T5,orange white yellow gold,red white yellow yellow gold,5,False,False,False,False
+j0241,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j0251,5B-5R1-T1,green brown black silver brown,green brown black silver brown,5,True,True,True,True
+j0258,4B-39R-T5,orange white black gold,orange white black gold,4,True,True,True,True
+j0265,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j0268,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j0270,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j0278,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j0280,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j0298,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j0303,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j0305,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j0306,4B-390K-T5,orange white yellow gold,orange white yellow gold,4,True,True,True,True
+j0313,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j0315,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,False
+j0316,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j0322,5B-2M2-T1,red red black yellow brown,red red black silver brown,5,True,False,False,False
+j0333,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,True
+j0341,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,True
+j0343,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j0352,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j0353,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0357,4B-39R-T5,orange white black gold,gold black orange,3,False,False,False,False
+j0359,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0372,5B-5R1-T1,green brown black silver brown,green brown black silver brown,5,True,True,True,True
+j0375,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0383,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j0421,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j0427,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0431,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j0445,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0449,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j0461,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True
+j0477,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j0490,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0492,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j0498,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j0500,5B-5R1-T1,green brown black silver brown,green brown black silver brown,5,True,True,True,True
+j0509,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,False
+j0513,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j0517,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0519,5B-5R1-T1,green brown black silver brown,green brown black silver brown,5,True,True,True,True
+j0520,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0525,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j0526,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,False
+j0546,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j0547,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j0571,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j0579,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j0580,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j0587,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j0589,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j0599,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j0608,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True
+j0609,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0616,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j0622,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0638,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,False
+j0640,4B-39R-T5,orange white black gold,orange white black gold,4,True,True,True,True
+j0642,4B-39R-T5,orange white black gold,gold black orange,3,False,False,False,False
+j0644,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0650,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j0652,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0655,5B-3R3-T1,orange orange black silver brown,orange orange black gold brown,5,True,False,False,False
+j0660,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0664,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0665,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0669,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0670,4B-39R-T5,orange white black gold,gold black orange,3,False,False,False,False
+j0680,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j0682,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j0698,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0720,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j0724,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0728,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True
+j0730,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j0733,5B-5R1-T1,green brown black silver brown,green brown black silver brown,5,True,True,True,True
+j0742,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j0745,4B-390K-T5,orange white yellow gold,orange white yellow gold,4,True,True,True,True
+j0748,5B-5R1-T1,green brown black silver brown,green brown black grey brown,5,True,False,False,False
+j0753,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j0756,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j0772,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j0773,5B-2K4-T1,red yellow black brown brown,red yellow black black brown,5,True,False,False,False
+j0777,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,False
+j0780,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0784,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,True
+j0785,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j0787,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True
+j0788,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j0789,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j0792,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j0793,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j0810,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,True
+j0813,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j0815,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0819,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j0823,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j0833,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j0840,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j0843,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j0844,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j0906,4B-22K-T5,red red orange gold,red red orange gold,4,True,True,True,True
+j0908,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j0922,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j0927,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0932,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j0937,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j0945,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j0949,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j0973,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j0978,5B-5R1-T1,green brown black silver brown,green brown black gold brown,5,True,False,False,False
+j0981,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j0987,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j0989,4B-12R-T5,brown red black gold,brown red black gold,4,True,True,True,True
+j0990,4B-390K-T5,orange white yellow gold,orange white yellow gold,4,True,True,True,False
+j1019,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j1022,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j1028,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j1032,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j1034,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j1042,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j1047,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j1050,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j1055,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j1058,4B-390K-T5,orange white yellow gold,gold yellow orange,3,False,False,False,False
+j1064,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j1081,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j1084,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j1090,5B-15K-T1,brown green black red brown,brown green black red brown,5,True,True,True,True
+j1096,4B-68R-T5,blue grey black gold,blue grey black gold,4,True,True,True,True
+j1102,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j1107,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j1110,5B-5R1-T1,green brown black silver brown,green brown black yellow brown,5,True,False,False,False
+j1113,4B-39R-T5,orange white black gold,gold black orange,3,False,False,False,False
+j1123,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j1127,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j1131,4B-27R-T5,red violet black gold,red violet black gold,4,True,True,True,True
+j1134,5B-2K4-T1,red yellow black brown brown,red yellow black brown brown,5,True,True,True,True
+j1136,4B-15K-T5,brown green orange gold,brown green orange gold,4,True,True,True,True
+j1174,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True
+j1183,4B-1K2-T5,brown red red gold,brown red red gold,4,True,True,True,True
+j1188,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j1193,4B-39R-T5,orange white black gold,gold black orange,3,False,False,False,False
+j1199,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j1200,5B-2M2-T1,red red black yellow brown,red red black yellow brown,5,True,True,True,True
+j1205,5B-5R1-T1,green brown black silver brown,green brown black silver brown,5,True,True,True,True
+j1210,5B-300R-T1,orange black black black brown,orange black black black brown,5,True,True,True,True
+j1214,5B-3R3-T1,orange orange black silver brown,orange orange black silver brown,5,True,True,True,True
+j1215,5B-1K5-T1,brown green black brown brown,brown green black brown brown,5,True,True,True,True
+j1227,5B-120R-T1,brown red black black brown,brown red black black brown,5,True,True,True,True
+j1228,4B-120K-T5,brown red yellow gold,brown red yellow gold,4,True,True,True,True
+j1245,4B-470K-T5,yellow violet yellow gold,yellow violet yellow gold,4,True,True,True,True
+j1254,4B-39R-T5,orange white black gold,orange white black gold,4,True,True,True,True
+j1257,5B-5K1-T1,green brown black brown brown,green brown black brown brown,5,True,True,True,True

@@ -1,0 +1,46 @@
+Own photos, iPhone against Jetson (640 x 640 squares, true band boxes)
+
+train iphone  66 photos: band  27.9 x  36.8 px, resistor   91 px, sharpness (median)   391, background  181, R/G 1.10, B/G 0.75
+train jetson  66 photos: band  15.3 x  18.9 px, resistor   45 px, sharpness (median)   856, background  188, R/G 1.11, B/G 0.59
+val   iphone  12 photos: band  29.4 x  34.6 px, resistor   89 px, sharpness (median)   391, background  179, R/G 1.15, B/G 0.89
+val   jetson  12 photos: band  15.6 x  18.3 px, resistor   45 px, sharpness (median)   811, background  198, R/G 1.13, B/G 0.70
+
+Jaymarks train, 3935 bands at 640: median 48.0 x 61.8 px, 10th percentile 25.0 x 36.0 px
+
+Band colours on val, median H S V (OpenCV, H 0-180), iPhone | Jetson:
+  5000K black   H 102 S 144 V 107 (n=6) | H  89 S 116 V 131 (n=6)
+  5000K brown   H 116 S 102 V  79 (n=6) | H  89 S 103 V 130 (n=6)
+  5000K red     H 170 S  93 V 126 (n=3) | H  74 S  72 V 150 (n=3)
+  5000K orange  H 108 S 125 V  92 (n=3) | H 103 S  82 V 134 (n=3)
+  5000K gold    H  95 S  78 V 115 (n=6) | H  65 S  82 V 134 (n=6)
+  2700K black   H  34 S  86 V  87 (n=6) | H  35 S 130 V 115 (n=6)
+  2700K brown   H  20 S 100 V  90 (n=6) | H  23 S 102 V 112 (n=6)
+  2700K red     H  19 S 131 V 129 (n=3) | H  23 S 143 V 164 (n=3)
+  2700K orange  H  11 S 133 V 105 (n=3) | H  15 S 120 V 149 (n=3)
+  2700K gold    H  20 S 125 V 106 (n=6) | H  22 S 136 V 134 (n=6)
+
+Per val photo:
+  R016_a_5000K_iphone    band 18.6 x 38.6 px, sharpness   479, background  156
+  R016_a_5000K_jetson    band 12.3 x 20.2 px, sharpness  1113, background  189
+  R016_b_5000K_iphone    band 31.1 x 30.4 px, sharpness   759, background  198
+  R016_b_5000K_jetson    band 17.5 x 17.3 px, sharpness   792, background  188
+  R016_c_5000K_iphone    band 33.4 x 38.3 px, sharpness   387, background  194
+  R016_c_5000K_jetson    band 12.6 x 17.8 px, sharpness   591, background  202
+  R038_a_5000K_iphone    band 15.0 x 38.1 px, sharpness   603, background  187
+  R038_a_5000K_jetson    band 10.5 x 19.7 px, sharpness  1207, background  219
+  R038_b_5000K_iphone    band 29.3 x 36.9 px, sharpness   408, background  157
+  R038_b_5000K_jetson    band 17.2 x 20.3 px, sharpness   594, background  189
+  R038_c_5000K_iphone    band 30.2 x 35.3 px, sharpness   524, background  181
+  R038_c_5000K_jetson    band 17.6 x 19.6 px, sharpness   830, background  152
+  R016_a_2700K_iphone    band 17.9 x 37.6 px, sharpness   132, background  186
+  R016_a_2700K_jetson    band  9.2 x 18.9 px, sharpness   648, background  228
+  R016_b_2700K_iphone    band 39.5 x 35.2 px, sharpness   285, background  185
+  R016_b_2700K_jetson    band 20.8 x 18.9 px, sharpness  1233, background  175
+  R016_c_2700K_iphone    band 33.6 x 34.1 px, sharpness   396, background  181
+  R016_c_2700K_jetson    band 17.9 x 18.1 px, sharpness  1706, background  222
+  R038_a_2700K_iphone    band 40.8 x 27.7 px, sharpness   351, background  189
+  R038_a_2700K_jetson    band 21.1 x 15.2 px, sharpness  1001, background  210
+  R038_b_2700K_iphone    band 39.7 x 24.0 px, sharpness   292, background  188
+  R038_b_2700K_jetson    band 20.4 x 13.4 px, sharpness   696, background  225
+  R038_c_2700K_iphone    band 24.1 x 39.2 px, sharpness   152, background  145
+  R038_c_2700K_jetson    band 10.3 x 20.3 px, sharpness   602, background  182

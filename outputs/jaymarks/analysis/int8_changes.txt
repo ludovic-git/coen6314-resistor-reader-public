@@ -1,0 +1,21 @@
+FP16 colour (rows) -> INT8 colour (columns), bands of the photos where both find the same number of bands
+
+640 px: 55 of 842 bands change colour; largest changes:
+   yellow -> gold: 9
+   red -> brown: 9
+   black -> grey: 8
+   yellow -> brown: 5
+   green -> grey: 4
+   brown -> red: 3
+   red -> blue: 2
+   brown -> green: 2
+
+480 px: 148 of 823 bands change colour; largest changes:
+   black -> grey: 40
+   black -> gold: 20
+   yellow -> gold: 15
+   green -> grey: 14
+   brown -> gold: 12
+   red -> brown: 8
+   yellow -> brown: 4
+   brown -> red: 4
