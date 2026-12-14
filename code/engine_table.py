@@ -26,11 +26,11 @@ def main():
         timing = re.search(r"network median\s+([\d.]+) ms.*?([\d.]+) W; whole reading median\s+([\d.]+) ms \(p95\s+([\d.]+)\)",
                            line)
         engines[key] = (match[4], *timing.groups())
-    rows = [rf"{key.replace(' ', r'\,px ')} & {engines[key][0]} & {own[key]} & {engines[key][1]} & {engines[key][3]} & "
-            rf"{engines[key][4]} & {engines[key][2]} \\" for key in ORDER if key in engines]
+    rows = [rf"{key.replace(' ', r'\,px ')} & {engines[key][0]} & {own[key]} & {float(engines[key][1]):.1f} & {engines[key][3]} & "
+            rf"{engines[key][4]} & {float(engines[key][2]):.1f} \\" for key in ORDER if key in engines]
     table = [r"\begin{tabular}{@{}lrrrrrr@{}}", r"\toprule",
              r"Engine & Public & Custom & Infer. & Total & Total & Power \\",
-             r" & /190 & /24 & ms & med. (ms) & p95 (ms) & W \\", r"\midrule", *rows, r"\bottomrule", r"\end{tabular}"]
+             r" & (/190) & (/24) & (ms) & med. (ms) & p95 (ms) & (W) \\", r"\midrule", *rows, r"\bottomrule", r"\end{tabular}"]
     OUT.write_text("\n".join(table) + "\n", encoding="utf-8")
     print("\n".join(table))
 

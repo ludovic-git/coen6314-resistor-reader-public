@@ -9,8 +9,8 @@ Orin Nano with TensorRT, and measures what reduced precision (FP16, INT8) and th
   `report/jetson_headless_note.pdf`.
 - This repository holds the code needed to run the project (data preparation, M0, training, reading,
   deployment on the Jetson, photo bench) and its results. The figures of the report are given as images
-  (`outputs/`, list in [Figures](#2-figures-of-the-report)); the scripts that only draw figures or build the
-  report are kept in my private development repository.
+  (`outputs/`, list in [Figures](#2-figures-of-the-report)), and the scripts that draw them and build the
+  report tables are in `code/` as well.
 - Code comments: I first wrote most of them in French. For this submission they were translated into English and
   rewritten with an AI assistant, and the references to my internal working notes were removed; the files whose
   comments were translated say so in their first lines. The user interface of the capture tools stays in French.
@@ -216,7 +216,7 @@ not needed to check the results.
 - Augmentation on the training split only, hue within ±5° (the hue is the class).
 - Intervals are bootstrapped over resistors or references, since the photos of one resistor are not
   independent.
-- Every number of the report comes from a script (the figure scripts are kept in the private development repository;
-  their numbers are in the `.txt` files next to the figures).
+- Every number of the report comes from a script (the figure scripts are in `code/`; their numbers are also in
+  the `.txt` files next to the figures).
 - The code was written with the help of AI assistants, with the instructor's permission; the author must
   understand and be able to explain every line (report, "Use of AI").

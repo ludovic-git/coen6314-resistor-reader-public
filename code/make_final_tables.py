@@ -72,6 +72,7 @@ def main():
         name, old, main_reading, best_map, gained, lost, low, high = match.groups()
         interval = "[{}, {}]".format(*(bound.replace("-", "$-$") for bound in (low, high))) if gained else "--"
         name = name.replace(" (larger model)", "").replace(" (auto learning rate)", "")
+        name = re.sub(r"\bx(\d)", r"$\\times$\1", name).replace("cls_pw", "power")  # x0.5 -> ×0.5
         rows.append(f"{name.replace('%', r'\%').replace('_', r'\_')} & {best_map} & {main_reading} & {old} & {interval} \\\\")
     rows.insert(3, r"\midrule")   # after the 3 seeds
     rows.insert(9, r"\midrule")   # learning rate, class weights and epochs follow
@@ -114,7 +115,7 @@ def main():
     for line in probes.split("2-3.")[0].splitlines():
         match = re.match(r"\s{3}(\S.*?)\s+(\d+) / \d+ .*?right number of bands (\d+)", line)
         if match:
-            rows.append(f"{match.group(1).replace(' deg', r'$^\circ$')} & {match.group(2)} & {match.group(3)} \\\\")
+            rows.append(f"{re.sub(r'\bx(\d)', r'$\\times$\1', match.group(1)).replace(' deg', r'$^\circ$')} & {match.group(2)} & {match.group(3)} \\\\")
     for line in probes.split("2-3.")[1].split("4.")[0].splitlines():
         match = re.match(r"\s{3}(\S.*?)\s+exact value\s+(\d+) /", line)
         if match and match.group(1) != "original":
