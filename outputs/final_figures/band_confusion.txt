@@ -1,4 +1,4 @@
 L4 band confusion (seed 0, main reading; rows labelled, columns named, last column missed):
   M1, Jaymarks val: black 160/160 right, missed 0; brown 207/210 right, missed 0; red 120/120 right, missed 0; orange 70/70 right, missed 0; yellow 60/60 right, missed 0; green 50/50 right, missed 0; blue 9/10 right, missed 0; violet 20/20 right, missed 0; grey 10/10 right, missed 0; white 17/20 right, missed 3; gold 100/100 right, missed 0; silver 19/20 right, missed 0
-  M2, own val, phone: black 12/12 right, missed 0; brown 12/12 right, missed 0; red 3/6 right, missed 0; orange 6/6 right, missed 0; gold 9/12 right, missed 0
-  M2, own val, Jetson: black 6/12 right, missed 3; brown 10/12 right, missed 1; red 0/6 right, missed 2; orange 1/6 right, missed 2; gold 2/12 right, missed 1
+  M2, custom val, iPhone: black 12/12 right, missed 0; brown 12/12 right, missed 0; red 3/6 right, missed 0; orange 6/6 right, missed 0; gold 9/12 right, missed 0
+  M2, custom val, IMX219: black 6/12 right, missed 3; brown 10/12 right, missed 1; red 0/6 right, missed 2; orange 1/6 right, missed 2; gold 2/12 right, missed 1
